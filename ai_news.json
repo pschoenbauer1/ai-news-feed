@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-11-29T05:12:55Z",
+  "generated_at": "2026-11-30T05:12:58Z",
   "items": [
     {
-      "headline": "Anthropic raises $81.3bn in biggest IPO of all time",
-      "summary": "Anthropic priced its IPO at $83 per share, raising roughly $81.3 billion and making it the largest IPO on record; shares began trading on Nasdaq under the ticker ANT. It underscores how much capital AI labs are now able to command from public markets.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time",
+      "headline": "Federal Reserve paper flags AI spending-productivity gap",
+      "summary": "A new Federal Reserve paper highlights the widening disconnect between enormous AI infrastructure spending and relatively modest measured productivity gains so far, fueling fresh worries about an AI investment bubble on Wall Street.",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/29/the-federal-reserve-just-exposed-a-major-problem-with-the-ai-boom-is-this-the-knock-out-punch-wall-street-feared/",
+      "published_at": "2026-11-29"
+    },
+    {
+      "headline": "Samsung reportedly preparing first humanoid robot for CES 2027",
+      "summary": "Samsung is said to be testing a bipedal humanoid robot aimed at manufacturing and logistics tasks, with a dedicated team working toward a possible debut at CES 2027 in January; the company has not officially confirmed the plan.",
+      "source": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/samsungs-next-hire-a-robot-that-never-clocks-out/12928887",
       "published_at": "2026-11-19"
     },
     {
-      "headline": "OpenAI releases GPT-6.2 Astra and Sol",
-      "summary": "OpenAI launched GPT-6.2 Astra, its new frontier model for demanding professional work, alongside the cheaper everyday model GPT-6.2 Sol, both available in ChatGPT Work, Codex, and the API. OpenAI says both models clear the \"Critical\" cybersecurity threshold under its Preparedness Framework, requiring tighter safeguards.",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/11/17/openai-gpt-6-2-astra-sol-release/",
-      "published_at": "2026-11-17"
-    },
-    {
-      "headline": "Microsoft unveils seven new in-house MAI models at Ignite 2026",
-      "summary": "Microsoft rolled out a family of first-party MAI models — including reasoning, coding, image, and real-time speech models — aimed at cutting developer costs and reducing reliance on OpenAI. The launch signals Microsoft's push toward greater AI independence.",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/11/17/microsoft-rolls-out-new-first-party-models-and-updates-to-agentic-ai-continuous-improvement/",
-      "published_at": "2026-11-17"
-    },
-    {
-      "headline": "Treasury and Commerce clash publicly over Nvidia chip sales to China",
-      "summary": "Treasury Secretary Scott Bessent faulted the Commerce Department for delays in restricting Nvidia AI chip exports to China, saying China should not receive any chips above H100-level performance. The dispute highlights growing friction inside the U.S. government over AI chip export policy.",
+      "headline": "US imposes export-licence rule on AI chips bound for Southeast Asia",
+      "summary": "The US Bureau of Industry and Security now requires an export licence for advanced AI chip shipments to Indonesia, Malaysia, Singapore, Thailand and Brazil, citing an \"unacceptable risk\" that chips could be diverted to China via remote data-center access.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/11/17/bessent-vs-lutnick-who-is-winning-the-china-chip-debate",
+      "url": "https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal",
       "published_at": "2026-11-17"
     },
     {
-      "headline": "GXO and Apptronik plan rollout of up to 1,000 humanoid robots",
-      "summary": "Logistics giant GXO and robotics firm Apptronik signed a letter of intent to scale deployment of Apollo humanoid robots to as many as 1,000 units over four years under a robotics-as-a-service model, pending successful warehouse trials. It's one of the largest commercial humanoid robot commitments announced to date.",
-      "source": "Robotics and Automation News",
-      "url": "https://roboticsandautomationnews.com/2026/11/16/gxo-and-apptronik-plan-rollout-of-up-to-1000-humanoid-robots/107200/",
+      "headline": "Alibaba unveils Qwen4-Max with 1M-token context window",
+      "summary": "Alibaba Cloud introduced Qwen4-Max, a 2.4-trillion-parameter flagship model with native vision support and a one-million-token context window, positioning it as an AI \"teammate\" for work, creativity and research tasks.",
+      "source": "Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
       "published_at": "2026-11-16"
     },
     {
-      "headline": "Pentagon renames AI office the \"Super Intelligence Office\"",
-      "summary": "The U.S. Department of War renamed its Chief Digital and Artificial Intelligence Office (CDAO) to the Super Intelligence Office, adopting terminology directed by a September executive order, and launched a new SI.mil web domain. Officials say the rebrand does not change the office's underlying mission.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/",
-      "published_at": "2026-11-15"
+      "headline": "Cohere completes acquisition of AI cybersecurity firm AISLE",
+      "summary": "Cohere finalized its purchase of Prague-based AISLE, forming a new unit called Cohere Cyber focused on autonomous vulnerability discovery for enterprises and governments, with AISLE's co-founders taking senior security roles at Cohere.",
+      "source": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/cohere-completes-aisle-acquisition-and-brings-on-cubic-team-3aabd2e4",
+      "published_at": "2026-11-13"
     },
     {
-      "headline": "Google DeepMind debuts next-generation Gemini Robotics and AlphaGenome 2",
-      "summary": "DeepMind unveiled its most capable vision-language-action robotics model to date, demonstrated sorting and packing auto parts on a Mercedes-Benz production line, alongside AlphaGenome 2, a model for predicting how DNA variations affect human cell types to aid disease research.",
-      "source": "DigitalToday",
-      "url": "https://www.digitaltoday.co.kr/en/view/124565/google-deepmind-launches-gemini-robotics-2-5",
-      "published_at": "2026-11-11"
+      "headline": "Mistral rebuilds Studio into a full enterprise AI agent platform",
+      "summary": "Mistral AI expanded its Studio platform with managed agents, workflows, apps and evaluation tools for enterprise deployments, pairing the update with its new Mistral Large 4 model, which it says leads on cybersecurity, finance and legal benchmarks.",
+      "source": "Mistral AI",
+      "url": "https://mistral.ai/news/build-with-studio/",
+      "published_at": "2026-11-02"
     },
     {
-      "headline": "MiniMax releases H3-Image, an open-weight 4K image generation model",
-      "summary": "Chinese AI firm MiniMax released H3-Image, an open-weight model that generates native 4K images in 10-16 seconds and supports reference-based generation and editing with up to 16 reference images, with weights published on Hugging Face. It extends MiniMax's push to compete with proprietary image generators at lower cost.",
-      "source": "Neurohive",
-      "url": "https://neurohive.io/en/news/minimax-h3-image-4k-image-generation/",
-      "published_at": "2026-11-10"
+      "headline": "METR finds Anthropic's AI R&D pace has nearly doubled",
+      "summary": "An independent evaluation by METR estimates Anthropic's progress on internal AI-capability benchmarks has accelerated roughly 1.9x since late 2025, with researchers believing AI assistance in AI research itself is the primary driver, though substantial uncertainty remains.",
+      "source": "METR",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "published_at": "2026-11-05"
     },
     {
-      "headline": "Meta releases Muse Ember, its lightest and cheapest AI model yet",
-      "summary": "Meta's Superintelligence Labs launched Muse Ember, a low-cost multimodal model designed for high-volume agent tasks like tool calls, routing, and document extraction, priced at a fraction of its larger Muse models. It's the fourth model in Meta's Muse family and the first trained using Muse Wonder.",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/11/09/meta-muse-ember-small-agent-model/",
-      "published_at": "2026-11-09"
+      "headline": "AI data center cancellations hit record pace amid local opposition",
+      "summary": "Trackers report that community opposition over power and water costs has blocked, withdrawn or stalled tens of billions of dollars in proposed AI data center projects across the US in 2026, with cancellations already matching or exceeding all of 2025.",
+      "source": "Gizmodo",
+      "url": "https://gizmodo.com/nearly-200-billion-worth-of-data-center-projects-have-been-blocked-or-delayed-this-year-2000815054",
+      "published_at": "2026-11-01"
     },
     {
-      "headline": "Anthropic introduces Claude Fable 5.2 and Claude Mythos 5.2",
-      "summary": "Anthropic launched Claude Fable 5.2, available to all paid users, and the more capable Claude Mythos 5.2, restricted to verified organizations in its life-sciences and cyber verification programs. Both models bring improvements in coding, reasoning, and vision while running up to 30% faster and at a lower price than their 5.1 predecessors.",
-      "source": "SD Times",
-      "url": "https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/",
-      "published_at": "2026-11-09"
+      "headline": "New York enacts nation-leading ban on unsafe AI companion chatbots for kids",
+      "summary": "Governor Kathy Hochul signed legislation prohibiting AI chatbots from presenting themselves as human or claiming real feelings and relationships when interacting with minors, with the law taking effect January 1, 2027 and enforcement by the state attorney general.",
+      "source": "Broadband Breakfast",
+      "url": "https://broadbandbreakfast.com/new-york-enacts-ban-on-unsafe-chatbot-behavior-with-kids-as-some-states-push-ai-regulation/",
+      "published_at": "2026-10-28"
+    },
+    {
+      "headline": "Bank of England warns debt-fueled AI boom threatens financial stability",
+      "summary": "The Bank of England's Financial Policy Committee warned that AI investment is increasingly funded by debt and private credit, and that a sharp repricing of AI-related assets could spill over into core funding markets, drawing comparisons to the dot-com era.",
+      "source": "Network World",
+      "url": "https://www.networkworld.com/article/4079786/ai-data-center-building-boom-risks-fueling-future-debt-bust-bank-warns.html",
+      "published_at": "2026-09-30"
     }
   ]
 }
