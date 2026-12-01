@@ -1,75 +1,73 @@
 {
-  "generated_at": "2026-11-30T05:12:58Z",
+  "generated_at": "2026-12-01T05:12:43Z",
   "items": [
     {
-      "headline": "Federal Reserve paper flags AI spending-productivity gap",
-      "summary": "A new Federal Reserve paper highlights the widening disconnect between enormous AI infrastructure spending and relatively modest measured productivity gains so far, fueling fresh worries about an AI investment bubble on Wall Street.",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/11/29/the-federal-reserve-just-exposed-a-major-problem-with-the-ai-boom-is-this-the-knock-out-punch-wall-street-feared/",
-      "published_at": "2026-11-29"
+      "headline": "Anthropic delays training of its next AI model by six weeks over safety concerns",
+      "summary": "CEO Dario Amodei said Anthropic will push back pre-training of its latest model by at least six weeks to strengthen safety testing, and called on Congress to require similar mandatory waiting periods across all AI companies. It follows his September essay urging the industry to \"pace the frontier\" rather than halt development outright.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414",
+      "published_at": "2026-11-30"
     },
     {
-      "headline": "Samsung reportedly preparing first humanoid robot for CES 2027",
-      "summary": "Samsung is said to be testing a bipedal humanoid robot aimed at manufacturing and logistics tasks, with a dedicated team working toward a possible debut at CES 2027 in January; the company has not officially confirmed the plan.",
-      "source": "Korea JoongAng Daily",
-      "url": "https://www.koreajoongangdaily.com/business/samsungs-next-hire-a-robot-that-never-clocks-out/12928887",
-      "published_at": "2026-11-19"
+      "headline": "Apple strikes deals with news publishers to power Siri AI",
+      "summary": "Apple has signed content licensing agreements with outlets including the AP, CNN, The Atlantic, Conde Nast and the LA Times so a revamped Siri can surface recent reporting, as AI firms face mounting legal pressure over using news content without permission.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+      "published_at": "2026-11-30"
     },
     {
-      "headline": "US imposes export-licence rule on AI chips bound for Southeast Asia",
-      "summary": "The US Bureau of Industry and Security now requires an export licence for advanced AI chip shipments to Indonesia, Malaysia, Singapore, Thailand and Brazil, citing an \"unacceptable risk\" that chips could be diverted to China via remote data-center access.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal",
+      "headline": "Nvidia and partners unveil massive AI factory build-out in Israel",
+      "summary": "Nvidia announced it will commit more than 200,000 Blackwell and Rubin GPUs to new AI data centers in Israel, built with partners including Crusoe and Nebius, with capacity coming online in phases through 2030 — underscoring the continued scale-up of global AI infrastructure.",
+      "source": "BNN Bloomberg",
+      "url": "https://bnnbloomberg.ca/business/2026/11/30/nvidia-and-others-unveil-plans-for-ai-factory-build-out-in-israel",
+      "published_at": "2026-11-30"
+    },
+    {
+      "headline": "AWS unveils AI-native Quick Docs, Quick Sheets and Quick Slides at re:Invent",
+      "summary": "At its re:Invent conference, Amazon introduced a trio of AI-native productivity apps — Quick Docs, Quick Sheets and Quick Slides — built around generative AI workflows, with Quick Docs opening for customer preview in December.",
+      "source": "CryptoBriefing",
+      "url": "https://cryptobriefing.com/aws-ai-native-docs-sheets-slides/",
+      "published_at": "2026-11-30"
+    },
+    {
+      "headline": "Google doubles introductory API pricing for Gemini 4 Argon and Carbon",
+      "summary": "The discounted launch pricing for Google's Gemini 4 Argon and Carbon models expired November 30, with per-token rates doubling to $4 per million input tokens and $20 per million output tokens starting December 1 as the models exit their promotional period.",
+      "source": "eesel.ai",
+      "url": "https://www.eesel.ai/blog/gemini-4-carbon-pricing",
+      "published_at": "2026-12-01"
+    },
+    {
+      "headline": "Sber releases GigaChat 4, a large open-weight Russian MoE model",
+      "summary": "Sber open-sourced GigaChat 4, a mixture-of-experts model available in 708B and 37B parameter versions under an MIT/non-commercial license, reporting a Terminal-Bench 2.1 score of 69.66% as Russian and Chinese labs continue pushing competitive open-weight releases.",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4",
+      "published_at": "2026-11-26"
+    },
+    {
+      "headline": "Alibaba Cloud unveils Qwen-Audio-3.1-Live, a real-time voice AI",
+      "summary": "Alibaba launched Qwen-Audio-3.1-Live, a full-duplex voice model that can converse and perform tasks simultaneously, priced from roughly $0.000471 per second — part of an intensifying race among Chinese labs to ship low-latency voice agents.",
+      "source": "CryptoBriefing",
+      "url": "https://cryptobriefing.com/alibaba-qwen-audio-3-1-live-real-time-voice/",
+      "published_at": "2026-11-23"
+    },
+    {
+      "headline": "Boston Dynamics' Atlas humanoid lands its first non-automotive deployment",
+      "summary": "Boston Dynamics and chipmaker GlobalFoundries announced a partnership to trial the Atlas humanoid robot in semiconductor manufacturing starting early 2027 — Atlas's first publicly announced customer outside the automotive sector, following years of deployment at Hyundai plants.",
+      "source": "The Robot Report",
+      "url": "https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/",
       "published_at": "2026-11-17"
     },
     {
-      "headline": "Alibaba unveils Qwen4-Max with 1M-token context window",
-      "summary": "Alibaba Cloud introduced Qwen4-Max, a 2.4-trillion-parameter flagship model with native vision support and a one-million-token context window, positioning it as an AI \"teammate\" for work, creativity and research tasks.",
-      "source": "Alibaba Cloud",
-      "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
-      "published_at": "2026-11-16"
+      "headline": "New ISO 21423:2026 standard lets mobile robots from different vendors work together",
+      "summary": "ISO published ISO 21423:2026, a communications and interoperability standard letting industrial mobile robots and fleet managers from different manufacturers share location, tasking and availability data — aimed at reducing collisions and path conflicts in mixed-vendor warehouses and factories.",
+      "source": "The Robot Report",
+      "url": "https://www.therobotreport.com/new-iso-interoperability-standard-covers-collaboration-among-mobile-robots-from-multiple-vendors/"
     },
     {
-      "headline": "Cohere completes acquisition of AI cybersecurity firm AISLE",
-      "summary": "Cohere finalized its purchase of Prague-based AISLE, forming a new unit called Cohere Cyber focused on autonomous vulnerability discovery for enterprises and governments, with AISLE's co-founders taking senior security roles at Cohere.",
-      "source": "Let's Data Science",
-      "url": "https://letsdatascience.com/news/cohere-completes-aisle-acquisition-and-brings-on-cubic-team-3aabd2e4",
-      "published_at": "2026-11-13"
-    },
-    {
-      "headline": "Mistral rebuilds Studio into a full enterprise AI agent platform",
-      "summary": "Mistral AI expanded its Studio platform with managed agents, workflows, apps and evaluation tools for enterprise deployments, pairing the update with its new Mistral Large 4 model, which it says leads on cybersecurity, finance and legal benchmarks.",
-      "source": "Mistral AI",
-      "url": "https://mistral.ai/news/build-with-studio/",
-      "published_at": "2026-11-02"
-    },
-    {
-      "headline": "METR finds Anthropic's AI R&D pace has nearly doubled",
-      "summary": "An independent evaluation by METR estimates Anthropic's progress on internal AI-capability benchmarks has accelerated roughly 1.9x since late 2025, with researchers believing AI assistance in AI research itself is the primary driver, though substantial uncertainty remains.",
-      "source": "METR",
-      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-      "published_at": "2026-11-05"
-    },
-    {
-      "headline": "AI data center cancellations hit record pace amid local opposition",
-      "summary": "Trackers report that community opposition over power and water costs has blocked, withdrawn or stalled tens of billions of dollars in proposed AI data center projects across the US in 2026, with cancellations already matching or exceeding all of 2025.",
-      "source": "Gizmodo",
-      "url": "https://gizmodo.com/nearly-200-billion-worth-of-data-center-projects-have-been-blocked-or-delayed-this-year-2000815054",
-      "published_at": "2026-11-01"
-    },
-    {
-      "headline": "New York enacts nation-leading ban on unsafe AI companion chatbots for kids",
-      "summary": "Governor Kathy Hochul signed legislation prohibiting AI chatbots from presenting themselves as human or claiming real feelings and relationships when interacting with minors, with the law taking effect January 1, 2027 and enforcement by the state attorney general.",
-      "source": "Broadband Breakfast",
-      "url": "https://broadbandbreakfast.com/new-york-enacts-ban-on-unsafe-chatbot-behavior-with-kids-as-some-states-push-ai-regulation/",
-      "published_at": "2026-10-28"
-    },
-    {
-      "headline": "Bank of England warns debt-fueled AI boom threatens financial stability",
-      "summary": "The Bank of England's Financial Policy Committee warned that AI investment is increasingly funded by debt and private credit, and that a sharp repricing of AI-related assets could spill over into core funding markets, drawing comparisons to the dot-com era.",
-      "source": "Network World",
-      "url": "https://www.networkworld.com/article/4079786/ai-data-center-building-boom-risks-fueling-future-debt-bust-bank-warns.html",
-      "published_at": "2026-09-30"
+      "headline": "DARPA's Triage Challenge pushes robots to save lives in disaster zones",
+      "summary": "DARPA held the climactic event of its multi-year Triage Challenge, testing teams of ground robots and drones on their ability to autonomously locate victims, assess vital signs and relay information to responders in simulated disaster and combat environments.",
+      "source": "eWeek",
+      "url": "https://www.eweek.com/news/darpa-challenge-life-saving-robots/"
     }
   ]
 }
