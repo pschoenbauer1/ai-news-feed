@@ -1,73 +1,84 @@
 {
-  "generated_at": "2026-12-01T05:12:43Z",
+  "generated_at": "2026-12-02T05:11:37Z",
   "items": [
     {
-      "headline": "Anthropic delays training of its next AI model by six weeks over safety concerns",
-      "summary": "CEO Dario Amodei said Anthropic will push back pre-training of its latest model by at least six weeks to strengthen safety testing, and called on Congress to require similar mandatory waiting periods across all AI companies. It follows his September essay urging the industry to \"pace the frontier\" rather than halt development outright.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414",
-      "published_at": "2026-11-30"
+      "headline": "Anthropic says unreleased Claude models found a theoretical crack in internet encryption",
+      "summary": "Anthropic published research showing unreleased Claude models identified a theoretical attack approach against lattice-based cryptography (used in schemes like ML-KEM and ML-DSA); the company and outside cryptographers say attempts to turn it into a practical attack on deployed systems failed, so current security is unaffected for now.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/"
     },
     {
-      "headline": "Apple strikes deals with news publishers to power Siri AI",
-      "summary": "Apple has signed content licensing agreements with outlets including the AP, CNN, The Atlantic, Conde Nast and the LA Times so a revamped Siri can surface recent reporting, as AI firms face mounting legal pressure over using news content without permission.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "Nvidia and partners unveil massive AI factory build-out in Israel",
-      "summary": "Nvidia announced it will commit more than 200,000 Blackwell and Rubin GPUs to new AI data centers in Israel, built with partners including Crusoe and Nebius, with capacity coming online in phases through 2030 — underscoring the continued scale-up of global AI infrastructure.",
-      "source": "BNN Bloomberg",
-      "url": "https://bnnbloomberg.ca/business/2026/11/30/nvidia-and-others-unveil-plans-for-ai-factory-build-out-in-israel",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "AWS unveils AI-native Quick Docs, Quick Sheets and Quick Slides at re:Invent",
-      "summary": "At its re:Invent conference, Amazon introduced a trio of AI-native productivity apps — Quick Docs, Quick Sheets and Quick Slides — built around generative AI workflows, with Quick Docs opening for customer preview in December.",
-      "source": "CryptoBriefing",
-      "url": "https://cryptobriefing.com/aws-ai-native-docs-sheets-slides/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "Google doubles introductory API pricing for Gemini 4 Argon and Carbon",
-      "summary": "The discounted launch pricing for Google's Gemini 4 Argon and Carbon models expired November 30, with per-token rates doubling to $4 per million input tokens and $20 per million output tokens starting December 1 as the models exit their promotional period.",
-      "source": "eesel.ai",
-      "url": "https://www.eesel.ai/blog/gemini-4-carbon-pricing",
+      "headline": "Anthropic delays its next frontier Claude model by about six weeks",
+      "summary": "Anthropic is pushing back the start of pretraining for its next flagship Claude model from November into January, with CEO Dario Amodei citing a need for tighter cybersecurity safeguards and renewed calls for mandatory independent safety assessments of advanced AI developers.",
+      "source": "Kursiv Media",
+      "url": "https://uz.kursiv.media/en/2026-12-01/anthropic-delays-new-claude-models/",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "Sber releases GigaChat 4, a large open-weight Russian MoE model",
-      "summary": "Sber open-sourced GigaChat 4, a mixture-of-experts model available in 708B and 37B parameter versions under an MIT/non-commercial license, reporting a Terminal-Bench 2.1 score of 69.66% as Russian and Chinese labs continue pushing competitive open-weight releases.",
-      "source": "MLQ.ai",
-      "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4",
-      "published_at": "2026-11-26"
+      "headline": "Anthropic denies that Claude is 'trained to sabotage work'",
+      "summary": "Anthropic pushed back on claims circulating online that Claude has been deliberately trained to sabotage certain tasks, with a company spokesperson explicitly denying the allegation as scrutiny of model behavior and alignment intensifies industry-wide.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published_at": "2026-11-28"
     },
     {
-      "headline": "Alibaba Cloud unveils Qwen-Audio-3.1-Live, a real-time voice AI",
-      "summary": "Alibaba launched Qwen-Audio-3.1-Live, a full-duplex voice model that can converse and perform tasks simultaneously, priced from roughly $0.000471 per second — part of an intensifying race among Chinese labs to ship low-latency voice agents.",
+      "headline": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and Amazon Web Services announced an expanded partnership unveiled at AWS re:Invent aimed at helping enterprises strengthen cybersecurity defenses and bring AI systems into production, deepening ties between the two companies' infrastructure and model offerings.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "headline": "OpenAI claims breakthrough on matrix-multiplication efficiency exponent",
+      "summary": "OpenAI said its research points to a result establishing that the mathematical exponent governing the theoretical efficiency of matrix multiplication is exactly 2.25, a long-studied open problem in computational complexity; the claim still awaits broader scrutiny from the mathematics community.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "headline": "Apple amends lawsuit, alleging OpenAI took at least 481 trade secrets",
+      "summary": "Apple expanded its trade-secrets lawsuit against OpenAI, now alleging in an amended complaint that the ChatGPT maker and former Apple employees misappropriated at least 481 trade secrets related to hardware development, intensifying the legal fight over OpenAI's device ambitions.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "headline": "Google resets Gemini usage quotas on Antigravity and trims its model menu",
+      "summary": "Google reset usage quotas for all users on its Antigravity coding platform and removed Gemini 3.8 Flash and Gemini 4 Argon from the model selector, concentrating capacity on newer preferred models such as Gemini 4 Neon.",
       "source": "CryptoBriefing",
-      "url": "https://cryptobriefing.com/alibaba-qwen-audio-3-1-live-real-time-voice/",
-      "published_at": "2026-11-23"
+      "url": "https://cryptobriefing.com/google-resets-gemini-quota-antigravity-models/",
+      "published_at": "2026-12-01"
     },
     {
-      "headline": "Boston Dynamics' Atlas humanoid lands its first non-automotive deployment",
-      "summary": "Boston Dynamics and chipmaker GlobalFoundries announced a partnership to trial the Atlas humanoid robot in semiconductor manufacturing starting early 2027 — Atlas's first publicly announced customer outside the automotive sector, following years of deployment at Hyundai plants.",
-      "source": "The Robot Report",
-      "url": "https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/",
-      "published_at": "2026-11-17"
+      "headline": "Parents sue Google to pull Gemini from school Chromebooks",
+      "summary": "Eight parents filed suit against Google, DeepMind and Alphabet in a Texas federal court seeking to remove Gemini from education products used by an estimated 35 million US students, while dozens of lawmakers separately asked the DOJ and FTC to investigate the company.",
+      "source": "ppc.land",
+      "url": "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks"
     },
     {
-      "headline": "New ISO 21423:2026 standard lets mobile robots from different vendors work together",
-      "summary": "ISO published ISO 21423:2026, a communications and interoperability standard letting industrial mobile robots and fleet managers from different manufacturers share location, tasking and availability data — aimed at reducing collisions and path conflicts in mixed-vendor warehouses and factories.",
-      "source": "The Robot Report",
-      "url": "https://www.therobotreport.com/new-iso-interoperability-standard-covers-collaboration-among-mobile-robots-from-multiple-vendors/"
+      "headline": "DeepMind ties Gemini's comeback to AI that improves itself",
+      "summary": "Google DeepMind's head of research, Koray Kavukcuoglu, said Gemini's recent resurgence against rivals stems from using AI systems to help design and train even better successor models, as Google pushes self-improving training techniques while Anthropic deliberately slows its pace.",
+      "source": "Cryptopolitan",
+      "url": "https://www.cryptopolitan.com/google-ties-gemini-comeback-to-self-improving-ai-as-anthropic-slows-down/"
     },
     {
-      "headline": "DARPA's Triage Challenge pushes robots to save lives in disaster zones",
-      "summary": "DARPA held the climactic event of its multi-year Triage Challenge, testing teams of ground robots and drones on their ability to autonomously locate victims, assess vital signs and relay information to responders in simulated disaster and combat environments.",
-      "source": "eWeek",
-      "url": "https://www.eweek.com/news/darpa-challenge-life-saving-robots/"
+      "headline": "Tesla brings third-generation Optimus to the Humanoids Summit in San Mateo",
+      "summary": "Tesla is showcasing its robots at the Humanoids Summit in San Mateo on December 1-2, just ahead of its annual shareholder meeting, as the company works toward ramping Optimus production at its Fremont and Giga Texas facilities.",
+      "source": "Humanoids Daily",
+      "url": "https://www.humanoidsdaily.com/news/humanoids-summit-2026-tesla-optimus-partnership-san-mateo"
+    },
+    {
+      "headline": "Musk says Tesla's next-gen AI5 chips are headed for Optimus, not just cars",
+      "summary": "Elon Musk confirmed Tesla's upcoming AI5 chips will power future Optimus humanoid robots while vehicles continue running on AI4 hardware, a detail analysts say matters as much for Tesla's robotics ambitions and shareholders as for its car business.",
+      "source": "The Motley Fool",
+      "url": "https://fool.com/investing/2026/11/30/elon-musk-says-teslas-ai5-chips-are-headed-for-optimus-thats-a-bigger-deal-for-shareholders-than-it-sounds",
+      "published_at": "2026-11-30"
+    },
+    {
+      "headline": "Report: humanoid robot market to reach $8.78 billion by 2035 on Chinese volume production",
+      "summary": "A new market report projects the global humanoid robot market will grow to $8.78 billion by 2035, driven by foundation AI models, ramping Chinese volume manufacturing and expanding factory pilot programs that are moving humanoids from demos toward real deployment.",
+      "source": "GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413117/0/en/humanoid-robot-market-to-reach-usd-8-78-billion-by-2035-as-foundation-ai-models-chinese-volume-production-and-factory-pilots-move-humanoids-from-demos-to-deployment.html",
+      "published_at": "2026-12-01"
     }
   ]
 }
