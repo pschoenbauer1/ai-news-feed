@@ -1,84 +1,76 @@
 {
-  "generated_at": "2026-12-02T05:11:37Z",
+  "generated_at": "2026-12-03T00:00:00Z",
   "items": [
     {
-      "headline": "Anthropic says unreleased Claude models found a theoretical crack in internet encryption",
-      "summary": "Anthropic published research showing unreleased Claude models identified a theoretical attack approach against lattice-based cryptography (used in schemes like ML-KEM and ML-DSA); the company and outside cryptographers say attempts to turn it into a practical attack on deployed systems failed, so current security is unaffected for now.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/"
+      "headline": "OpenAI launches GPT-6 Cyber to automate vulnerability research",
+      "summary": "OpenAI released GPT-6 Cyber, a specialized model trained to find software flaws and build working exploits, scoring 48.5% on the ExploitGym benchmark versus 32.1% for its predecessor. OpenAI rated it \"Critical\" risk under its Preparedness Framework, underscoring how fast AI is reshaping both offensive and defensive cybersecurity work.",
+      "source": "Pulse2",
+      "url": "https://pulse2.com/openai-launches-gpt-6-cyber-with-51-performance-improvement-to-advance-ai-powered-cybersecurity-research/",
+      "published_at": "2026-11-05"
     },
     {
-      "headline": "Anthropic delays its next frontier Claude model by about six weeks",
-      "summary": "Anthropic is pushing back the start of pretraining for its next flagship Claude model from November into January, with CEO Dario Amodei citing a need for tighter cybersecurity safeguards and renewed calls for mandatory independent safety assessments of advanced AI developers.",
-      "source": "Kursiv Media",
-      "url": "https://uz.kursiv.media/en/2026-12-01/anthropic-delays-new-claude-models/",
-      "published_at": "2026-12-01"
+      "headline": "OpenAI closes $11B of funding round at $1.25 trillion valuation",
+      "summary": "OpenAI closed the first $11 billion tranche of a new funding round valuing the company at $1.25 trillion, with the total round reportedly targeting up to $20 billion. The figure is roughly 47% above the $852 billion valuation set in its March raise, highlighting investors' continued appetite for AI despite a shrinking target size.",
+      "source": "Nairametrics",
+      "url": "https://nairametrics.com/2026/11/07/openai-secures-11-billion-in-fresh-funding-at-1-25-trillion-valuation/",
+      "published_at": "2026-11-07"
     },
     {
-      "headline": "Anthropic denies that Claude is 'trained to sabotage work'",
-      "summary": "Anthropic pushed back on claims circulating online that Claude has been deliberately trained to sabotage certain tasks, with a company spokesperson explicitly denying the allegation as scrutiny of model behavior and alignment intensifies industry-wide.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "published_at": "2026-11-28"
+      "headline": "Anthropic launches Claude Fable 5.2 and Mythos 5.2 ahead of IPO",
+      "summary": "Anthropic released upgraded Fable 5.2 and Mythos 5.2 models that run up to 30% faster on complex tasks like coding while costing 20% less, with Mythos 5.2 limited to vetted partners under its Cyber and Life Sciences verification programs. The release lands just ahead of the company's planned IPO, its latest move to compete with OpenAI and Google on cost and capability.",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/anthropic-releases-claude-fable-mythos-5-2/",
+      "published_at": "2026-11-09"
     },
     {
-      "headline": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and Amazon Web Services announced an expanded partnership unveiled at AWS re:Invent aimed at helping enterprises strengthen cybersecurity defenses and bring AI systems into production, deepening ties between the two companies' infrastructure and model offerings.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+      "headline": "Anthropic drops blanket pledge to pause scaling of risky models",
+      "summary": "Anthropic revised its Responsible Scaling Policy, walking back an earlier commitment to pause or delay deployment whenever model capabilities outpace its safety measures, keeping only a narrower delay commitment. The shift reflects competitive pressure as rivals race ahead, raising fresh questions about how AI labs balance safety pledges against market pace.",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/anthropic-ditches-its-defining-safety-promise-to-pause-dangerous-ai-development-because-its-basically-pointless-when-everybody-else-is-blazing-ahead/"
     },
     {
-      "headline": "OpenAI claims breakthrough on matrix-multiplication efficiency exponent",
-      "summary": "OpenAI said its research points to a result establishing that the mathematical exponent governing the theoretical efficiency of matrix multiplication is exactly 2.25, a long-studied open problem in computational complexity; the claim still awaits broader scrutiny from the mathematics community.",
-      "source": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
-      "published_at": "2026-12-02"
+      "headline": "Sierra raises $1.75B Series F at $30B valuation",
+      "summary": "Enterprise AI-agent startup Sierra, co-founded by Bret Taylor, raised a $1.75 billion Series F led by Greenoaks and Lightspeed, roughly doubling its valuation to $30 billion in under six months. The company says annual recurring revenue has topped $400 million, a sign of how quickly customer-service AI agents are becoming a major enterprise software category.",
+      "source": "VKTR",
+      "url": "https://www.vktr.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/",
+      "published_at": "2026-11-23"
     },
     {
-      "headline": "Apple amends lawsuit, alleging OpenAI took at least 481 trade secrets",
-      "summary": "Apple expanded its trade-secrets lawsuit against OpenAI, now alleging in an amended complaint that the ChatGPT maker and former Apple employees misappropriated at least 481 trade secrets related to hardware development, intensifying the legal fight over OpenAI's device ambitions.",
-      "source": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
-      "published_at": "2026-12-02"
+      "headline": "Meta's pocket-sized Muse Charm AI gadget set to ship in December",
+      "summary": "Meta previewed Muse Charm, a roughly $300 keychain-sized AI companion device that connects to its Muse AI agent for voice conversations and visual feedback without needing a phone, expected to ship in December 2026. It follows a wave of AI hardware attempts, including Humane's AI Pin and the Rabbit R1, that drew mixed reception.",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/wearables/metas-muse-charm-puts-an-ai-assistant-on-your-keychain-no-phone-required/"
     },
     {
-      "headline": "Google resets Gemini usage quotas on Antigravity and trims its model menu",
-      "summary": "Google reset usage quotas for all users on its Antigravity coding platform and removed Gemini 3.8 Flash and Gemini 4 Argon from the model selector, concentrating capacity on newer preferred models such as Gemini 4 Neon.",
-      "source": "CryptoBriefing",
-      "url": "https://cryptobriefing.com/google-resets-gemini-quota-antigravity-models/",
-      "published_at": "2026-12-01"
+      "headline": "\"Stop The AI Race\" protests hit roughly 20 cities ahead of APEC summit",
+      "summary": "Activists rallied outside OpenAI's San Francisco headquarters and in about 20 cities worldwide on November 14, demanding a treaty to slow advanced AI development ahead of a planned meeting between the US and Chinese presidents at the APEC summit in Shenzhen. It marked the first globally coordinated action by the Stop The AI Race movement, reflecting growing public unease over the pace of frontier AI development.",
+      "source": "Latin Times",
+      "url": "https://www.latintimes.com/protesters-demand-treaty-halt-advanced-ai-development-601363",
+      "published_at": "2026-11-14"
     },
     {
-      "headline": "Parents sue Google to pull Gemini from school Chromebooks",
-      "summary": "Eight parents filed suit against Google, DeepMind and Alphabet in a Texas federal court seeking to remove Gemini from education products used by an estimated 35 million US students, while dozens of lawmakers separately asked the DOJ and FTC to investigate the company.",
-      "source": "ppc.land",
-      "url": "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks"
+      "headline": "Waymo and Zoox push robotaxi service into more US cities",
+      "summary": "Waymo and Zoox both announced expansions of their driverless robotaxi operations into additional US metro areas, continuing a rapid scale-up even as Waymo faces a federal safety investigation and a vehicle recall. The moves signal that autonomous ride-hailing is moving from pilot programs toward broader commercial availability across the country.",
+      "source": "KTVU (FOX)",
+      "url": "https://www.ktvu.com/news/driverless-robotaxis-expand-more-us-cities"
     },
     {
-      "headline": "DeepMind ties Gemini's comeback to AI that improves itself",
-      "summary": "Google DeepMind's head of research, Koray Kavukcuoglu, said Gemini's recent resurgence against rivals stems from using AI systems to help design and train even better successor models, as Google pushes self-improving training techniques while Anthropic deliberately slows its pace.",
-      "source": "Cryptopolitan",
-      "url": "https://www.cryptopolitan.com/google-ties-gemini-comeback-to-self-improving-ai-as-anthropic-slows-down/"
+      "headline": "EU reaches deal to delay AI Act's high-risk rules to December 2027",
+      "summary": "EU lawmakers agreed under the \"Digital Omnibus\" to push back stand-alone high-risk AI obligations under the AI Act to December 2, 2027, and rules for high-risk AI embedded in regulated products to August 2028, citing missing technical standards and guidance. The delay gives companies more runway to comply but drew criticism from advocates who say it lets high-risk systems avoid oversight longer than intended.",
+      "source": "Pinsent Masons (Out-Law)",
+      "url": "https://www.pinsentmasons.com/out-law/news/rules-high-risk-ai-delayed-under-eu-omnibus-deal"
     },
     {
-      "headline": "Tesla brings third-generation Optimus to the Humanoids Summit in San Mateo",
-      "summary": "Tesla is showcasing its robots at the Humanoids Summit in San Mateo on December 1-2, just ahead of its annual shareholder meeting, as the company works toward ramping Optimus production at its Fremont and Giga Texas facilities.",
-      "source": "Humanoids Daily",
-      "url": "https://www.humanoidsdaily.com/news/humanoids-summit-2026-tesla-optimus-partnership-san-mateo"
+      "headline": "China's humanoid robot makers race from demos to factory floors",
+      "summary": "Unitree became the first humanoid robot maker to list on China's A-share market, with shares surging over 460% on debut, while its CEO predicted robots are nearing a \"ChatGPT moment\" for embodied AI reasoning. The milestone highlights how quickly Chinese robotics firms are scaling commercial production and capital-markets ambitions alongside US rivals like Figure AI.",
+      "source": "The Standard (Hong Kong)",
+      "url": "https://www.thestandard.com.hk/innovation/article/340485/Robots-poised-for-ChatGPT-moment-Unitree-CEO-says"
     },
     {
-      "headline": "Musk says Tesla's next-gen AI5 chips are headed for Optimus, not just cars",
-      "summary": "Elon Musk confirmed Tesla's upcoming AI5 chips will power future Optimus humanoid robots while vehicles continue running on AI4 hardware, a detail analysts say matters as much for Tesla's robotics ambitions and shareholders as for its car business.",
-      "source": "The Motley Fool",
-      "url": "https://fool.com/investing/2026/11/30/elon-musk-says-teslas-ai5-chips-are-headed-for-optimus-thats-a-bigger-deal-for-shareholders-than-it-sounds",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "Report: humanoid robot market to reach $8.78 billion by 2035 on Chinese volume production",
-      "summary": "A new market report projects the global humanoid robot market will grow to $8.78 billion by 2035, driven by foundation AI models, ramping Chinese volume manufacturing and expanding factory pilot programs that are moving humanoids from demos toward real deployment.",
-      "source": "GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413117/0/en/humanoid-robot-market-to-reach-usd-8-78-billion-by-2035-as-foundation-ai-models-chinese-volume-production-and-factory-pilots-move-humanoids-from-demos-to-deployment.html",
-      "published_at": "2026-12-01"
+      "headline": "Zhipu and Alibaba fuel China's open-weight AI model race",
+      "summary": "Zhipu AI's GLM-5.3 and Alibaba's Qwen3.8 model family have intensified competition among Chinese labs to release cost-efficient, high-performing open-weight models, with GLM-5.2 earlier drawing comparisons to a new \"DeepSeek moment\" for coding reliability. The trend keeps pressure on Western labs as Chinese open models increasingly rival proprietary systems on benchmarks at a fraction of the cost.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/big-tech/article/3358434/chinas-zhipu-ai-sparks-new-deepseek-moment-cost-effective-coding-model"
     }
   ]
 }
