@@ -1,88 +1,75 @@
 {
-  "generated_at": "2026-12-04T00:00:00Z",
+  "generated_at": "2026-12-05T06:00:00Z",
   "items": [
     {
-      "headline": "Nvidia CEO Jensen Huang testifies before Senate Banking Committee on AI chip export controls",
-      "summary": "Huang faced public questioning on whether advanced Nvidia AI chips reached China despite US export restrictions, and denied giving sensitive company information to a former executive suspected of ties to Beijing. The hearing is central to an intensifying Washington debate over how tightly to restrict AI chip sales to China.",
-      "source": "TheWrap",
-      "url": "https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "headline": "Nvidia unveils new export-control compliance program ahead of Huang's Congressional hearings",
-      "summary": "Nvidia announced a fresh set of national-security and export-control compliance measures a day before Huang began a series of hearings on AI chip sales to China, a notable shift for an executive who had long lobbied against tighter restrictions.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "EU AI Act bans AI-generated sexual deepfakes and CSAM-generating tools",
-      "summary": "Two new Article 5 prohibitions took effect under the EU AI Act, outlawing AI systems designed to generate non-consensual intimate imagery, 'nudification' tools, and child sexual abuse material, with fines of up to 7% of global turnover for violations.",
-      "source": "The Brussels Times",
-      "url": "https://www.brusselstimes.com/2208963/eu-bans-ai-generated-sexual-deepfakes-as-high-risk-rules-face-delays",
+      "headline": "Google launches Gemini 4 Live and Live Translate with near-instant voice responses",
+      "summary": "Google released two real-time audio models: Gemini 4 Live, which produces a first spoken response in 0.39 seconds (down from 1.18s), and Gemini 4 Live Translate, offering simultaneous interpretation across more than 70 languages. The launch undercuts rivals like ElevenLabs and OpenAI's voice models on latency and price.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
       "published_at": "2026-12-02"
     },
     {
-      "headline": "Anthropic delays pretraining of its next frontier Claude model to focus on safety",
-      "summary": "In an essay titled 'We Must Pace the Frontier, Part 2,' CEO Dario Amodei said Anthropic pushed back the start of pretraining its next flagship model by at least six weeks, from November to January 2027, to improve model-weight security and alignment work, calling the move proactive rather than a response to any incident.",
-      "source": "VKTR",
-      "url": "https://www.vktr.com/ai-market/anthropic-delays-its-next-model-asks-congress-for-ai-speed-limit/",
-      "published_at": "2026-11-30"
+      "headline": "Gemini 4 Neon now powers Google's AI Mode in Search",
+      "summary": "Google confirmed its newer Gemini 4 Neon model is now available to power AI Mode in Search for AI Pro and AI Ultra subscribers alongside the existing Gemini 4 Carbon option, while the free tier still defaults to the cheaper Gemini 4 Hydrogen model.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "published_at": "2026-12-04"
     },
     {
-      "headline": "Anthropic says unreleased Claude models found a theoretical weakness in post-quantum encryption",
-      "summary": "Anthropic published four papers showing that internal Claude models helped discover a quantum algorithm targeting the math underlying NIST's ML-KEM and ML-DSA post-quantum standards; outside cryptographers say the attack is purely theoretical and far too slow to threaten real-world systems, but called it a useful early warning.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc",
+      "headline": "OpenAI's Brockman tells staff to brace for scrutiny as a public company",
+      "summary": "OpenAI President Greg Brockman told employees in an internal memo to prepare for heightened public scrutiny as the company moves toward being publicly traded, while reassuring staff that free and low-cost ChatGPT tiers, subsidized partly by ads, are staying.",
+      "source": "CNBC",
+      "url": "https://cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "published_at": "2026-12-04"
+    },
+    {
+      "headline": "OpenAI and AWS expand partnership to put GPT-6 Cyber models on Bedrock",
+      "summary": "Announced at AWS re:Invent, OpenAI and Amazon Web Services are deepening their cybersecurity collaboration, giving eligible enterprise customers access to GPT-6 Cyber and related 'Daybreak' models on Amazon Bedrock plus up to $25 million in OpenAI-funded AWS credits for defensive security work.",
+      "source": "GeekWire",
+      "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "FCC conditionally approves SpaceX's 1-million-satellite 'Starmind' orbital AI data center plan",
-      "summary": "US regulators granted SpaceX conditional approval to deploy up to a million satellites carrying AI data center hardware across six orbital shells, the first such approval of its kind, though the company itself cautions the underlying technology remains unproven.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/25/us-grants-spacex-approval-for-1-million-space-data-centres",
-      "published_at": "2026-11-25"
+      "headline": "Anthropic's Amodei delays next frontier model, pushes for mandatory AI safety law",
+      "summary": "In a follow-up essay, 'We Must Pace the Frontier, Part 2,' Anthropic CEO Dario Amodei disclosed the company has pushed back pretraining of its next flagship model by at least six weeks and urged lawmakers to mandate independent evaluators embedded at frontier AI companies.",
+      "source": "BizPacReview",
+      "url": "https://www.bizpacreview.com/2026/11/30/pace-the-frontier-part-2-anthropic-ceo-says-no-one-should-trust-big-tech-in-ai-slow-down-sequel-1669326/",
+      "published_at": "2026-11-30"
     },
     {
-      "headline": "Isomorphic Labs raises $5 billion to scale its AI drug-design engine",
-      "summary": "The DeepMind spinout closed a record-setting Series C round to expand IsoDDE, its AI system for designing drug candidates, which it says more than doubles AlphaFold 3's accuracy on the hardest protein-ligand prediction tasks as it pushes toward its first clinical trials.",
-      "source": "HPCwire / AIwire",
-      "url": "https://www.hpcwire.com/aiwire/2026/11/17/isomorphic-labs-announces-5b-series-c-funding/",
-      "published_at": "2026-11-17"
+      "headline": "Anthropic shares extend post-IPO rally",
+      "summary": "Shares of Anthropic (Nasdaq: ANT) kept climbing in the weeks after its record-setting Nasdaq debut, with fresh coverage this week examining whether the AI stock remains a buy after roughly a 34% rally over the prior week.",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/04/anthropic-just-got-more-good-news-is-the-ai-stock-a-buy/",
+      "published_at": "2026-12-04"
     },
     {
-      "headline": "Study finds little public evidence frontier AI labs act on third-party safety findings",
-      "summary": "A Belfer Center analysis of 1,120 risk findings across 449 independent evaluation reports concludes there is limited public, verifiable evidence that major AI developers consistently respond to problems flagged by outside safety researchers, raising questions about the effectiveness of voluntary third-party oversight.",
-      "source": "Belfer Center (Harvard Kennedy School)",
-      "url": "https://www.belfercenter.org/research-analysis/do-frontier-ai-developers-act-third-party-risk-findings",
-      "published_at": "2026-11"
+      "headline": "Anthropic research suggests AI models could threaten post-quantum encryption",
+      "summary": "New Anthropic research indicates advanced AI models may be able to find weaknesses in some post-quantum-resistant cryptographic schemes (though not RSA), prompting OpenAI to reportedly tell staff to stop using its models for cryptography-breaking research and spurring cryptographers to form an incident review group.",
+      "source": "Defense One",
+      "url": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
+      "published_at": "2026-12-01"
     },
     {
-      "headline": "Music publisher Reservoir sues Anthropic and Suno over AI training on song lyrics",
-      "summary": "Reservoir Media filed suit alleging Claude was trained on lyrics from 853 copyrighted compositions without permission, seeking roughly $151 million in damages; it is the fifth major music-industry copyright suit against Anthropic, following earlier cases from Universal, Concord, ABKCO, Sony and Warner.",
-      "source": "RouteNote",
-      "url": "https://routenote.com/radar/reservoir-sues-suno-and-anthropic-over-ai-music-copyright-seeking-nearly-338-million/",
-      "published_at": "2026-10-21"
+      "headline": "China imposes export license requirements on advanced legged robots",
+      "summary": "Beijing announced export controls, effective December 29, requiring licenses for heavy, fast, or communications-equipped legged robots and related joints and software, citing national security; the rules mostly spare finished bipedal humanoids but still cover their software and underlying technology.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
+      "published_at": "2026-11-30"
     },
     {
-      "headline": "China's open-weight models now account for roughly 30% of global AI usage",
-      "summary": "A review of adoption data found Chinese open-weight model families, led by Alibaba's Qwen and DeepSeek, now make up about a third of worldwide AI usage, with Qwen alone underpinning more than 150,000 derivative models on Hugging Face.",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3335602/chinas-open-source-models-make-30-global-ai-usage-led-qwen-and-deepseek",
-      "published_at": "2026-10"
+      "headline": "Robotics industry notches a Nasdaq debut and a blocked Chinese acquisition in November",
+      "summary": "The Robot Report's monthly roundup highlights a prominent U.S. humanoid-robot developer's debut on the Nasdaq and a major sector acquisition blocked by Chinese regulators, alongside the new Chinese export controls on robotics technology.",
+      "source": "The Robot Report",
+      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "published_at": "2026-12-01"
     },
     {
-      "headline": "Google launches Playground, an AI tool for building browser games from text prompts",
-      "summary": "Google Labs released an experimental platform that lets users describe a game idea in natural language and immediately play and refine the AI-generated result, with community publishing, safety screening, and planned integration with Unity's AI game-creation tools.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/10/07/google-experiments-with-an-ai-powered-gaming-platform/",
-      "published_at": "2026-10-07"
-    },
-    {
-      "headline": "Conflicting reports on Tesla's Optimus humanoid robot production plans",
-      "summary": "Tesla has said it is ramping Optimus production toward a goal of 20,000 units per week by 2027, even as other reports describe a pause in mass production over hand-design problems, underscoring how contested progress claims remain in the humanoid-robot race against rivals like Figure and Unitree.",
-      "source": "TechRadar",
-      "url": "https://techradar.com/ai-platforms-assistants/unitree-says-its-self-evolving-robots-are-the-next-big-leap-for-humanoids-as-tesla-optimus-production-ramps-up-to-hit-20-000-robots-a-week"
+      "headline": "EU AI Act's ban on 'nudifying' apps and new transparency duties take effect",
+      "summary": "Two sets of obligations under the EU AI Act came into force on December 2: a ban on AI systems designed to create or manipulate non-consensual intimate imagery and CSAM, and content-marking/transparency requirements under Article 50(2) for providers of AI systems already on the market.",
+      "source": "White & Case",
+      "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act",
+      "published_at": "2026-12-02"
     }
   ]
 }
