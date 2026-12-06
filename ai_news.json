@@ -1,75 +1,68 @@
 {
-  "generated_at": "2026-12-05T06:00:00Z",
+  "generated_at": "2026-12-06T05:12:00Z",
   "items": [
     {
-      "headline": "Google launches Gemini 4 Live and Live Translate with near-instant voice responses",
-      "summary": "Google released two real-time audio models: Gemini 4 Live, which produces a first spoken response in 0.39 seconds (down from 1.18s), and Gemini 4 Live Translate, offering simultaneous interpretation across more than 70 languages. The launch undercuts rivals like ElevenLabs and OpenAI's voice models on latency and price.",
-      "source": "VentureBeat",
-      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "headline": "EU AI Act's ban on deepfake nudify apps and new transparency duties take effect",
+      "summary": "New obligations under the EU's AI Act Digital Omnibus amendment kicked in on December 2: a ban on AI systems designed to create non-consensual intimate imagery and CSAM, plus Article 50(2) content-marking and transparency requirements for generative AI providers already on the market.",
+      "source": "CASRAI",
+      "url": "https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50",
       "published_at": "2026-12-02"
     },
     {
-      "headline": "Gemini 4 Neon now powers Google's AI Mode in Search",
-      "summary": "Google confirmed its newer Gemini 4 Neon model is now available to power AI Mode in Search for AI Pro and AI Ultra subscribers alongside the existing Gemini 4 Carbon option, while the free tier still defaults to the cheaper Gemini 4 Hydrogen model.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "headline": "Congressional Democrats plan a push for federal AI regulation in 2027",
+      "summary": "With an eye on retaking the House majority in 2027, Congressional Democrats are drafting a broader federal AI safety and oversight agenda, setting up a clash with a competing GOP-backed proposal that would preempt state AI laws for several years.",
+      "source": "Daily Herald",
+      "url": "https://www.dailyherald.com/2026/12/04/democrats-artificial-intelligence-safety/",
       "published_at": "2026-12-04"
     },
     {
-      "headline": "OpenAI's Brockman tells staff to brace for scrutiny as a public company",
-      "summary": "OpenAI President Greg Brockman told employees in an internal memo to prepare for heightened public scrutiny as the company moves toward being publicly traded, while reassuring staff that free and low-cost ChatGPT tiers, subsidized partly by ads, are staying.",
-      "source": "CNBC",
-      "url": "https://cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "OpenAI and AWS expand partnership to put GPT-6 Cyber models on Bedrock",
-      "summary": "Announced at AWS re:Invent, OpenAI and Amazon Web Services are deepening their cybersecurity collaboration, giving eligible enterprise customers access to GPT-6 Cyber and related 'Daybreak' models on Amazon Bedrock plus up to $25 million in OpenAI-funded AWS credits for defensive security work.",
-      "source": "GeekWire",
-      "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "headline": "Anthropic's Amodei delays next frontier model, pushes for mandatory AI safety law",
-      "summary": "In a follow-up essay, 'We Must Pace the Frontier, Part 2,' Anthropic CEO Dario Amodei disclosed the company has pushed back pretraining of its next flagship model by at least six weeks and urged lawmakers to mandate independent evaluators embedded at frontier AI companies.",
-      "source": "BizPacReview",
-      "url": "https://www.bizpacreview.com/2026/11/30/pace-the-frontier-part-2-anthropic-ceo-says-no-one-should-trust-big-tech-in-ai-slow-down-sequel-1669326/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "Anthropic shares extend post-IPO rally",
-      "summary": "Shares of Anthropic (Nasdaq: ANT) kept climbing in the weeks after its record-setting Nasdaq debut, with fresh coverage this week examining whether the AI stock remains a buy after roughly a 34% rally over the prior week.",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/04/anthropic-just-got-more-good-news-is-the-ai-stock-a-buy/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "Anthropic research suggests AI models could threaten post-quantum encryption",
-      "summary": "New Anthropic research indicates advanced AI models may be able to find weaknesses in some post-quantum-resistant cryptographic schemes (though not RSA), prompting OpenAI to reportedly tell staff to stop using its models for cryptography-breaking research and spurring cryptographers to form an incident review group.",
-      "source": "Defense One",
-      "url": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "headline": "China imposes export license requirements on advanced legged robots",
-      "summary": "Beijing announced export controls, effective December 29, requiring licenses for heavy, fast, or communications-equipped legged robots and related joints and software, citing national security; the rules mostly spare finished bipedal humanoids but still cover their software and underlying technology.",
+      "headline": "Cognition raises over $3 billion at a $78 billion valuation",
+      "summary": "The maker of the Devin coding agent closed its third funding round of the year, tripling its valuation from May, with new capital earmarked for AI agents that work as software teams and tools to secure AI-generated code.",
       "source": "The Next Web",
-      "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
-      "published_at": "2026-11-30"
+      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+      "published_at": "2026-12-03"
     },
     {
-      "headline": "Robotics industry notches a Nasdaq debut and a blocked Chinese acquisition in November",
-      "summary": "The Robot Report's monthly roundup highlights a prominent U.S. humanoid-robot developer's debut on the Nasdaq and a major sector acquisition blocked by Chinese regulators, alongside the new Chinese export controls on robotics technology.",
-      "source": "The Robot Report",
-      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "headline": "Meta launches Muse Charm, a $299 pocket device for its AI agent",
+      "summary": "Meta began selling a dedicated, stopwatch-sized hardware companion for its Muse AI agent, bundled with cellular service, letting users book appointments, track airfares and shop by talking to the device directly rather than through a phone app.",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "F5 to acquire AI agent security startup Zenity for about $700 million",
+      "summary": "F5 said it plans to buy Zenity, a firm that tracks an AI agent's identity and intended tasks, folding that context into F5's own inline security controls to help enterprises govern increasingly autonomous AI agents across cloud and on-prem systems.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/?p=548653",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "DoorDash says AI-assisted cyberattack exposed customer data",
+      "summary": "DoorDash disclosed that attackers used automated AI tools to breach its systems and access customers' names, phone numbers, emails and delivery addresses, though it says payment and bank details were not compromised; the company is expanding its own AI-based security defenses in response.",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/doordash-says-customer-data-exposed-in-ai-assisted-cyber-breach/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "Amazon unveils Ergo, a 1.1-trillion-parameter open-weight AI model",
+      "summary": "At AWS re:Invent, Amazon released its first internally developed open-weight model, a mixture-of-experts system aimed at coding and agentic workloads, as a free-to-download alternative to Chinese open models and a way to keep enterprise data off third-party model providers.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "EU AI Act's ban on 'nudifying' apps and new transparency duties take effect",
-      "summary": "Two sets of obligations under the EU AI Act came into force on December 2: a ban on AI systems designed to create or manipulate non-consensual intimate imagery and CSAM, and content-marking/transparency requirements under Article 50(2) for providers of AI systems already on the market.",
-      "source": "White & Case",
-      "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act",
+      "headline": "Claude Managed Agents for Amazon Bedrock enters public preview",
+      "summary": "Anthropic and AWS launched a preview letting enterprises run Claude-powered agents directly inside their existing AWS environment, part of a wave of re:Invent announcements framing autonomous AI agents as a new category of cloud infrastructure user.",
+      "source": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
       "published_at": "2026-12-02"
+    },
+    {
+      "headline": "Musk tells Tesla shareholders Optimus could become ~80% of revenue",
+      "summary": "At Tesla's shareholder meeting, Elon Musk said the Optimus humanoid robot program could eventually account for roughly 80% of the company's revenue and that consumers hoping to buy one should expect availability in about a year, as Tesla pushes to scale robot production.",
+      "source": "Humanoids Daily",
+      "url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+      "published_at": "2026-12-03"
     }
   ]
 }
