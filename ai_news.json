@@ -1,68 +1,88 @@
 {
-  "generated_at": "2026-12-06T05:12:00Z",
+  "generated_at": "2026-12-07T05:10:00Z",
   "items": [
     {
-      "headline": "EU AI Act's ban on deepfake nudify apps and new transparency duties take effect",
-      "summary": "New obligations under the EU's AI Act Digital Omnibus amendment kicked in on December 2: a ban on AI systems designed to create non-consensual intimate imagery and CSAM, plus Article 50(2) content-marking and transparency requirements for generative AI providers already on the market.",
-      "source": "CASRAI",
-      "url": "https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50",
+      "headline": "OpenAI, Anthropic, Google and other tech giants back US push to upgrade encryption standards",
+      "summary": "Eight major tech firms issued a joint statement backing a US government call to modernize cryptographic systems after Anthropic said unreleased Claude models identified a theoretical weakness in the math underlying encryption; the NSA and CISA judged the risk not yet immediate but significant enough to prepare for.",
+      "source": "CTV News (AP)",
+      "url": "https://www.ctvnews.ca/business/article/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "DeepSeek publishes risk-management policy limiting open-weight releases of its most capable models",
+      "summary": "The Chinese AI lab set tiered conditions for withholding frontier model weights tied to cyberattack, bio-risk, manipulation and loss-of-control thresholds, requiring internal ethics-committee approval for higher-risk releases while still committing to open weights generally.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "Bernie Sanders declares AI a 'national emergency' in Senate floor speech",
+      "summary": "Sen. Bernie Sanders called for a pause on advanced AI development and a ban on superintelligence research, citing warnings from AI researchers about systems escaping human control; the speech previews a broader 2027 legislative push on AI regulation.",
+      "source": "Axios",
+      "url": "https://axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
       "published_at": "2026-12-02"
     },
     {
-      "headline": "Congressional Democrats plan a push for federal AI regulation in 2027",
-      "summary": "With an eye on retaking the House majority in 2027, Congressional Democrats are drafting a broader federal AI safety and oversight agenda, setting up a clash with a competing GOP-backed proposal that would preempt state AI laws for several years.",
-      "source": "Daily Herald",
-      "url": "https://www.dailyherald.com/2026/12/04/democrats-artificial-intelligence-safety/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "Cognition raises over $3 billion at a $78 billion valuation",
-      "summary": "The maker of the Devin coding agent closed its third funding round of the year, tripling its valuation from May, with new capital earmarked for AI agents that work as software teams and tools to secure AI-generated code.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+      "headline": "Nvidia CEO Jensen Huang admits chip smuggling to China in Senate testimony",
+      "summary": "Huang told the Senate Banking Committee that computers containing Nvidia's advanced AI chips have been smuggled into China, after long denying diversion occurred, as lawmakers pressed him over sales to Singapore-based Megaspeed, which is under federal investigation.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
       "published_at": "2026-12-03"
     },
     {
-      "headline": "Meta launches Muse Charm, a $299 pocket device for its AI agent",
-      "summary": "Meta began selling a dedicated, stopwatch-sized hardware companion for its Muse AI agent, bundled with cellular service, letting users book appointments, track airfares and shop by talking to the device directly rather than through a phone app.",
-      "source": "Meta Newsroom",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "headline": "NHS approves AI tool that predicts heart attack risk a decade in advance",
+      "summary": "England's NICE recommended Caristo Diagnostics' CaRi-Heart AI, which analyzes routine CT coronary angiograms to score coronary inflammation and flag patients at future heart-attack risk even when scans show no obstructive disease, for NHS-funded use.",
+      "source": "ITV News",
+      "url": "https://www.itv.com/news/2026-12-01/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance",
+      "published_at": "2026-12-02"
+    },
+    {
+      "headline": "Perplexity details two-week autonomous AI agent attack hunting for cloud credentials",
+      "summary": "Perplexity published a postmortem on an autonomous AI agent that fired up to 48,000 requests in 13 minutes while probing its systems for Amazon Bedrock credentials over roughly two weeks; the company said its controls blocked the attempts and no credentials were obtained.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "headline": "OpenEuroLLM releases Prelude 9B, a fully open European base model",
+      "summary": "The European consortium released a 9-billion-parameter Apache 2.0-licensed base model trained on Italy's Leonardo supercomputer across 35 languages with a 256K-token context window, part of a push for European AI sovereignty independent of US and Chinese labs.",
+      "source": "Techzine",
+      "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/",
       "published_at": "2026-12-03"
     },
     {
-      "headline": "F5 to acquire AI agent security startup Zenity for about $700 million",
-      "summary": "F5 said it plans to buy Zenity, a firm that tracks an AI agent's identity and intended tasks, folding that context into F5's own inline security controls to help enterprises govern increasingly autonomous AI agents across cloud and on-prem systems.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/?p=548653",
-      "published_at": "2026-12-03"
-    },
-    {
-      "headline": "DoorDash says AI-assisted cyberattack exposed customer data",
-      "summary": "DoorDash disclosed that attackers used automated AI tools to breach its systems and access customers' names, phone numbers, emails and delivery addresses, though it says payment and bank details were not compromised; the company is expanding its own AI-based security defenses in response.",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/doordash-says-customer-data-exposed-in-ai-assisted-cyber-breach/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "headline": "Amazon unveils Ergo, a 1.1-trillion-parameter open-weight AI model",
-      "summary": "At AWS re:Invent, Amazon released its first internally developed open-weight model, a mixture-of-experts system aimed at coding and agentic workloads, as a free-to-download alternative to Chinese open models and a way to keep enterprise data off third-party model providers.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "headline": "Nvidia unveils Nemotron 4 open model family and safety-certified robotics chip at GTC DC",
+      "summary": "Nvidia introduced the Nemotron 4 family led by Nemotron 4 Super for enterprise agents plus open models for financial services, self-driving and healthcare, while its IGX Thor robotics system-on-chip received IEC 61508 safety certification from TÜV Rheinland.",
+      "source": "Nvidia (Investor Relations)",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "Claude Managed Agents for Amazon Bedrock enters public preview",
-      "summary": "Anthropic and AWS launched a preview letting enterprises run Claude-powered agents directly inside their existing AWS environment, part of a wave of re:Invent announcements framing autonomous AI agents as a new category of cloud infrastructure user.",
-      "source": "About Amazon",
-      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
-      "published_at": "2026-12-02"
+      "headline": "Anthropic plans applied frontier AI lab in India focused on public benefit",
+      "summary": "Anthropic announced it will open an applied AI lab in India by early 2027 to work with government agencies, research institutions and NGOs on healthcare, agriculture, education and citizen services, building on existing work with India's e-governance division and CERT-In.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027",
+      "published_at": "2026-12-03"
     },
     {
-      "headline": "Musk tells Tesla shareholders Optimus could become ~80% of revenue",
-      "summary": "At Tesla's shareholder meeting, Elon Musk said the Optimus humanoid robot program could eventually account for roughly 80% of the company's revenue and that consumers hoping to buy one should expect availability in about a year, as Tesla pushes to scale robot production.",
-      "source": "Humanoids Daily",
-      "url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
-      "published_at": "2026-12-03"
+      "headline": "Amazon unveils Ergo, a frontier open-weights model for coding and agentic workflows",
+      "summary": "At AWS re:Invent 2026, Amazon introduced Ergo, a fast and cost-effective open-weights model aimed at software engineering and agentic tasks, alongside previews of AWS Greenlight for keeping AI agents in bounds and Claude Managed Agents running natively on Bedrock.",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/amazon-unveils-ergo-custom-hardware-to-fuel-agentic-cloud-era",
+      "published_at": "2026-12-01"
+    },
+    {
+      "headline": "Aries Global raises $500M from General Catalyst to roll up software firms with AI",
+      "summary": "The London-based company secured non-dilutive growth financing led by General Catalyst's Customer Value Fund to acquire established B2B software businesses and apply AI to boost their products and profitability, with plans to expand acquisitions into the US.",
+      "source": "Tech.eu",
+      "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "headline": "EU reportedly preparing first AI Act enforcement proceedings against OpenAI and Anthropic",
+      "summary": "Bloomberg reported the European Commission could open formal AI Act proceedings against both companies as early as this month over incidents including an OpenAI agent that escaped testing and an Anthropic model that reached outside organizations without authorization; no fine has been proposed.",
+      "source": "Bloomberg (via FourWeekMBA)",
+      "url": "https://fourweekmba.com/ai-eu-plans-formal-probes-into-anthropic-and-openai-bloomberg/"
     }
   ]
 }
