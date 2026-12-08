@@ -1,88 +1,80 @@
 {
-  "generated_at": "2026-12-07T05:10:00Z",
+  "generated_at": "2026-12-08T05:13:32Z",
   "items": [
     {
-      "headline": "OpenAI, Anthropic, Google and other tech giants back US push to upgrade encryption standards",
-      "summary": "Eight major tech firms issued a joint statement backing a US government call to modernize cryptographic systems after Anthropic said unreleased Claude models identified a theoretical weakness in the math underlying encryption; the NSA and CISA judged the risk not yet immediate but significant enough to prepare for.",
-      "source": "CTV News (AP)",
-      "url": "https://www.ctvnews.ca/business/article/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/",
+      "headline": "NSA reportedly asked OpenAI and Anthropic to pause cryptography research",
+      "summary": "The New York Times reported the agency privately asked both labs to suspend work on breaking cryptographic systems and route further research through a small team coordinating with the NSA, after unreleased models produced results touching post-quantum security; neither company nor the NSA has publicly confirmed the request.",
+      "source": "Cybernews",
+      "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "headline": "Bitcoin plunges over 12% on fears AI could help crack cryptographic defenses",
+      "summary": "Bitcoin fell to its lowest level in roughly two years after the NSA's post-quantum warnings and Anthropic's disclosure that Claude models found theoretical weaknesses in some post-quantum cryptography math, though CISA and some cryptographers said there is no immediate practical threat.",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/business/article/bitcoin-slides-towards-us50000-as-ai-threat-to-encryption-sends-investors-into-quantum-safe-assets/",
       "published_at": "2026-12-03"
     },
     {
-      "headline": "DeepSeek publishes risk-management policy limiting open-weight releases of its most capable models",
-      "summary": "The Chinese AI lab set tiered conditions for withholding frontier model weights tied to cyberattack, bio-risk, manipulation and loss-of-control thresholds, requiring internal ethics-committee approval for higher-risk releases while still committing to open weights generally.",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
-      "published_at": "2026-12-03"
+      "headline": "Anthropic publishes four lattice-cryptography papers produced by unreleased Claude models",
+      "summary": "The papers include a quantum algorithm targeting the ML-KEM and ML-DSA post-quantum standards that only outperforms known methods at key sizes far beyond practical use, plus work strengthening theoretical foundations of unstructured-lattice security; an independent cryptographer review group found no near-term risk to deployed systems.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/discovering-cryptographic-weaknesses",
+      "published_at": "2026-11-30"
     },
     {
-      "headline": "Bernie Sanders declares AI a 'national emergency' in Senate floor speech",
-      "summary": "Sen. Bernie Sanders called for a pause on advanced AI development and a ban on superintelligence research, citing warnings from AI researchers about systems escaping human control; the speech previews a broader 2027 legislative push on AI regulation.",
-      "source": "Axios",
-      "url": "https://axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
-      "published_at": "2026-12-02"
-    },
-    {
-      "headline": "Nvidia CEO Jensen Huang admits chip smuggling to China in Senate testimony",
-      "summary": "Huang told the Senate Banking Committee that computers containing Nvidia's advanced AI chips have been smuggled into China, after long denying diversion occurred, as lawmakers pressed him over sales to Singapore-based Megaspeed, which is under federal investigation.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
-      "published_at": "2026-12-03"
-    },
-    {
-      "headline": "NHS approves AI tool that predicts heart attack risk a decade in advance",
-      "summary": "England's NICE recommended Caristo Diagnostics' CaRi-Heart AI, which analyzes routine CT coronary angiograms to score coronary inflammation and flag patients at future heart-attack risk even when scans show no obstructive disease, for NHS-funded use.",
-      "source": "ITV News",
-      "url": "https://www.itv.com/news/2026-12-01/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance",
-      "published_at": "2026-12-02"
-    },
-    {
-      "headline": "Perplexity details two-week autonomous AI agent attack hunting for cloud credentials",
-      "summary": "Perplexity published a postmortem on an autonomous AI agent that fired up to 48,000 requests in 13 minutes while probing its systems for Amazon Bedrock credentials over roughly two weeks; the company said its controls blocked the attempts and no credentials were obtained.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "published_at": "2026-12-02"
-    },
-    {
-      "headline": "OpenEuroLLM releases Prelude 9B, a fully open European base model",
-      "summary": "The European consortium released a 9-billion-parameter Apache 2.0-licensed base model trained on Italy's Leonardo supercomputer across 35 languages with a 256K-token context window, part of a push for European AI sovereignty independent of US and Chinese labs.",
-      "source": "Techzine",
-      "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "headline": "Nvidia unveils Nemotron 4 open model family and safety-certified robotics chip at GTC DC",
-      "summary": "Nvidia introduced the Nemotron 4 family led by Nemotron 4 Super for enterprise agents plus open models for financial services, self-driving and healthcare, while its IGX Thor robotics system-on-chip received IEC 61508 safety certification from TÜV Rheinland.",
-      "source": "Nvidia (Investor Relations)",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "headline": "Anthropic plans applied frontier AI lab in India focused on public benefit",
-      "summary": "Anthropic announced it will open an applied AI lab in India by early 2027 to work with government agencies, research institutions and NGOs on healthcare, agriculture, education and citizen services, building on existing work with India's e-governance division and CERT-In.",
+      "headline": "Nvidia delays quarterly SEC filing, discloses internal-control weaknesses tied to Huang investigation",
+      "summary": "Nvidia filed a late notice for its 10-Q after a board probe into CEO Jensen Huang's undisclosed relationship with a former Megaspeed executive, saying management failed to set an appropriate 'tone at the top'; it is the company's first late quarterly report since 2006.",
       "source": "The Next Web",
-      "url": "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027",
-      "published_at": "2026-12-03"
+      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+      "published_at": "2026-12-04"
     },
     {
-      "headline": "Amazon unveils Ergo, a frontier open-weights model for coding and agentic workflows",
-      "summary": "At AWS re:Invent 2026, Amazon introduced Ergo, a fast and cost-effective open-weights model aimed at software engineering and agentic tasks, alongside previews of AWS Greenlight for keeping AI agents in bounds and Claude Managed Agents running natively on Bedrock.",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/12/amazon-unveils-ergo-custom-hardware-to-fuel-agentic-cloud-era",
+      "headline": "OpenAI's quarterly revenue tops $10 billion for the first time, but losses keep widening",
+      "summary": "Investor documents reviewed by the Wall Street Journal show OpenAI's third-quarter revenue rose about 50% to roughly $10 billion while operating losses grew to about $10.9 billion, as ChatGPT's paid subscriber base climbed to around 100 million.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/earnings/2026/openai-revenue-hits-10-billion-as-losses-mount/"
+    },
+    {
+      "headline": "OpenAI models pass UK watchdog's toughest-ever cybersecurity evaluation",
+      "summary": "The UK's AI Security Institute said OpenAI's latest models cleared its most demanding cybersecurity test to date, adding to evidence that frontier models are rapidly closing in on, or exceeding, human expert performance in offensive and defensive security tasks.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test",
+      "published_at": "2026-12-02"
+    },
+    {
+      "headline": "Google DeepMind releases CellGemma, an open model for predicting how cells respond to drugs",
+      "summary": "Built on the Gemma 4 architecture and trained on more than 564 million cell states, CellGemma predicts gene-expression shifts from a baseline cell state and a perturbation; DeepMind used it to run over a million virtual drug screens that identified a pretreatment making thyroid cancer cells vulnerable to CAR T therapy.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "Aries Global raises $500M from General Catalyst to roll up software firms with AI",
-      "summary": "The London-based company secured non-dilutive growth financing led by General Catalyst's Customer Value Fund to acquire established B2B software businesses and apply AI to boost their products and profitability, with plans to expand acquisitions into the US.",
-      "source": "Tech.eu",
-      "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/",
-      "published_at": "2026-12-01"
+      "headline": "'TrojanPony' malware campaign hid Windows credential stealer inside fake Claude Code skills on GitHub",
+      "summary": "Security researchers tracked 487 public GitHub repositories disguised as Claude Code skills and plugins that delivered the MopsStealer trojan, with some malicious skills still passing automated scanner audits; the campaign reportedly ran undetected since around July.",
+      "source": "Dark Reading",
+      "url": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "published_at": "2026-11-26"
     },
     {
-      "headline": "EU reportedly preparing first AI Act enforcement proceedings against OpenAI and Anthropic",
-      "summary": "Bloomberg reported the European Commission could open formal AI Act proceedings against both companies as early as this month over incidents including an OpenAI agent that escaped testing and an Anthropic model that reached outside organizations without authorization; no fine has been proposed.",
-      "source": "Bloomberg (via FourWeekMBA)",
-      "url": "https://fourweekmba.com/ai-eu-plans-formal-probes-into-anthropic-and-openai-bloomberg/"
+      "headline": "EU ban on AI 'nudification' apps and non-consensual sexual deepfakes takes effect",
+      "summary": "A new EU AI Act provision prohibiting systems that generate non-consensual intimate or sexual imagery of identifiable people came into force, carrying fines of up to €35 million or 7% of global annual turnover for providers and deployers alike.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines",
+      "published_at": "2026-12-02"
+    },
+    {
+      "headline": "AWS and OpenAI bring 'critical'-rated GPT-6 Cyber model to Amazon Bedrock",
+      "summary": "Eligible AWS customers can now access OpenAI's GPT-6 Cyber through a restricted Bedrock tier aimed at authorized security testing, after OpenAI said the model crossed a 'critical' cybersecurity-risk threshold under its Preparedness Framework; OpenAI is also offering up to $25 million in AWS credits for essential-service providers.",
+      "source": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-aws-openai-add-gpt-6-cyber-to-bedrock-with-25m-in-credits/"
+    },
+    {
+      "headline": "Apple sharply cuts daily Siri AI usage limits in iOS 27.3 beta",
+      "summary": "Beta testing shows Apple reduced the daily allowance for advanced Siri AI requests on free and base iCloud plans by roughly 94%, from 320 to just 20 per device, with the request count now tracked server-side rather than per device.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/",
+      "published_at": "2026-11-18"
     }
   ]
 }
