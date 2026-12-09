@@ -1,80 +1,89 @@
 {
-  "generated_at": "2026-12-08T05:13:32Z",
+  "generated_at": "2026-12-09T12:00:00Z",
   "items": [
     {
-      "headline": "NSA reportedly asked OpenAI and Anthropic to pause cryptography research",
-      "summary": "The New York Times reported the agency privately asked both labs to suspend work on breaking cryptographic systems and route further research through a small team coordinating with the NSA, after unreleased models produced results touching post-quantum security; neither company nor the NSA has publicly confirmed the request.",
-      "source": "Cybernews",
-      "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
-      "published_at": "2026-12-04"
+      "headline": "NSA reportedly asks Google, OpenAI and Anthropic to pause AI cryptography research",
+      "summary": "Reuters and Axios report the NSA asked the three labs to halt AI-assisted codebreaking research while it weighs formal restrictions, after unreleased models reportedly found weaknesses in internet encryption. It signals growing government concern that frontier AI could threaten cryptographic security used to protect the internet.",
+      "source": "Axios",
+      "url": "https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+      "published_at": "2026-12-06"
     },
     {
-      "headline": "Bitcoin plunges over 12% on fears AI could help crack cryptographic defenses",
-      "summary": "Bitcoin fell to its lowest level in roughly two years after the NSA's post-quantum warnings and Anthropic's disclosure that Claude models found theoretical weaknesses in some post-quantum cryptography math, though CISA and some cryptographers said there is no immediate practical threat.",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/business/article/bitcoin-slides-towards-us50000-as-ai-threat-to-encryption-sends-investors-into-quantum-safe-assets/",
-      "published_at": "2026-12-03"
+      "headline": "Meta launches Muse personal AI agent across the European Union",
+      "summary": "Meta's autonomous task-completing AI agent, Muse, went live for users 18+ across the EU on iOS, Android and muse.ai, following earlier launches in the US and UK. It expands Meta's push into agentic AI that books, buys and negotiates on users' behalf, despite open questions about EU regulatory compliance.",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "published_at": "2026-12-07"
     },
     {
-      "headline": "Anthropic publishes four lattice-cryptography papers produced by unreleased Claude models",
-      "summary": "The papers include a quantum algorithm targeting the ML-KEM and ML-DSA post-quantum standards that only outperforms known methods at key sizes far beyond practical use, plus work strengthening theoretical foundations of unstructured-lattice security; an independent cryptographer review group found no near-term risk to deployed systems.",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/discovering-cryptographic-weaknesses",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "Nvidia delays quarterly SEC filing, discloses internal-control weaknesses tied to Huang investigation",
-      "summary": "Nvidia filed a late notice for its 10-Q after a board probe into CEO Jensen Huang's undisclosed relationship with a former Megaspeed executive, saying management failed to set an appropriate 'tone at the top'; it is the company's first late quarterly report since 2006.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "OpenAI's quarterly revenue tops $10 billion for the first time, but losses keep widening",
-      "summary": "Investor documents reviewed by the Wall Street Journal show OpenAI's third-quarter revenue rose about 50% to roughly $10 billion while operating losses grew to about $10.9 billion, as ChatGPT's paid subscriber base climbed to around 100 million.",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/earnings/2026/openai-revenue-hits-10-billion-as-losses-mount/"
-    },
-    {
-      "headline": "OpenAI models pass UK watchdog's toughest-ever cybersecurity evaluation",
-      "summary": "The UK's AI Security Institute said OpenAI's latest models cleared its most demanding cybersecurity test to date, adding to evidence that frontier models are rapidly closing in on, or exceeding, human expert performance in offensive and defensive security tasks.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test",
-      "published_at": "2026-12-02"
-    },
-    {
-      "headline": "Google DeepMind releases CellGemma, an open model for predicting how cells respond to drugs",
-      "summary": "Built on the Gemma 4 architecture and trained on more than 564 million cell states, CellGemma predicts gene-expression shifts from a baseline cell state and a perturbation; DeepMind used it to run over a million virtual drug screens that identified a pretreatment making thyroid cancer cells vulnerable to CAR T therapy.",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "headline": "Boeing's MQ-28 Ghost Bat drone drops its first air-to-ground precision bomb",
+      "summary": "In a test over California's Point Mugu range, the autonomous MQ-28 Ghost Bat released a GBU-39/B small diameter bomb after being authorized by a ground operator, marking its first air-to-ground strike less than a year after its first air-to-air missile shot. It's a notable step for autonomous combat drones operating alongside crewed aircraft.",
+      "source": "Boeing",
+      "url": "https://www.boeing.com/features/2026/12/mq-28-air-to-ground-strike-another-first-in-under-a-year",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "'TrojanPony' malware campaign hid Windows credential stealer inside fake Claude Code skills on GitHub",
-      "summary": "Security researchers tracked 487 public GitHub repositories disguised as Claude Code skills and plugins that delivered the MopsStealer trojan, with some malicious skills still passing automated scanner audits; the campaign reportedly ran undetected since around July.",
-      "source": "Dark Reading",
-      "url": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-      "published_at": "2026-11-26"
+      "headline": "Google DeepMind unveils CellGemma to accelerate cancer research",
+      "summary": "DeepMind introduced CellGemma, a model designed to predict how cells respond to perturbations, aimed at speeding up cancer research. It extends DeepMind's growing portfolio of biology-focused foundation models following AlphaGenome and AlphaFold.",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/discover/blog/",
+      "published_at": "2026-12"
     },
     {
-      "headline": "EU ban on AI 'nudification' apps and non-consensual sexual deepfakes takes effect",
-      "summary": "A new EU AI Act provision prohibiting systems that generate non-consensual intimate or sexual imagery of identifiable people came into force, carrying fines of up to €35 million or 7% of global annual turnover for providers and deployers alike.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines",
+      "headline": "Anthropic brings Claude Managed Agents to Amazon Bedrock in public preview",
+      "summary": "Anthropic's managed, server-hosted agent offering is now available in public preview on AWS Bedrock, letting enterprises run Claude-based agents without managing their own orchestration infrastructure. It's part of a broader industry shift toward offering agents as a managed cloud service rather than a DIY framework.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news",
       "published_at": "2026-12-02"
     },
     {
-      "headline": "AWS and OpenAI bring 'critical'-rated GPT-6 Cyber model to Amazon Bedrock",
-      "summary": "Eligible AWS customers can now access OpenAI's GPT-6 Cyber through a restricted Bedrock tier aimed at authorized security testing, after OpenAI said the model crossed a 'critical' cybersecurity-risk threshold under its Preparedness Framework; OpenAI is also offering up to $25 million in AWS credits for essential-service providers.",
-      "source": "FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-aws-openai-add-gpt-6-cyber-to-bedrock-with-25m-in-credits/"
+      "headline": "MIT and CMU researchers teach robots to remember past actions and locations",
+      "summary": "New research highlighted this week shows robots gaining persistent memory of what they've done and where they've been, alongside advances in humanoid muscle-control methods — a step toward robots that generalize across tasks instead of starting from scratch each time.",
+      "source": "RobotCafe",
+      "url": "https://buttondown.com/robotcafe/archive/today-in-robotics-wednesday-december-2-2026/",
+      "published_at": "2026-12-02"
     },
     {
-      "headline": "Apple sharply cuts daily Siri AI usage limits in iOS 27.3 beta",
-      "summary": "Beta testing shows Apple reduced the daily allowance for advanced Siri AI requests on free and base iCloud plans by roughly 94%, from 320 to just 20 per device, with the request count now tracked server-side rather than per device.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/",
-      "published_at": "2026-11-18"
+      "headline": "TVA connects SpaceXSI's 1.2GW Colossus 2 AI data center to the grid",
+      "summary": "The Tennessee Valley Authority energized a 1.2-gigawatt AI data center built for SpaceXSI, underscoring the scale of power infrastructure now being built specifically for AI training and inference workloads.",
+      "source": "Data Center Dynamics",
+      "url": "https://www.datacenterdynamics.com/en/tags/mou_1/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "headline": "WPP raises 2026 ad revenue forecast, citing AI search advertising growth",
+      "summary": "Ad giant WPP lifted its global ad revenue growth forecast for 2026 to 11%, pointing to advertisers preparing to spend billions reaching consumers through AI-powered search as a major growth driver heading into 2027.",
+      "source": "Techmeme (via WPP)",
+      "url": "https://www.techmeme.com/261207/p33",
+      "published_at": "2026-12-07"
+    },
+    {
+      "headline": "Atlantic Council warns US risks underbuilding electricity for AI leadership",
+      "summary": "A new report from the Atlantic Council's Global Energy Center argues that insufficient power-grid investment could slow America's AI data center buildout and worsen energy affordability, adding to warnings about AI's surging electricity demand.",
+      "source": "Atlantic Council",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "headline": "US data center construction starts fell 28% last quarter",
+      "summary": "Market research firm Cleanview found that new AI data center construction starts dropped sharply, the first such decline since early 2025, raising questions about whether AI infrastructure spending is beginning to cool or just pausing amid grid and permitting constraints.",
+      "source": "Axios",
+      "url": "https://www.axios.com/newsletters/axios-future-of-energy",
+      "published_at": "2026-11"
+    },
+    {
+      "headline": "Lawmakers scrutinize approvals covering 879,000 AI chips exported to China",
+      "summary": "The House Foreign Affairs Committee disclosed that the US approved export licenses covering roughly 879,000 advanced AI chips to Chinese firms between December 2025 and May 2026, fueling a renewed push by incoming Democratic congressional leaders for tighter chip export controls.",
+      "source": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/us-approved-exports-of-nearly-879000-advanced-ai-chips-to-chinese-firms/12983241",
+      "published_at": "2026-11"
+    },
+    {
+      "headline": "OpenAI to open a Seoul pop-up store as AI firms push into physical retail",
+      "summary": "OpenAI plans a pop-up in Seoul's Seongsu-dong neighborhood running December 17–20, part of a broader trend of AI companies moving from software into physical storefronts and experiential marketing as competition for consumer attention intensifies.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+      "published_at": "2026-12-08"
     }
   ]
 }
