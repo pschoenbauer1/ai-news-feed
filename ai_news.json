@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-09T12:00:00Z",
+  "generated_at": "2026-12-10T12:00:00Z",
   "items": [
     {
-      "headline": "NSA reportedly asks Google, OpenAI and Anthropic to pause AI cryptography research",
-      "summary": "Reuters and Axios report the NSA asked the three labs to halt AI-assisted codebreaking research while it weighs formal restrictions, after unreleased models reportedly found weaknesses in internet encryption. It signals growing government concern that frontier AI could threaten cryptographic security used to protect the internet.",
-      "source": "Axios",
-      "url": "https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-      "published_at": "2026-12-06"
-    },
-    {
-      "headline": "Meta launches Muse personal AI agent across the European Union",
-      "summary": "Meta's autonomous task-completing AI agent, Muse, went live for users 18+ across the EU on iOS, Android and muse.ai, following earlier launches in the US and UK. It expands Meta's push into agentic AI that books, buys and negotiates on users' behalf, despite open questions about EU regulatory compliance.",
-      "source": "Meta Newsroom",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "published_at": "2026-12-07"
-    },
-    {
-      "headline": "Boeing's MQ-28 Ghost Bat drone drops its first air-to-ground precision bomb",
-      "summary": "In a test over California's Point Mugu range, the autonomous MQ-28 Ghost Bat released a GBU-39/B small diameter bomb after being authorized by a ground operator, marking its first air-to-ground strike less than a year after its first air-to-air missile shot. It's a notable step for autonomous combat drones operating alongside crewed aircraft.",
-      "source": "Boeing",
-      "url": "https://www.boeing.com/features/2026/12/mq-28-air-to-ground-strike-another-first-in-under-a-year",
+      "headline": "OpenAI unveils GPT-6.2 Cyber, a cybersecurity-focused model, with AWS expansion",
+      "summary": "At AWS re:Invent, OpenAI announced GPT-6.2 Cyber, successor to GPT-6 Cyber, claiming improved cyber task performance and token efficiency; it's coming to the OpenAI API, Codex, and Amazon Bedrock, alongside a $25M AWS credit program for critical-infrastructure firms.",
+      "source": "GeekWire",
+      "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "Google DeepMind unveils CellGemma to accelerate cancer research",
-      "summary": "DeepMind introduced CellGemma, a model designed to predict how cells respond to perturbations, aimed at speeding up cancer research. It extends DeepMind's growing portfolio of biology-focused foundation models following AlphaGenome and AlphaFold.",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/discover/blog/",
-      "published_at": "2026-12"
-    },
-    {
-      "headline": "Anthropic brings Claude Managed Agents to Amazon Bedrock in public preview",
-      "summary": "Anthropic's managed, server-hosted agent offering is now available in public preview on AWS Bedrock, letting enterprises run Claude-based agents without managing their own orchestration infrastructure. It's part of a broader industry shift toward offering agents as a managed cloud service rather than a DIY framework.",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news",
-      "published_at": "2026-12-02"
-    },
-    {
-      "headline": "MIT and CMU researchers teach robots to remember past actions and locations",
-      "summary": "New research highlighted this week shows robots gaining persistent memory of what they've done and where they've been, alongside advances in humanoid muscle-control methods — a step toward robots that generalize across tasks instead of starting from scratch each time.",
-      "source": "RobotCafe",
-      "url": "https://buttondown.com/robotcafe/archive/today-in-robotics-wednesday-december-2-2026/",
-      "published_at": "2026-12-02"
-    },
-    {
-      "headline": "TVA connects SpaceXSI's 1.2GW Colossus 2 AI data center to the grid",
-      "summary": "The Tennessee Valley Authority energized a 1.2-gigawatt AI data center built for SpaceXSI, underscoring the scale of power infrastructure now being built specifically for AI training and inference workloads.",
-      "source": "Data Center Dynamics",
-      "url": "https://www.datacenterdynamics.com/en/tags/mou_1/",
+      "headline": "Amazon releases Ergo, its first open-weight model, at 1.1 trillion parameters",
+      "summary": "Unveiled at AWS re:Invent, Ergo is a mixture-of-experts model with 1.1T total parameters (~55B active per token), a 1M-token context window, and a focus on software engineering and agentic coding, running on Amazon's Trainium3 chips.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/355395/amazon-announces-ergo-a-1-1-trillion-parameter-open-model",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "WPP raises 2026 ad revenue forecast, citing AI search advertising growth",
-      "summary": "Ad giant WPP lifted its global ad revenue growth forecast for 2026 to 11%, pointing to advertisers preparing to spend billions reaching consumers through AI-powered search as a major growth driver heading into 2027.",
-      "source": "Techmeme (via WPP)",
-      "url": "https://www.techmeme.com/261207/p33",
-      "published_at": "2026-12-07"
+      "headline": "Cognition raises $3B+ at $78B valuation, tripling its May mark",
+      "summary": "The maker of the Devin coding agent closed a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, just three months after raising $2B at a $48B valuation, underscoring investor appetite for AI coding startups.",
+      "source": "VentureBeat",
+      "url": "https://gamesbeat.com/cognition-raises-3b-at-78b-valuation/",
+      "published_at": "2026-12-03"
     },
     {
-      "headline": "Atlantic Council warns US risks underbuilding electricity for AI leadership",
-      "summary": "A new report from the Atlantic Council's Global Energy Center argues that insufficient power-grid investment could slow America's AI data center buildout and worsen energy affordability, adding to warnings about AI's surging electricity demand.",
-      "source": "Atlantic Council",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership/",
-      "published_at": "2026-12-02"
+      "headline": "MiniMax launches M4, a 2.74-trillion-parameter model tuned for Chinese chips",
+      "summary": "MiniMax's new multimodal MoE model (about 66B active parameters, 1M-token context) is designed to run efficiently on domestic accelerators like Huawei's Ascend 950DT, part of a wave of large Chinese open-weight model releases this week.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+      "published_at": "2026-12-04"
     },
     {
-      "headline": "US data center construction starts fell 28% last quarter",
-      "summary": "Market research firm Cleanview found that new AI data center construction starts dropped sharply, the first such decline since early 2025, raising questions about whether AI infrastructure spending is beginning to cool or just pausing amid grid and permitting constraints.",
-      "source": "Axios",
-      "url": "https://www.axios.com/newsletters/axios-future-of-energy",
-      "published_at": "2026-11"
+      "headline": "Alibaba open-sources Qwen4-35B-A3B, its first open-weight Qwen4 model",
+      "summary": "The multimodal mixture-of-experts model (35B parameters, ~3-4B active per token) handles text, image and video input under an Apache 2.0 license, with a 1M-token context window, bringing Qwen4-generation capability to local and on-device use.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+      "published_at": "2026-12-04"
     },
     {
-      "headline": "Lawmakers scrutinize approvals covering 879,000 AI chips exported to China",
-      "summary": "The House Foreign Affairs Committee disclosed that the US approved export licenses covering roughly 879,000 advanced AI chips to Chinese firms between December 2025 and May 2026, fueling a renewed push by incoming Democratic congressional leaders for tighter chip export controls.",
-      "source": "Korea JoongAng Daily",
-      "url": "https://www.koreajoongangdaily.com/business/us-approved-exports-of-nearly-879000-advanced-ai-chips-to-chinese-firms/12983241",
-      "published_at": "2026-11"
+      "headline": "China unveils humanoid military robot ahead of Zhuhai air show",
+      "summary": "A life-size humanoid robot, reportedly developed by state-owned NORINCO, was shown crawling obstacle courses and directing quadruped 'robot wolves' in CCTV footage, ahead of its public debut at the Zhuhai air show running December 7-13.",
+      "source": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show",
+      "published_at": "2026-12-04"
     },
     {
-      "headline": "OpenAI to open a Seoul pop-up store as AI firms push into physical retail",
-      "summary": "OpenAI plans a pop-up in Seoul's Seongsu-dong neighborhood running December 17–20, part of a broader trend of AI companies moving from software into physical storefronts and experiential marketing as competition for consumer attention intensifies.",
-      "source": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+      "headline": "XPeng's CEO prices IRON humanoid robot above $45,000, mass production slips to January 2027",
+      "summary": "Chairman He Xiaopeng said the IRON humanoid will carry a price tag above 300,000 yuan (~$45,000), while the hardware mass-production start appears to have slipped from an end-of-2026 target to January 2027 ahead of a Q2 2027 commercial launch.",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+      "published_at": "2026-12-05"
+    },
+    {
+      "headline": "Asylon wins Air Force contract to add Agility's Digit humanoid to drone fleet management",
+      "summary": "Asylon Robotics secured a multi-million-dollar SBIR Direct-to-Phase II contract to integrate Agility Robotics' Digit humanoid into its DroneIQ platform for aircraft inspections at Robins Air Force Base, aiming to let one operator supervise multiple autonomous units.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/multi-million-dollar-sbir-award-sends-digit-to-robins-afb-inspections/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "Pudu Robotics showcases full-size D9 humanoid at GITEX Global Dubai",
+      "summary": "Pudu is exhibiting its bipedal D9 humanoid robot at GITEX Global 2026 in Dubai (Dec 8-11), marking one of its first in-person showcases outside China as the event spotlights humanoids and embodied AI.",
+      "source": "The Robot Report",
+      "url": "https://www.therobotreport.com/pudu-d9-humanoid-robot-launched/",
       "published_at": "2026-12-08"
+    },
+    {
+      "headline": "Z.ai launches GLM-5.4, its first flagship built on a 'Loop Transformer' architecture",
+      "summary": "The Chinese AI lab's new model reportedly reuses transformer layers to approximate the capability of much larger 2T-3T parameter models while reducing compute cost, available initially through Z.ai's GLM Coding Plan.",
+      "source": "LetsDataScience",
+      "url": "https://letsdatascience.com/news/zai-launches-glm-54-its-first-loop-transformer-flagship-7b50e4c7",
+      "published_at": "2026-11-23"
+    },
+    {
+      "headline": "Report: Anthropic and OpenAI overhauling internal systems to keep pace with AI progress",
+      "summary": "Sky News reported both labs are making sweeping changes to safety processes, deployment controls and infrastructure as they race to keep up with the speed of frontier AI development, reflecting mounting pressure in the OpenAI-Anthropic rivalry.",
+      "source": "Sky News (via Emergent)",
+      "url": "https://emergent.sh/news/anthropic-openai-overhaul-systems-keep-pace",
+      "published_at": "2026-12-05"
+    },
+    {
+      "headline": "OpenAI reportedly cuts fundraising target to $20B, delays IPO to first half of 2027",
+      "summary": "OpenAI is said to be scaling back a planned funding round to up to $20 billion at a $1.25 trillion valuation while pushing its anticipated IPO timeline into early 2027, amid continued scrutiny of AI infrastructure spending.",
+      "source": "AI News roundup",
+      "url": "https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026",
+      "published_at": "2026-12-06"
     }
   ]
 }
