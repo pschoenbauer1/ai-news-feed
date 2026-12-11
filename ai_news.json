@@ -1,89 +1,82 @@
 {
-  "generated_at": "2026-12-10T12:00:00Z",
+  "generated_at": "2026-12-11T05:11:39Z",
   "items": [
     {
-      "headline": "OpenAI unveils GPT-6.2 Cyber, a cybersecurity-focused model, with AWS expansion",
-      "summary": "At AWS re:Invent, OpenAI announced GPT-6.2 Cyber, successor to GPT-6 Cyber, claiming improved cyber task performance and token efficiency; it's coming to the OpenAI API, Codex, and Amazon Bedrock, alongside a $25M AWS credit program for critical-infrastructure firms.",
-      "source": "GeekWire",
-      "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
-      "published_at": "2026-12-01"
-    },
-    {
-      "headline": "Amazon releases Ergo, its first open-weight model, at 1.1 trillion parameters",
-      "summary": "Unveiled at AWS re:Invent, Ergo is a mixture-of-experts model with 1.1T total parameters (~55B active per token), a 1M-token context window, and a focus on software engineering and agentic coding, running on Amazon's Trainium3 chips.",
-      "source": "TechPowerUp",
-      "url": "https://www.techpowerup.com/355395/amazon-announces-ergo-a-1-1-trillion-parameter-open-model",
-      "published_at": "2026-12-01"
-    },
-    {
-      "headline": "Cognition raises $3B+ at $78B valuation, tripling its May mark",
-      "summary": "The maker of the Devin coding agent closed a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, just three months after raising $2B at a $48B valuation, underscoring investor appetite for AI coding startups.",
-      "source": "VentureBeat",
-      "url": "https://gamesbeat.com/cognition-raises-3b-at-78b-valuation/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "headline": "MiniMax launches M4, a 2.74-trillion-parameter model tuned for Chinese chips",
-      "summary": "MiniMax's new multimodal MoE model (about 66B active parameters, 1M-token context) is designed to run efficiently on domestic accelerators like Huawei's Ascend 950DT, part of a wave of large Chinese open-weight model releases this week.",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "Alibaba open-sources Qwen4-35B-A3B, its first open-weight Qwen4 model",
-      "summary": "The multimodal mixture-of-experts model (35B parameters, ~3-4B active per token) handles text, image and video input under an Apache 2.0 license, with a 1M-token context window, bringing Qwen4-generation capability to local and on-device use.",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "China unveils humanoid military robot ahead of Zhuhai air show",
-      "summary": "A life-size humanoid robot, reportedly developed by state-owned NORINCO, was shown crawling obstacle courses and directing quadruped 'robot wolves' in CCTV footage, ahead of its public debut at the Zhuhai air show running December 7-13.",
-      "source": "Reuters (via The Star)",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "XPeng's CEO prices IRON humanoid robot above $45,000, mass production slips to January 2027",
-      "summary": "Chairman He Xiaopeng said the IRON humanoid will carry a price tag above 300,000 yuan (~$45,000), while the hardware mass-production start appears to have slipped from an end-of-2026 target to January 2027 ahead of a Q2 2027 commercial launch.",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
-      "published_at": "2026-12-05"
-    },
-    {
-      "headline": "Asylon wins Air Force contract to add Agility's Digit humanoid to drone fleet management",
-      "summary": "Asylon Robotics secured a multi-million-dollar SBIR Direct-to-Phase II contract to integrate Agility Robotics' Digit humanoid into its DroneIQ platform for aircraft inspections at Robins Air Force Base, aiming to let one operator supervise multiple autonomous units.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/multi-million-dollar-sbir-award-sends-digit-to-robins-afb-inspections/",
-      "published_at": "2026-12-03"
-    },
-    {
-      "headline": "Pudu Robotics showcases full-size D9 humanoid at GITEX Global Dubai",
-      "summary": "Pudu is exhibiting its bipedal D9 humanoid robot at GITEX Global 2026 in Dubai (Dec 8-11), marking one of its first in-person showcases outside China as the event spotlights humanoids and embodied AI.",
-      "source": "The Robot Report",
-      "url": "https://www.therobotreport.com/pudu-d9-humanoid-robot-launched/",
+      "headline": "CIA reportedly shares classified China AI intelligence with OpenAI, Anthropic, Google, Meta and xAI",
+      "summary": "The CIA has set up an internal unit to brief leading US AI firms on China's frontier AI strategy, progress and targeting of US technology, according to current and former officials. The move appears to break with a long-standing policy against giving private firms competitive intelligence, raising oversight and fairness questions.",
+      "source": "Associated Press (via Anchorage Daily News)",
+      "url": "https://adn.com/nation-world/2026/12/08/the-cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say",
       "published_at": "2026-12-08"
     },
     {
-      "headline": "Z.ai launches GLM-5.4, its first flagship built on a 'Loop Transformer' architecture",
-      "summary": "The Chinese AI lab's new model reportedly reuses transformer layers to approximate the capability of much larger 2T-3T parameter models while reducing compute cost, available initially through Z.ai's GLM Coding Plan.",
-      "source": "LetsDataScience",
-      "url": "https://letsdatascience.com/news/zai-launches-glm-54-its-first-loop-transformer-flagship-7b50e4c7",
-      "published_at": "2026-11-23"
+      "headline": "China 'gravely concerned' after reports of CIA intelligence sharing with US AI firms",
+      "summary": "China's Foreign Ministry said it was \"gravely concerned\" by reports that the CIA is briefing US AI companies on Chinese AI progress, accusing US intelligence agencies of undermining fair competition. The reaction underscores rising US-China tension over AI as a strategic technology.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
+      "published_at": "2026-12-09"
     },
     {
-      "headline": "Report: Anthropic and OpenAI overhauling internal systems to keep pace with AI progress",
-      "summary": "Sky News reported both labs are making sweeping changes to safety processes, deployment controls and infrastructure as they race to keep up with the speed of frontier AI development, reflecting mounting pressure in the OpenAI-Anthropic rivalry.",
-      "source": "Sky News (via Emergent)",
-      "url": "https://emergent.sh/news/anthropic-openai-overhaul-systems-keep-pace",
-      "published_at": "2026-12-05"
+      "headline": "Anthropic bars Claude from being used to break widely used cryptography",
+      "summary": "Anthropic updated its Usage Policy to explicitly prohibit using Claude to develop novel or improved methods for breaking widely used cryptographic systems, including legacy schemes, following a joint safety statement with OpenAI. Ordinary encryption development and cryptography research remain permitted.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/usage-policy-update",
+      "published_at": "2026-12-08"
     },
     {
-      "headline": "OpenAI reportedly cuts fundraising target to $20B, delays IPO to first half of 2027",
-      "summary": "OpenAI is said to be scaling back a planned funding round to up to $20 billion at a $1.25 trillion valuation while pushing its anticipated IPO timeline into early 2027, amid continued scrutiny of AI infrastructure spending.",
-      "source": "AI News roundup",
-      "url": "https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026",
+      "headline": "New York Times sues Musk's xAI/SpaceX Super Intelligence over Grok copyright infringement",
+      "summary": "The Times filed suit against SpaceX's AI unit alleging Grok was trained on its journalism without permission and reproduces articles nearly verbatim, seeking billions in damages and destruction of the models and training data involved. It's among the first major US news-publisher copyright suits targeting Grok specifically.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit",
+      "published_at": "2026-12-08"
+    },
+    {
+      "headline": "Google Quantum AI signs first commercial on-premises quantum computing deal, with MIT",
+      "summary": "Google will build, install and operate a dedicated quantum computer inside MIT's new Quantum Systems Laboratory in Cambridge, marking the first time Google has deployed one of its quantum systems at a customer's own site rather than its Santa Barbara campus.",
+      "source": "Google (The Keyword)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "headline": "Google DeepMind launches Nano Banana 3 image model with precise object editing",
+      "summary": "The new image generation and editing model, rolling out in the Gemini app, Search and Workspace, lets users edit a single object in an image without altering the rest of the scene and can split flat images into separate layers. All outputs carry SynthID watermarking and C2PA content credentials for provenance.",
+      "source": "Google (The Keyword)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "headline": "Cognition raises over $3 billion at $78 billion valuation",
+      "summary": "The AI coding startup behind the Devin agent more than tripled its valuation from $48 billion in September, with investors including Founders Fund and General Catalyst. Cognition says its annualized revenue run rate roughly grew from under $900 million in September to over $1.4 billion in December.",
+      "source": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "AI inference startup Baseten raises $3 billion Series G at $30 billion valuation",
+      "summary": "Baseten's valuation more than doubled from $13 billion just six months earlier, led by Sands Capital and Altimeter Capital, reflecting surging demand for dedicated AI model inference infrastructure as enterprises scale up deployed AI applications.",
+      "source": "Baseten",
+      "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "Overland AI raises $360 million Series B at $1.5 billion valuation for autonomous military vehicles",
+      "summary": "Benchmark led the round, which includes venture debt from TriplePoint Capital, to fund a new factory for high-volume production of Overland's autonomous ground vehicles. The company says it has already won more than $230 million in contracts with the Army, Marine Corps and special operations units.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "headline": "New paper warns AI interpretability methods may be unreliable",
+      "summary": "A preprint titled \"Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks\" used an LLM-based review pipeline across nearly 2,000 interpretability papers and found most lack key controls, suggesting many popular explanation methods can produce convincing-looking but misleading results, even on untrained networks.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.10031",
       "published_at": "2026-12-06"
+    },
+    {
+      "headline": "Tesla commissions first high-volume Optimus humanoid robot line at Fremont",
+      "summary": "Tesla says it has installed and commissioned a production line at its Fremont plant capable of building up to 1 million Optimus humanoid robots a year, with an even larger line planned at Giga Texas. Musk cautioned that ramping output will be slow, with outside customer deliveries not expected until late 2027.",
+      "source": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/tesla-optimus-robot-enters-production",
+      "published_at": "2026-12-03"
     }
   ]
 }
