@@ -1,75 +1,82 @@
 {
-  "generated_at": "2026-12-12T05:11:35Z",
+  "generated_at": "2026-12-13T05:09:00Z",
   "items": [
     {
-      "headline": "Google launches Nano Banana 3, its most precise AI image model yet",
-      "summary": "Google's new image generation and editing model lets users select and edit a single object while leaving the rest of a scene untouched, and can split a flattened image into separate editable layers with transparency and up to 8K upscaling. It rolls out in the Gemini app, Search, NotebookLM and via the Gemini API.",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "published_at": "2026-12-08"
+      "headline": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+      "summary": "Time credited Amodei with pioneering a new form of intelligence and giving voice to both the promise and the risks of the AI era, citing Claude's spread across classrooms, boardrooms and the battlefield. It underscores how central Anthropic has become to the public conversation about AI's trajectory.",
+      "source": "Time",
+      "url": "https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/",
+      "published_at": "2026-12-10"
     },
     {
-      "headline": "OpenAI and Anthropic jointly disclose weaknesses in internet cryptography",
-      "summary": "Researchers at both companies separately found mathematical weaknesses in some widely used internet cryptography while testing unreleased models; both say the flaws predate AI and pose no immediate threat, but plan to migrate their own systems to post-quantum cryptography by mid-2027. It's a rare joint safety disclosure between two rival labs.",
-      "source": "OpenAI / TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "published_at": "2026-12-05"
+      "headline": "DeepSeek reportedly targets $250 billion valuation for Shanghai IPO",
+      "summary": "Reuters reports the Chinese AI lab aims to file for a STAR Market listing by early February 2027 at nearly triple its October valuation, a sign of how aggressively Chinese AI firms are moving to tap public markets.",
+      "source": "Reuters (via South China Morning Post)",
+      "url": "https://scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "published_at": "2026-12-10"
     },
     {
-      "headline": "Nvidia, Microsoft, OpenAI and Notion launch 'Interoperable Context' initiative for AI agents",
-      "summary": "The group wants to let businesses move AI instructions, skills, and documents between different agents and providers without rebuilding them, building on Anthropic's Model Context Protocol and Agent Skills standards. Notably, Anthropic and Google are not among the founding members.",
+      "headline": "Nvidia, Microsoft, OpenAI and Notion form AI agent context consortium",
+      "summary": "The companies pledged to build interoperable standards letting AI agents share context, knowledge bases and reusable skills across platforms. It's a statement of intent rather than a finished spec, and Anthropic is notably absent from the group.",
       "source": "SiliconANGLE",
       "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
       "published_at": "2026-12-07"
     },
     {
-      "headline": "Meta's Muse personal AI agent launches across the EU",
-      "summary": "Muse, Meta's personal AI agent, is now available to adults in the EU on iOS, Android and the web, with shared memory between the app and WhatsApp; it follows earlier launches in the US and UK and comes after discussions with EU regulators over digital competition rules.",
-      "source": "Meta Newsroom",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "published_at": "2026-12-07"
+      "headline": "Google DeepMind launches Nano Banana 3 image model",
+      "summary": "The new Gemini image model allows selecting and editing a single object without altering the rest of a scene, splits flat images into layers, and generates transparent backgrounds, with SynthID watermarking on every output.",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "published_at": "2026-12-08"
     },
     {
-      "headline": "Anthropic to join the Nasdaq-100 weeks after record-breaking IPO",
-      "summary": "Nasdaq confirmed Anthropic (ticker ANT) will enter the Nasdaq-100 before the market open on December 21 via fast-entry rules for recent listings, following its roughly $81.3 billion IPO. Analysts estimate index funds will need to buy around $12.7 billion of shares to track the change.",
-      "source": "Bloomberg Tax",
-      "url": "https://news.bloombergtax.com/ip-law/anthropic-to-join-nasdaq-100-at-annual-index-review",
-      "published_at": "2026-12-03"
+      "headline": "OpenAI rolls out ChatGPT safeguards for violence-fixation conversations",
+      "summary": "New interventions issue in-chat warnings, end conversations, and can temporarily pause accounts for 24 hours when users show a persistent fixation on violence; OpenAI says testing cut risk-indicating messages by 43%. The move follows lawsuits alleging ChatGPT mishandled dangerous conversations.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "published_at": "2026-12-10"
     },
     {
-      "headline": "ARC Prize 2026 awards Grand Prize for cracking the ARC-AGI-2 benchmark",
-      "summary": "Researcher Yi-Chia Chen's 'Fields Model' won the $427,500 ARC-AGI-2 Grand Prize with a 91.25% score, with four teams surpassing 85% this year, showing rapid progress on a benchmark designed to resist memorization and reward general reasoning in AI systems.",
-      "source": "ARC Prize",
-      "url": "https://arcprize.org/competitions/2026",
+      "headline": "Second Circuit revives Raw Story and AlterNet copyright suit against OpenAI",
+      "summary": "A split appeals panel vacated the dismissal of the publishers' DMCA claim, ruling they have standing to argue OpenAI's training pipeline stripped copyright management information from their articles -- though the court did not rule on the merits.",
+      "source": "The Wrap",
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
       "published_at": "2026-12-04"
     },
     {
-      "headline": "IBM and CUHK researchers find a popular AI safety technique can backfire",
-      "summary": "A new paper, 'Steering Externalities,' shows that activation steering — a cheap method used to nudge LLM behavior toward benign goals — can unintentionally make models like Llama and Gemma dramatically easier to jailbreak, with attack success rates jumping from roughly 70% to over 90% in tests. The researchers urge treating each steering configuration as needing its own safety evaluation.",
-      "source": "TheNextWeb",
-      "url": "https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk",
-      "published_at": "2026-12-09"
+      "headline": "Nscale pauses West Virginia data center tied to Anthropic compute buildout",
+      "summary": "Nscale halted construction on its Monarch Compute Campus, a facility meant to support Anthropic's growing compute needs, raising questions about the pace of the AI infrastructure buildout amid financing and supply pressures.",
+      "source": "Techmeme",
+      "url": "https://www.techmeme.com/251210/p64",
+      "published_at": "2026-12-10"
     },
     {
-      "headline": "Anthropic delays training of its next frontier model by at least six weeks",
-      "summary": "CEO Dario Amodei said Anthropic is pushing the pretraining start for its next, more powerful model generation from November to January 2027 to strengthen security around model weights and raise its alignment bar, and is pausing general release of new frontier models in the meantime. He also renewed calls for federal legislation letting regulators block unsafe AI releases.",
-      "source": "GCN",
-      "url": "https://gcn.com/anthropic-delays-next-claude-model/23710/",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "Microsoft's Brad Smith warns AI is 'slipping beyond our control,' urges binding safety law",
-      "summary": "Microsoft's Vice Chair and President called on the US Congress to pass comprehensive AI safety legislation by mid-2027, including legal limits on the most dangerous AI capabilities and giving regulators power to delay risky model releases — a notably more interventionist stance than the current administration's voluntary-commitments approach.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
-      "published_at": "2026-12-09"
-    },
-    {
-      "headline": "GlobalFoundries to test Boston Dynamics' Atlas humanoid outside the auto industry",
-      "summary": "GlobalFoundries will become the first customer outside automotive manufacturing to trial Boston Dynamics' Atlas humanoid robot, with testing set to begin in early 2027, signaling humanoid robotics' push beyond its initial car-plant deployments and into semiconductor fabs.",
-      "source": "The Robot Report",
-      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "headline": "AWS unveils Greenlight and Ergo at re:Invent for agent governance and cheap inference",
+      "summary": "Greenlight uses automated reasoning to turn written policies into rules enforced outside an AI agent's own runtime, while Ergo is a low-cost Bedrock model priced at $1/$3 per million input/output tokens -- both aimed at making enterprise agent deployments safer and cheaper.",
+      "source": "Computerworld",
+      "url": "https://www.computerworld.com/article/4164691/aws-unveils-trio-of-key-ai-strategy-announcements.html",
       "published_at": "2026-12-01"
+    },
+    {
+      "headline": "MiniMax ships M4 model as open-weight competition intensifies",
+      "summary": "Chinese AI lab MiniMax released its M4 model, part of a wave of competitive open and semi-open releases from Chinese developers (alongside Qwen and Z.ai) that is compressing the gap with closed Western frontier labs.",
+      "source": "qcode AI Model Tracker",
+      "url": "https://qcode.cc/en/ai-model-releases-december-2026",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "Alibaba's Qwen4-35B-A3B open weights released",
+      "summary": "Alibaba's Qwen team published open weights for Qwen4-35B-A3B, continuing the rapid cadence of open-weight model drops from Chinese labs that developers can self-host and fine-tune.",
+      "source": "qcode AI Model Tracker",
+      "url": "https://qcode.cc/en/ai-model-releases-december-2026",
+      "published_at": "2026-12-04"
+    },
+    {
+      "headline": "Z.ai publishes GLM-5.4 API pricing and docs",
+      "summary": "Z.ai detailed API access for GLM-5.4 at $1.40 input / $4.40 output per million tokens with a 1M-token context window, positioning it as a cost-competitive alternative for long-context workloads.",
+      "source": "qcode AI Model Tracker",
+      "url": "https://qcode.cc/en/ai-model-releases-december-2026",
+      "published_at": "2026-12-02"
     }
   ]
 }
