@@ -1,82 +1,61 @@
 {
-  "generated_at": "2026-12-13T05:09:00Z",
+  "generated_at": "2026-12-14T05:09:00Z",
   "items": [
     {
-      "headline": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-      "summary": "Time credited Amodei with pioneering a new form of intelligence and giving voice to both the promise and the risks of the AI era, citing Claude's spread across classrooms, boardrooms and the battlefield. It underscores how central Anthropic has become to the public conversation about AI's trajectory.",
-      "source": "Time",
-      "url": "https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/",
-      "published_at": "2026-12-10"
+      "headline": "Anthropic raises its own estimate of catastrophic AI misalignment risk to 'low'",
+      "summary": "In an update to its August Risk Report, Anthropic raised its rating of catastrophic misalignment risk from 'very low' to 'low' and moved automated AI R&D risk to 'uncertain,' citing capability gains in an unreleased model rather than any specific incident. The independent evaluator METR reviewed the findings and largely concurred.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+      "published_at": "2026-12-11"
     },
     {
-      "headline": "DeepSeek reportedly targets $250 billion valuation for Shanghai IPO",
-      "summary": "Reuters reports the Chinese AI lab aims to file for a STAR Market listing by early February 2027 at nearly triple its October valuation, a sign of how aggressively Chinese AI firms are moving to tap public markets.",
-      "source": "Reuters (via South China Morning Post)",
-      "url": "https://scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-      "published_at": "2026-12-10"
+      "headline": "California Governor Newsom signs executive order on AI emergency shutdown protocols",
+      "summary": "The order directs state agencies to begin building emergency shutdown ('kill switch') protocols for dangerous AI systems, building on a September 2026 order that convened experts on the issue. It's one of Newsom's final AI-related actions before leaving office, though actual shutoff authority would still require legislation.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/",
+      "published_at": "2026-12-11"
     },
     {
-      "headline": "Nvidia, Microsoft, OpenAI and Notion form AI agent context consortium",
-      "summary": "The companies pledged to build interoperable standards letting AI agents share context, knowledge bases and reusable skills across platforms. It's a statement of intent rather than a finished spec, and Anthropic is notably absent from the group.",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
-      "published_at": "2026-12-07"
+      "headline": "OpenAI shuts down GPT-5 and o3 API model family",
+      "summary": "OpenAI retired gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro from its API on December 11, pointing developers toward newer successor models. The move continues OpenAI's rapid pace of deprecating older models as it pushes adoption of its latest releases.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/openai-shuts-down-gpt-5-o3-gpt-6-2-sol/",
+      "published_at": "2026-12-11"
     },
     {
-      "headline": "Google DeepMind launches Nano Banana 3 image model",
-      "summary": "The new Gemini image model allows selecting and editing a single object without altering the rest of a scene, splits flat images into layers, and generates transparent backgrounds, with SynthID watermarking on every output.",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "headline": "New York Times sues SpaceX's AI unit over Grok's alleged use of its articles",
+      "summary": "The Times filed a copyright suit against SpaceXSI (formerly xAI) in San Francisco federal court, alleging Grok was trained on millions of its articles without a license and can reproduce them verbatim or in close paraphrase. The suit seeks billions in damages, extending the wave of AI copyright litigation to Elon Musk's AI unit.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit",
       "published_at": "2026-12-08"
     },
     {
-      "headline": "OpenAI rolls out ChatGPT safeguards for violence-fixation conversations",
-      "summary": "New interventions issue in-chat warnings, end conversations, and can temporarily pause accounts for 24 hours when users show a persistent fixation on violence; OpenAI says testing cut risk-indicating messages by 43%. The move follows lawsuits alleging ChatGPT mishandled dangerous conversations.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-      "published_at": "2026-12-10"
+      "headline": "CIA reportedly sharing classified China AI intelligence with major US AI labs",
+      "summary": "The agency is reportedly briefing OpenAI, Anthropic, Google, Meta and xAI on China's AI progress, setbacks, and espionage targeting, in an effort to help US firms maintain their technological lead. Beijing responded that it is 'gravely concerned' over the reports.",
+      "source": "TNW (The Next Web)",
+      "url": "https://thenextweb.com/news/cia-china-ai-intelligence-us-labs-gravely-concerned",
+      "published_at": "2026-12-08"
     },
     {
-      "headline": "Second Circuit revives Raw Story and AlterNet copyright suit against OpenAI",
-      "summary": "A split appeals panel vacated the dismissal of the publishers' DMCA claim, ruling they have standing to argue OpenAI's training pipeline stripped copyright management information from their articles -- though the court did not rule on the merits.",
-      "source": "The Wrap",
-      "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
-      "published_at": "2026-12-04"
+      "headline": "Canva launches Cora, a unified AI design agent replacing Canva AI",
+      "summary": "Cora consolidates more than a dozen of Canva's specialized AI agents into one assistant that can generate and manage entire design projects, from posters to presentations to spreadsheets. The launch follows layoffs and slowing growth at the company, which says the redesign sharply cuts its AI delivery costs.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "published_at": "2026-12-08"
     },
     {
-      "headline": "Nscale pauses West Virginia data center tied to Anthropic compute buildout",
-      "summary": "Nscale halted construction on its Monarch Compute Campus, a facility meant to support Anthropic's growing compute needs, raising questions about the pace of the AI infrastructure buildout amid financing and supply pressures.",
-      "source": "Techmeme",
-      "url": "https://www.techmeme.com/251210/p64",
-      "published_at": "2026-12-10"
+      "headline": "Niantic Spatial unveils Vega, a foundation model for physical AI and robotics",
+      "summary": "Built from years of Pokémon GO-era 3D mapping data, Vega turns photos and sensor data into 3D reconstructions and helps robots and other machines localize themselves in space. An early pilot with robotics firm Flexion showed improved navigation accuracy over models trained on synthetic data alone.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "published_at": "2026-12-08"
     },
     {
-      "headline": "AWS unveils Greenlight and Ergo at re:Invent for agent governance and cheap inference",
-      "summary": "Greenlight uses automated reasoning to turn written policies into rules enforced outside an AI agent's own runtime, while Ergo is a low-cost Bedrock model priced at $1/$3 per million input/output tokens -- both aimed at making enterprise agent deployments safer and cheaper.",
-      "source": "Computerworld",
-      "url": "https://www.computerworld.com/article/4164691/aws-unveils-trio-of-key-ai-strategy-announcements.html",
-      "published_at": "2026-12-01"
-    },
-    {
-      "headline": "MiniMax ships M4 model as open-weight competition intensifies",
-      "summary": "Chinese AI lab MiniMax released its M4 model, part of a wave of competitive open and semi-open releases from Chinese developers (alongside Qwen and Z.ai) that is compressing the gap with closed Western frontier labs.",
-      "source": "qcode AI Model Tracker",
-      "url": "https://qcode.cc/en/ai-model-releases-december-2026",
-      "published_at": "2026-12-03"
-    },
-    {
-      "headline": "Alibaba's Qwen4-35B-A3B open weights released",
-      "summary": "Alibaba's Qwen team published open weights for Qwen4-35B-A3B, continuing the rapid cadence of open-weight model drops from Chinese labs that developers can self-host and fine-tune.",
-      "source": "qcode AI Model Tracker",
-      "url": "https://qcode.cc/en/ai-model-releases-december-2026",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "Z.ai publishes GLM-5.4 API pricing and docs",
-      "summary": "Z.ai detailed API access for GLM-5.4 at $1.40 input / $4.40 output per million tokens with a 1M-token context window, positioning it as a cost-competitive alternative for long-context workloads.",
-      "source": "qcode AI Model Tracker",
-      "url": "https://qcode.cc/en/ai-model-releases-december-2026",
-      "published_at": "2026-12-02"
+      "headline": "ByteDance CEO takes direct control of its Seed AI research unit",
+      "summary": "Liang Rubo reorganized ByteDance's AI efforts so that foundation model, data and benchmarking teams report directly to him, centralizing strategy amid competitive pressure from rivals like DeepSeek and Moonshot AI. The roughly 1,000-person Seed team will also expand into robotics and hardware AI.",
+      "source": "TNW (The Next Web)",
+      "url": "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle",
+      "published_at": "2026-12-08"
     }
   ]
 }
