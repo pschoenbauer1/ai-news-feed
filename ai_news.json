@@ -1,61 +1,96 @@
 {
-  "generated_at": "2026-12-14T05:09:00Z",
+  "generated_at": "2026-12-15T05:09:00Z",
   "items": [
     {
-      "headline": "Anthropic raises its own estimate of catastrophic AI misalignment risk to 'low'",
-      "summary": "In an update to its August Risk Report, Anthropic raised its rating of catastrophic misalignment risk from 'very low' to 'low' and moved automated AI R&D risk to 'uncertain,' citing capability gains in an unreleased model rather than any specific incident. The independent evaluator METR reviewed the findings and largely concurred.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+      "headline": "OpenAI launches GPT-6.3 Astra with native audio/video and a 24-hour persistent mode",
+      "summary": "OpenAI's new flagship model adds direct audio and video understanding and a mode that can keep working on a single request for up to 24 hours, rolling out in ChatGPT, Codex and the API. OpenAI says it beat its prior model on seven of nine published benchmarks, including agentic coding.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
       "published_at": "2026-12-11"
     },
     {
-      "headline": "California Governor Newsom signs executive order on AI emergency shutdown protocols",
-      "summary": "The order directs state agencies to begin building emergency shutdown ('kill switch') protocols for dangerous AI systems, building on a September 2026 order that convened experts on the issue. It's one of Newsom's final AI-related actions before leaving office, though actual shutoff authority would still require legislation.",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/",
+      "headline": "Meta bars rival AI assistants from WhatsApp's Business API",
+      "summary": "A policy change effective December 14 blocks general-purpose AI chatbots like Instinct from using WhatsApp's Business API in most countries, clearing the way for Meta's own Muse agent; the move has drawn antitrust scrutiny from the UK's CMA and the EU, which exempted Europe from the ban.",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/ai-platforms-assistants/meta-will-ban-rival-ai-chatbots-from-whatsapp",
       "published_at": "2026-12-11"
     },
     {
-      "headline": "OpenAI shuts down GPT-5 and o3 API model family",
-      "summary": "OpenAI retired gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro from its API on December 11, pointing developers toward newer successor models. The move continues OpenAI's rapid pace of deprecating older models as it pushes adoption of its latest releases.",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/openai-shuts-down-gpt-5-o3-gpt-6-2-sol/",
+      "headline": "Maryland declares state of emergency over AI-driven cyberattacks",
+      "summary": "Gov. Wes Moore activated National Guard cyber units after attacks knocked out the state's unemployment insurance system, in what is reported as the first US state emergency declaration explicitly citing AI-driven attacks; officials say at least 17 states were targeted.",
+      "source": "Maryland Matters",
+      "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
       "published_at": "2026-12-11"
     },
     {
-      "headline": "New York Times sues SpaceX's AI unit over Grok's alleged use of its articles",
-      "summary": "The Times filed a copyright suit against SpaceXSI (formerly xAI) in San Francisco federal court, alleging Grok was trained on millions of its articles without a license and can reproduce them verbatim or in close paraphrase. The suit seeks billions in damages, extending the wave of AI copyright litigation to Elon Musk's AI unit.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit",
+      "headline": "Google reportedly pauses work with AI data-labeling vendor Mercor",
+      "summary": "Forbes reports Google has paused its relationship with Mercor, one of the largest suppliers of human-labeled training data to AI labs, days after Mercor was accused of reselling US labs' training data to Chinese companies; a source says the pause is unrelated to that dispute.",
+      "source": "Forbes (via Unite.AI)",
+      "url": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/",
+      "published_at": "2026-12-11"
+    },
+    {
+      "headline": "Anthropic takes Claude Duet out of research preview, drops waitlist in 150+ countries",
+      "summary": "Anthropic's computer-using agent Duet is now generally available to Pro, Max and Team subscribers in more than 150 countries (EEA, UK and Switzerland excluded), with Anthropic saying it now asks for permission about a third less often on routine tasks.",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries",
+      "published_at": "2026-12-10"
+    },
+    {
+      "headline": "OpenAI retires GPT-5 and o3 model snapshots from its API",
+      "summary": "As previously announced, OpenAI shut down gpt-5, gpt-5-pro, o3 and o3-pro API access on December 11, pointing developers to newer Astra-family models; the retirement forces downstream apps and tools built on the older snapshots to migrate.",
+      "source": "OpenAI Developer Docs",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "published_at": "2026-12-11"
+    },
+    {
+      "headline": "AI search startup Exa raises $500M Series D at $7B valuation",
+      "summary": "Menlo Ventures led the round for Exa, which builds a web-search engine designed for AI agents; the company says it recently passed $100M in annual recurring revenue, roughly tripling its valuation in seven months.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "headline": "Robotics data startup Mecka raises $126M Series C at $1.4B valuation",
+      "summary": "Lightspeed led the round for Mecka, which sells labs egocentric video of humans performing physical tasks to train robots; the raise came just two months after its Series B as demand for real-world robot training data accelerates.",
+      "source": "The AI Insider",
+      "url": "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/",
+      "published_at": "2026-12-09"
+    },
+    {
+      "headline": "Google ships Nano Banana 3 with object-level image editing and 8K upscaling",
+      "summary": "The new Gemini image model lets users edit a single object while leaving the rest of a scene untouched and can split a flat image into separate background, object and text layers; it rolls out across the Gemini app, Search and Workspace, with every output watermarked via SynthID and C2PA credentials.",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "published_at": "2026-12-08"
     },
     {
-      "headline": "CIA reportedly sharing classified China AI intelligence with major US AI labs",
-      "summary": "The agency is reportedly briefing OpenAI, Anthropic, Google, Meta and xAI on China's AI progress, setbacks, and espionage targeting, in an effort to help US firms maintain their technological lead. Beijing responded that it is 'gravely concerned' over the reports.",
-      "source": "TNW (The Next Web)",
-      "url": "https://thenextweb.com/news/cia-china-ai-intelligence-us-labs-gravely-concerned",
-      "published_at": "2026-12-08"
+      "headline": "Nvidia, Microsoft, OpenAI and Notion form AI agent context interoperability group",
+      "summary": "The four companies announced an 'Interoperable Context' effort to let AI agents share knowledge bases, skills and instructions across platforms by building on existing standards such as MCP, rather than creating a new protocol; notably, Anthropic and Google were not among the founding members.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "published_at": "2026-12-07"
     },
     {
-      "headline": "Canva launches Cora, a unified AI design agent replacing Canva AI",
-      "summary": "Cora consolidates more than a dozen of Canva's specialized AI agents into one assistant that can generate and manage entire design projects, from posters to presentations to spreadsheets. The launch follows layoffs and slowing growth at the company, which says the redesign sharply cuts its AI delivery costs.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "published_at": "2026-12-08"
+      "headline": "Appeals court revives publishers' copyright suit against OpenAI",
+      "summary": "The Second Circuit ruled 2-1 that Raw Story and AlterNet plausibly alleged standing for a DMCA claim accusing OpenAI's text-extraction tools of stripping bylines and copyright notices before using articles to train ChatGPT, sending the case back to the lower court.",
+      "source": "TheWrap",
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+      "published_at": "2026-12-04"
     },
     {
-      "headline": "Niantic Spatial unveils Vega, a foundation model for physical AI and robotics",
-      "summary": "Built from years of Pokémon GO-era 3D mapping data, Vega turns photos and sensor data into 3D reconstructions and helps robots and other machines localize themselves in space. An early pilot with robotics firm Flexion showed improved navigation accuracy over models trained on synthetic data alone.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "published_at": "2026-12-08"
+      "headline": "Boeing's MQ-28 Ghost Bat drone drops its first precision-guided bomb",
+      "summary": "In a joint test with the US Navy and Royal Australian Air Force at California's Point Mugu range, the autonomous drone released a GPS-guided GBU-39 small diameter bomb after a human operator authorized the strike, marking its first air-to-ground weapons test.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/",
+      "published_at": "2026-12-01"
     },
     {
-      "headline": "ByteDance CEO takes direct control of its Seed AI research unit",
-      "summary": "Liang Rubo reorganized ByteDance's AI efforts so that foundation model, data and benchmarking teams report directly to him, centralizing strategy amid competitive pressure from rivals like DeepSeek and Moonshot AI. The roughly 1,000-person Seed team will also expand into robotics and hardware AI.",
-      "source": "TNW (The Next Web)",
-      "url": "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle",
-      "published_at": "2026-12-08"
+      "headline": "MIT and Carnegie Mellon give robots a compact 'working memory' to learn faster",
+      "summary": "Researchers built 'Workspace Models' that compress a robot's past observations into small latent vectors a lightweight policy can act on quickly, instead of repeatedly querying large vision-language models; in tests, robots hit about 92% success on cube-picking and storage tasks.",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "published_at": "2026-12-01"
     }
   ]
 }
