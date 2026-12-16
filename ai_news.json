@@ -1,93 +1,79 @@
 {
-  "generated_at": "2026-12-15T05:09:00Z",
+  "generated_at": "2026-12-16T05:09:00Z",
   "items": [
     {
-      "headline": "OpenAI launches GPT-6.3 Astra with native audio/video and a 24-hour persistent mode",
-      "summary": "OpenAI's new flagship model adds direct audio and video understanding and a mode that can keep working on a single request for up to 24 hours, rolling out in ChatGPT, Codex and the API. OpenAI says it beat its prior model on seven of nine published benchmarks, including agentic coding.",
-      "source": "VentureBeat",
-      "url": "https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
-      "published_at": "2026-12-11"
+      "headline": "Cloudflare signs $8.6 billion, seven-year AI infrastructure deal",
+      "summary": "Cloudflare disclosed in an SEC filing a seven-year agreement worth more than $8.6 billion with an unnamed U.S.-based AI company, with $7.9 billion for CPU-based compute infrastructure to run AI agent workloads rather than GPUs. It's one of the largest AI infrastructure commitments reported this month and signals growing demand for non-GPU compute in agentic AI pipelines.",
+      "source": "Cloudflare (SEC 8-K filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+      "published_at": "2026-12-14"
     },
     {
-      "headline": "Meta bars rival AI assistants from WhatsApp's Business API",
-      "summary": "A policy change effective December 14 blocks general-purpose AI chatbots like Instinct from using WhatsApp's Business API in most countries, clearing the way for Meta's own Muse agent; the move has drawn antitrust scrutiny from the UK's CMA and the EU, which exempted Europe from the ban.",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/ai-platforms-assistants/meta-will-ban-rival-ai-chatbots-from-whatsapp",
-      "published_at": "2026-12-11"
+      "headline": "OpenAI posts 12 unreviewed math manuscripts from an unreleased internal model",
+      "summary": "OpenAI added 12 new papers to its public math GitHub repository, produced by an unreleased model, claiming results including an explicit bound for the abc conjecture, a proof of Schanuel's conjecture, and work on the extended Riemann hypothesis. The claims are not yet peer-reviewed, and OpenAI acknowledges an independent, Claude-assisted effort reached overlapping results on the abc conjecture days earlier.",
+      "source": "Various (OpenAI math repository coverage)",
+      "url": "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/",
+      "published_at": "2026-12-12"
     },
     {
-      "headline": "Maryland declares state of emergency over AI-driven cyberattacks",
-      "summary": "Gov. Wes Moore activated National Guard cyber units after attacks knocked out the state's unemployment insurance system, in what is reported as the first US state emergency declaration explicitly citing AI-driven attacks; officials say at least 17 states were targeted.",
-      "source": "Maryland Matters",
-      "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
-      "published_at": "2026-12-11"
-    },
-    {
-      "headline": "Google reportedly pauses work with AI data-labeling vendor Mercor",
-      "summary": "Forbes reports Google has paused its relationship with Mercor, one of the largest suppliers of human-labeled training data to AI labs, days after Mercor was accused of reselling US labs' training data to Chinese companies; a source says the pause is unrelated to that dispute.",
-      "source": "Forbes (via Unite.AI)",
-      "url": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/",
-      "published_at": "2026-12-11"
-    },
-    {
-      "headline": "Anthropic takes Claude Duet out of research preview, drops waitlist in 150+ countries",
-      "summary": "Anthropic's computer-using agent Duet is now generally available to Pro, Max and Team subscribers in more than 150 countries (EEA, UK and Switzerland excluded), with Anthropic saying it now asks for permission about a third less often on routine tasks.",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries",
-      "published_at": "2026-12-10"
-    },
-    {
-      "headline": "OpenAI retires GPT-5 and o3 model snapshots from its API",
-      "summary": "As previously announced, OpenAI shut down gpt-5, gpt-5-pro, o3 and o3-pro API access on December 11, pointing developers to newer Astra-family models; the retirement forces downstream apps and tools built on the older snapshots to migrate.",
-      "source": "OpenAI Developer Docs",
-      "url": "https://developers.openai.com/api/docs/deprecations",
-      "published_at": "2026-12-11"
-    },
-    {
-      "headline": "AI search startup Exa raises $500M Series D at $7B valuation",
-      "summary": "Menlo Ventures led the round for Exa, which builds a web-search engine designed for AI agents; the company says it recently passed $100M in annual recurring revenue, roughly tripling its valuation in seven months.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
-      "published_at": "2026-12-09"
-    },
-    {
-      "headline": "Robotics data startup Mecka raises $126M Series C at $1.4B valuation",
-      "summary": "Lightspeed led the round for Mecka, which sells labs egocentric video of humans performing physical tasks to train robots; the raise came just two months after its Series B as demand for real-world robot training data accelerates.",
-      "source": "The AI Insider",
-      "url": "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/",
-      "published_at": "2026-12-09"
-    },
-    {
-      "headline": "Google ships Nano Banana 3 with object-level image editing and 8K upscaling",
-      "summary": "The new Gemini image model lets users edit a single object while leaving the rest of a scene untouched and can split a flat image into separate background, object and text layers; it rolls out across the Gemini app, Search and Workspace, with every output watermarked via SynthID and C2PA credentials.",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "published_at": "2026-12-08"
-    },
-    {
-      "headline": "Nvidia, Microsoft, OpenAI and Notion form AI agent context interoperability group",
-      "summary": "The four companies announced an 'Interoperable Context' effort to let AI agents share knowledge bases, skills and instructions across platforms by building on existing standards such as MCP, rather than creating a new protocol; notably, Anthropic and Google were not among the founding members.",
+      "headline": "Nvidia, Microsoft, OpenAI and Notion form 'Interoperable Context' working group",
+      "summary": "The four companies announced a consortium committing to standards that let data, skills and context move between AI agents built by different vendors, pointing to existing protocols like MCP and Agent2Agent rather than proposing a new spec. Anthropic, which created MCP, is notably absent from the group.",
       "source": "SiliconANGLE",
       "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
       "published_at": "2026-12-07"
     },
     {
-      "headline": "Appeals court revives publishers' copyright suit against OpenAI",
-      "summary": "The Second Circuit ruled 2-1 that Raw Story and AlterNet plausibly alleged standing for a DMCA claim accusing OpenAI's text-extraction tools of stripping bylines and copyright notices before using articles to train ChatGPT, sending the case back to the lower court.",
-      "source": "TheWrap",
-      "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+      "headline": "Google launches Nano Banana 3 image model with layer-based editing",
+      "summary": "Google released Nano Banana 3 in the Gemini app and API, adding the ability to edit a single object, background or text layer without altering the rest of an image, plus 8K upscaling and transparent-background support. Every output carries SynthID and C2PA provenance watermarking.",
+      "source": "Google (The Keyword blog)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "headline": "MiniMax launches M4, a 2.74-trillion-parameter model built for constrained hardware",
+      "summary": "Chinese AI lab MiniMax released M4, a multimodal mixture-of-experts model with 66 billion active parameters and a 1-million-token context window, designed to run efficiently on non-Nvidia chips including Huawei's Ascend 950DT. It's available via API now, with open weights promised but not yet released.",
+      "source": "MiniMax",
+      "url": "https://minimax.io/blog/m4",
       "published_at": "2026-12-04"
     },
     {
-      "headline": "Boeing's MQ-28 Ghost Bat drone drops its first precision-guided bomb",
-      "summary": "In a joint test with the US Navy and Royal Australian Air Force at California's Point Mugu range, the autonomous drone released a GPS-guided GBU-39 small diameter bomb after a human operator authorized the strike, marking its first air-to-ground weapons test.",
+      "headline": "Alibaba open-sources Qwen4-35B-A3B, a multimodal model for on-device use",
+      "summary": "Alibaba's Qwen team released its first open-weight Qwen4-generation model under an Apache 2.0 license, a 35B-parameter mixture-of-experts model with about 3B active parameters, multimodal (text/image/video) input, and a native 1M-token context window. Artificial Analysis ranked it first among open-weight models in its size class.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "headline": "China unveils Honghu-2, billed as the world's tallest full-size humanoid robot",
+      "summary": "The Chengdu Humanoid Robot Innovation Center unveiled Honghu-2, a 2.05-meter, 100kg bipedal robot with 74 degrees of freedom designed for heavy industrial work, claiming the highest payload capacity (over 50kg) of any full-size Chinese humanoid. The height and capability claims are the developer's own and not yet independently verified.",
+      "source": "IBTimes UK",
+      "url": "https://ibtimes.co.uk/china-honghu-ii-humanoid-robot-industrial-work-1837707",
+      "published_at": "2026-12-07"
+    },
+    {
+      "headline": "Noble Machines unveils next-generation Moby humanoid, opens preorders",
+      "summary": "Industrial robotics startup Noble Machines (formerly Under Control Robotics) introduced an upgraded version of its Moby general-purpose humanoid, aimed at tasks like warehouse kitting, and opened early-access preorders with first commercial shipments targeted for Q2 2027. The company says it secured new investment to scale production and deployments.",
+      "source": "The AI Insider",
+      "url": "https://theaiinsider.tech/2026/12/10/noble-machines-introduces-latest-moby-humanoid-robot-secures-new-investment/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "headline": "Boston Dynamics says its Stretch robots have unloaded 50 million boxes",
+      "summary": "Boston Dynamics announced its Stretch warehouse robots have passed 50 million autonomous box-unloads across commercial customers including DHL, Gap Inc. and Maersk, with the fleet now handling roughly 800,000 cartons a week. The milestone follows last month's launch of a second-generation Stretch focused on reliability and easier maintenance.",
+      "source": "Robotics and Automation News",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "headline": "Boeing's MQ-28 Ghost Bat drone drops its first bomb in a strike test",
+      "summary": "Boeing said its MQ-28 Ghost Bat autonomous combat drone released a GBU-39 Small Diameter Bomb at a ground target during a US Navy test range exercise, its first air-to-ground weapons engagement after previously demonstrating an air-to-air missile launch. A ground operator authorized the release while the aircraft flew the engagement autonomously, with an F/A-18 flying safety chase.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/",
+      "url": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/?nb=1",
       "published_at": "2026-12-01"
     },
     {
-      "headline": "MIT and Carnegie Mellon give robots a compact 'working memory' to learn faster",
-      "summary": "Researchers built 'Workspace Models' that compress a robot's past observations into small latent vectors a lightweight policy can act on quickly, instead of repeatedly querying large vision-language models; in tests, robots hit about 92% success on cube-picking and storage tasks.",
+      "headline": "MIT and Carnegie Mellon give robots a working memory to learn faster",
+      "summary": "Researchers built 'Workspace Models,' a system that compresses a robot's past observations into compact vectors a separate lightweight policy model can use to make faster, more informed decisions, reporting about 92% success on cube pick-and-place tasks. The work, presented at the Conference on Robot Learning, points toward robots that retain useful context from experience rather than treating every moment as new.",
       "source": "MIT News",
       "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
       "published_at": "2026-12-01"
