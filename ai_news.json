@@ -1,82 +1,89 @@
 {
-  "generated_at": "2026-12-16T05:09:00Z",
+  "generated_at": "2026-12-17T05:09:00Z",
   "items": [
     {
-      "headline": "Cloudflare signs $8.6 billion, seven-year AI infrastructure deal",
-      "summary": "Cloudflare disclosed in an SEC filing a seven-year agreement worth more than $8.6 billion with an unnamed U.S.-based AI company, with $7.9 billion for CPU-based compute infrastructure to run AI agent workloads rather than GPUs. It's one of the largest AI infrastructure commitments reported this month and signals growing demand for non-GPU compute in agentic AI pipelines.",
-      "source": "Cloudflare (SEC 8-K filing)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+      "headline": "Apple expands Siri AI with iOS 27.3",
+      "summary": "Apple shipped iOS 27.3 and iPadOS 27.3, adding four new Siri AI languages and hundreds of new cross-app actions (Calendar, Mail, Photos, Files, Health) that can act on up to 1,000 items per request. It's one of Apple's biggest incremental pushes yet to catch up on AI assistant capability.",
+      "source": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
       "published_at": "2026-12-14"
     },
     {
-      "headline": "OpenAI posts 12 unreviewed math manuscripts from an unreleased internal model",
-      "summary": "OpenAI added 12 new papers to its public math GitHub repository, produced by an unreleased model, claiming results including an explicit bound for the abc conjecture, a proof of Schanuel's conjecture, and work on the extended Riemann hypothesis. The claims are not yet peer-reviewed, and OpenAI acknowledges an independent, Claude-assisted effort reached overlapping results on the abc conjecture days earlier.",
-      "source": "Various (OpenAI math repository coverage)",
-      "url": "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/",
-      "published_at": "2026-12-12"
+      "headline": "DeepSeek trains updated V4.1-Flash model on both Nvidia and Huawei Ascend chips",
+      "summary": "DeepSeek released V4.1-Flash-1214, an MIT-licensed update focused on agentic tasks and computer use, trained using a mix of Nvidia GPUs and Huawei's Ascend 950DT accelerators. The move underscores Chinese AI labs' push toward domestic silicon independence amid continued US chip export restrictions.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214",
+      "published_at": "2026-12-14"
     },
     {
-      "headline": "Nvidia, Microsoft, OpenAI and Notion form 'Interoperable Context' working group",
-      "summary": "The four companies announced a consortium committing to standards that let data, skills and context move between AI agents built by different vendors, pointing to existing protocols like MCP and Agent2Agent rather than proposing a new spec. Anthropic, which created MCP, is notably absent from the group.",
+      "headline": "Perplexity's valuation jumps to $35B with Nvidia backing",
+      "summary": "Perplexity CEO Aravind Srinivas said the company closed its latest funding round at a $35 billion valuation, roughly 75% above its prior figure, with \"substantial backing\" from Nvidia. The company also reported revenue up 4.5x year over year.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas",
+      "published_at": "2026-12-14"
+    },
+    {
+      "headline": "UK competition regulator orders Meta to restore rival AI agents on WhatsApp",
+      "summary": "The UK's CMA issued interim measures forcing Meta to keep third-party AI assistants and agents working on WhatsApp while it investigates possible abuse of a dominant position, after Meta began cutting rival personal AI assistants off the platform. The regulator says it's concerned Meta is stifling competition to its own Muse agent.",
+      "source": "UK Competition and Markets Authority / gov.uk",
+      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+      "published_at": "2026-12-14"
+    },
+    {
+      "headline": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+      "summary": "The four companies launched \"Interoperable Context,\" a push to let AI agents share data and context across platforms by building on existing specs like MCP, AGENTS.md, Agent Skills and Agent Plugins. Notably, Anthropic — which created MCP — is not a member of the new group.",
       "source": "SiliconANGLE",
       "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
       "published_at": "2026-12-07"
     },
     {
-      "headline": "Google launches Nano Banana 3 image model with layer-based editing",
-      "summary": "Google released Nano Banana 3 in the Gemini app and API, adding the ability to edit a single object, background or text layer without altering the rest of an image, plus 8K upscaling and transparent-background support. Every output carries SynthID and C2PA provenance watermarking.",
-      "source": "Google (The Keyword blog)",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-      "published_at": "2026-12-08"
-    },
-    {
-      "headline": "MiniMax launches M4, a 2.74-trillion-parameter model built for constrained hardware",
-      "summary": "Chinese AI lab MiniMax released M4, a multimodal mixture-of-experts model with 66 billion active parameters and a 1-million-token context window, designed to run efficiently on non-Nvidia chips including Huawei's Ascend 950DT. It's available via API now, with open weights promised but not yet released.",
-      "source": "MiniMax",
-      "url": "https://minimax.io/blog/m4",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "Alibaba open-sources Qwen4-35B-A3B, a multimodal model for on-device use",
-      "summary": "Alibaba's Qwen team released its first open-weight Qwen4-generation model under an Apache 2.0 license, a 35B-parameter mixture-of-experts model with about 3B active parameters, multimodal (text/image/video) input, and a native 1M-token context window. Artificial Analysis ranked it first among open-weight models in its size class.",
+      "headline": "Alibaba open-sources Qwen4-35B-A3B, its first Qwen4-family open-weight model",
+      "summary": "Alibaba released Qwen4-35B-A3B under Apache 2.0, a natively multimodal mixture-of-experts model with roughly 35B total/3B active parameters and a 1-million-token context window, aimed at both local and server deployment. The flagship Qwen4-Max remains closed and API-only.",
       "source": "TechNode",
       "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
       "published_at": "2026-12-04"
     },
     {
-      "headline": "China unveils Honghu-2, billed as the world's tallest full-size humanoid robot",
-      "summary": "The Chengdu Humanoid Robot Innovation Center unveiled Honghu-2, a 2.05-meter, 100kg bipedal robot with 74 degrees of freedom designed for heavy industrial work, claiming the highest payload capacity (over 50kg) of any full-size Chinese humanoid. The height and capability claims are the developer's own and not yet independently verified.",
-      "source": "IBTimes UK",
-      "url": "https://ibtimes.co.uk/china-honghu-ii-humanoid-robot-industrial-work-1837707",
-      "published_at": "2026-12-07"
+      "headline": "Newsom signs executive order advancing AI 'emergency shutdown' protocols in California",
+      "summary": "California Governor Gavin Newsom signed an order directing state agencies to develop emergency shutdown protocols for dangerous AI systems and accelerating a timeline for independent safety oversight. The order itself doesn't grant the state shutdown authority over private AI labs — that would require separate legislation.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/",
+      "published_at": "2026-12-11"
     },
     {
-      "headline": "Noble Machines unveils next-generation Moby humanoid, opens preorders",
-      "summary": "Industrial robotics startup Noble Machines (formerly Under Control Robotics) introduced an upgraded version of its Moby general-purpose humanoid, aimed at tasks like warehouse kitting, and opened early-access preorders with first commercial shipments targeted for Q2 2027. The company says it secured new investment to scale production and deployments.",
-      "source": "The AI Insider",
-      "url": "https://theaiinsider.tech/2026/12/10/noble-machines-introduces-latest-moby-humanoid-robot-secures-new-investment/",
-      "published_at": "2026-12-10"
+      "headline": "Microsoft's Brad Smith warns AI models are slipping from human control",
+      "summary": "Microsoft Vice Chair and President Brad Smith told an AI summit audience that frontier AI systems are increasingly operating beyond human oversight, adding a high-profile corporate voice to mounting safety concerns as protesters also moved to block entrances at the event.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/live-news/ai-microsoft-safety-regulation-tech-december-9",
+      "published_at": "2026-12-09"
     },
     {
-      "headline": "Boston Dynamics says its Stretch robots have unloaded 50 million boxes",
-      "summary": "Boston Dynamics announced its Stretch warehouse robots have passed 50 million autonomous box-unloads across commercial customers including DHL, Gap Inc. and Maersk, with the fleet now handling roughly 800,000 cartons a week. The milestone follows last month's launch of a second-generation Stretch focused on reliability and easier maintenance.",
-      "source": "Robotics and Automation News",
-      "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991/",
-      "published_at": "2026-12-03"
+      "headline": "eWeek rounds up the 10 robotics milestones that defined 2026",
+      "summary": "eWeek's year-end retrospective highlights the year's biggest robotics moments, including Figure's Figure 03 humanoid sorting parts at BMW's Spartanburg plant, Amazon's Proteus warehouse robot progress, and advances in autonomous robotaxi simulation — illustrating how fast humanoid and logistics robots moved from pilots to production in 2026.",
+      "source": "eWeek",
+      "url": "https://www.eweek.com/news/top-robotics-milestones-2026/",
+      "published_at": "2026-12-09"
     },
     {
-      "headline": "Boeing's MQ-28 Ghost Bat drone drops its first bomb in a strike test",
-      "summary": "Boeing said its MQ-28 Ghost Bat autonomous combat drone released a GBU-39 Small Diameter Bomb at a ground target during a US Navy test range exercise, its first air-to-ground weapons engagement after previously demonstrating an air-to-air missile launch. A ground operator authorized the release while the aircraft flew the engagement autonomously, with an F/A-18 flying safety chase.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/?nb=1",
-      "published_at": "2026-12-01"
+      "headline": "Massachusetts' largest teachers union pushes for one-year ban on AI in public schools",
+      "summary": "The Massachusetts Teachers Association is lobbying for a moratorium on AI tools in the state's public schools, reflecting growing pushback from educators over unvetted AI deployment in classrooms even as other districts expand AI pilots.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/live-news/ai-microsoft-safety-regulation-tech-december-9",
+      "published_at": "2026-12-09"
     },
     {
-      "headline": "MIT and Carnegie Mellon give robots a working memory to learn faster",
-      "summary": "Researchers built 'Workspace Models,' a system that compresses a robot's past observations into compact vectors a separate lightweight policy model can use to make faster, more informed decisions, reporting about 92% success on cube pick-and-place tasks. The work, presented at the Conference on Robot Learning, points toward robots that retain useful context from experience rather than treating every moment as new.",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "published_at": "2026-12-01"
+      "headline": "Alibaba's Qwen4 release keeps pressure on open-weight model race",
+      "summary": "Independent benchmarking from Artificial Analysis reportedly ranks Qwen4-35B-A3B first in its open-weight size class for maximum reasoning performance, though reviewers note it is notably token-hungry compared to rivals — intensifying competition among Chinese labs (DeepSeek, Qwen, Moonshot) for the open-weight crown.",
+      "source": "Artificial Analysis (via multiple outlets)",
+      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+      "published_at": "2026-12-04"
+    },
+    {
+      "headline": "Unitree's dexterous Dex5-S hand signals push toward cheaper humanoid manipulation",
+      "summary": "Unitree's Dex5-S, a 22-degree-of-freedom robotic hand priced from $6,500, reflects the broader industry trend of rapidly falling humanoid robot component costs, which analysts say is key to making humanoid deployment economically viable at scale.",
+      "source": "The Robot Report / industry roundups",
+      "url": "https://www.therobotreport.com/category/robots-platforms/humanoids/",
+      "published_at": "2026-12-09"
     }
   ]
 }
