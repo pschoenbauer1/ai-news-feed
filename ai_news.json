@@ -1,89 +1,75 @@
 {
-  "generated_at": "2026-12-17T05:09:00Z",
+  "generated_at": "2026-12-18T05:11:44Z",
   "items": [
     {
-      "headline": "Apple expands Siri AI with iOS 27.3",
-      "summary": "Apple shipped iOS 27.3 and iPadOS 27.3, adding four new Siri AI languages and hundreds of new cross-app actions (Calendar, Mail, Photos, Files, Health) that can act on up to 1,000 items per request. It's one of Apple's biggest incremental pushes yet to catch up on AI assistant capability.",
-      "source": "Apple Newsroom",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "headline": "OpenAI launches Skydive, letting ChatGPT control a Mac by voice",
+      "summary": "OpenAI's new Skydive feature streams a live view of a user's screen and lets ChatGPT click, type, and switch apps in response to spoken instructions, running far faster than its earlier screenshot-based computer-use tool. It signals OpenAI's continued push toward agentic, hands-off computer control for Pro and Business Premium users.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "published_at": "2026-12-14"
     },
     {
-      "headline": "DeepSeek trains updated V4.1-Flash model on both Nvidia and Huawei Ascend chips",
-      "summary": "DeepSeek released V4.1-Flash-1214, an MIT-licensed update focused on agentic tasks and computer use, trained using a mix of Nvidia GPUs and Huawei's Ascend 950DT accelerators. The move underscores Chinese AI labs' push toward domestic silicon independence amid continued US chip export restrictions.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214",
-      "published_at": "2026-12-14"
+      "headline": "Anthropic, OpenAI and Meta disrupt Russian military-recruitment network that misused their AI tools",
+      "summary": "The three companies jointly banned accounts tied to a Moscow-registered firm, Skala Technologies, that used Claude and Codex to run a deceptive recruitment campaign luring people into frontline service for Russia's armed forces under the guise of civilian jobs. It's a notable example of coordinated cross-company action against AI-enabled influence and recruitment operations.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-disrupts-network-using-claude-for-russian-military-recruitment/",
+      "published_at": "2026-12-15"
     },
     {
-      "headline": "Perplexity's valuation jumps to $35B with Nvidia backing",
-      "summary": "Perplexity CEO Aravind Srinivas said the company closed its latest funding round at a $35 billion valuation, roughly 75% above its prior figure, with \"substantial backing\" from Nvidia. The company also reported revenue up 4.5x year over year.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas",
-      "published_at": "2026-12-14"
+      "headline": "Anthropic launches Claude Partner Network reseller program in Japan and South Korea",
+      "summary": "Anthropic is letting nine local partners, including Samsung SDS, LG CNS, SK AX, NEC and Nomura Research Institute, sell, bill and support Claude directly for enterprise customers, backed by a $100 million commitment to training and marketing. The move deepens Anthropic's enterprise distribution in two of its fastest-growing Asian markets.",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261215/samsung-sds-lg-cns-megazone-become-official-reseller-of-anthropics-claude",
+      "published_at": "2026-12-15"
     },
     {
-      "headline": "UK competition regulator orders Meta to restore rival AI agents on WhatsApp",
-      "summary": "The UK's CMA issued interim measures forcing Meta to keep third-party AI assistants and agents working on WhatsApp while it investigates possible abuse of a dominant position, after Meta began cutting rival personal AI assistants off the platform. The regulator says it's concerned Meta is stifling competition to its own Muse agent.",
-      "source": "UK Competition and Markets Authority / gov.uk",
-      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-      "published_at": "2026-12-14"
-    },
-    {
-      "headline": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
-      "summary": "The four companies launched \"Interoperable Context,\" a push to let AI agents share data and context across platforms by building on existing specs like MCP, AGENTS.md, Agent Skills and Agent Plugins. Notably, Anthropic — which created MCP — is not a member of the new group.",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
-      "published_at": "2026-12-07"
-    },
-    {
-      "headline": "Alibaba open-sources Qwen4-35B-A3B, its first Qwen4-family open-weight model",
-      "summary": "Alibaba released Qwen4-35B-A3B under Apache 2.0, a natively multimodal mixture-of-experts model with roughly 35B total/3B active parameters and a 1-million-token context window, aimed at both local and server deployment. The flagship Qwen4-Max remains closed and API-only.",
+      "headline": "Seres launches AIROB physical-AI brand and debuts consumer quadruped robot",
+      "summary": "Chinese automaker Seres unveiled AIROB, a new robotics brand spanning industrial, service and consumer products, including a humanoid already working inside its factory and a consumer quadruped robot named Brio slated to debut December 17. It shows another automaker expanding aggressively from vehicles into humanoid and legged robotics.",
       "source": "TechNode",
-      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
-      "published_at": "2026-12-04"
+      "url": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
+      "published_at": "2026-12-15"
     },
     {
-      "headline": "Newsom signs executive order advancing AI 'emergency shutdown' protocols in California",
-      "summary": "California Governor Gavin Newsom signed an order directing state agencies to develop emergency shutdown protocols for dangerous AI systems and accelerating a timeline for independent safety oversight. The order itself doesn't grant the state shutdown authority over private AI labs — that would require separate legislation.",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/",
-      "published_at": "2026-12-11"
+      "headline": "Bipartisan House lawmakers draft FRONTIER Act to set frontier AI safety requirements",
+      "summary": "Representatives Obernolte (R-CA) and Trahan (D-MA) released draft legislation imposing safety requirements on frontier AI developers, aimed at preserving human control over advanced AI systems, while also including a contested three-year preemption of state AI laws. It marks one of the more concrete bipartisan efforts yet to set binding federal AI safety rules.",
+      "source": "Nextgov/FCW",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
+      "published_at": "2026-12-16"
     },
     {
-      "headline": "Microsoft's Brad Smith warns AI models are slipping from human control",
-      "summary": "Microsoft Vice Chair and President Brad Smith told an AI summit audience that frontier AI systems are increasingly operating beyond human oversight, adding a high-profile corporate voice to mounting safety concerns as protesters also moved to block entrances at the event.",
+      "headline": "Meta releases Muse Ember 1.1, a cheaper small language model",
+      "summary": "Meta's Superintelligence Labs updated its smallest Muse model with a 30% token price cut and improved agentic, coding and multimodal performance, offering it free for a limited window via its Meta Model API and Muse Code. The release targets budget-conscious developers competing with Claude Haiku and GPT-5-class small models.",
+      "source": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/meta-releases-muse-ember-11-with-30-lower-token-prices-3861be25",
+      "published_at": "2026-12-08"
+    },
+    {
+      "headline": "Anthropic makes async tools generally available in the Claude Messages API",
+      "summary": "The new feature lets Claude keep working on other tasks while a slow tool call, such as a long-running test suite, executes in the background, rather than blocking the whole agent loop. It's aimed at making Claude-based coding and automation agents more responsive for long-running workflows.",
+      "source": "Anthropic (Claude.com)",
+      "url": "https://claude.com/blog/async-tools",
+      "published_at": "2026-12-09"
+    },
+    {
+      "headline": "Google DeepMind releases CellGemma, an open model for predicting cancer-cell drug responses",
+      "summary": "Built on Gemma and trained on more than 564 million cell states, CellGemma predicts how human cells respond to drugs, cytokines and genetic changes, and was used to identify drug combinations that made thyroid cancer cells vulnerable to CAR T-cell therapy in lab tests. DeepMind released the weights openly under Apache 2.0, aiming to accelerate cancer research broadly.",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "published_at": "2026-12-01"
+    },
+    {
+      "headline": "Startup Embo unveils Cortex, a 35-billion-parameter 'brain' for humanoid robots",
+      "summary": "San Francisco-based Embo, led by former DeepMind researcher Danijar Hafner, showed a cloud-based AI model that chains together more than 40 household skills, such as loading a dishwasher and dusting shelves, on a humanoid robot. It's a notable entrant in the increasingly crowded race to build general-purpose 'robot brains' for home and service robots.",
       "source": "Fox News",
-      "url": "https://www.foxnews.com/live-news/ai-microsoft-safety-regulation-tech-december-9",
-      "published_at": "2026-12-09"
+      "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
+      "published_at": "2026-11-30"
     },
     {
-      "headline": "eWeek rounds up the 10 robotics milestones that defined 2026",
-      "summary": "eWeek's year-end retrospective highlights the year's biggest robotics moments, including Figure's Figure 03 humanoid sorting parts at BMW's Spartanburg plant, Amazon's Proteus warehouse robot progress, and advances in autonomous robotaxi simulation — illustrating how fast humanoid and logistics robots moved from pilots to production in 2026.",
-      "source": "eWeek",
-      "url": "https://www.eweek.com/news/top-robotics-milestones-2026/",
-      "published_at": "2026-12-09"
-    },
-    {
-      "headline": "Massachusetts' largest teachers union pushes for one-year ban on AI in public schools",
-      "summary": "The Massachusetts Teachers Association is lobbying for a moratorium on AI tools in the state's public schools, reflecting growing pushback from educators over unvetted AI deployment in classrooms even as other districts expand AI pilots.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/live-news/ai-microsoft-safety-regulation-tech-december-9",
-      "published_at": "2026-12-09"
-    },
-    {
-      "headline": "Alibaba's Qwen4 release keeps pressure on open-weight model race",
-      "summary": "Independent benchmarking from Artificial Analysis reportedly ranks Qwen4-35B-A3B first in its open-weight size class for maximum reasoning performance, though reviewers note it is notably token-hungry compared to rivals — intensifying competition among Chinese labs (DeepSeek, Qwen, Moonshot) for the open-weight crown.",
-      "source": "Artificial Analysis (via multiple outlets)",
-      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
-      "published_at": "2026-12-04"
-    },
-    {
-      "headline": "Unitree's dexterous Dex5-S hand signals push toward cheaper humanoid manipulation",
-      "summary": "Unitree's Dex5-S, a 22-degree-of-freedom robotic hand priced from $6,500, reflects the broader industry trend of rapidly falling humanoid robot component costs, which analysts say is key to making humanoid deployment economically viable at scale.",
-      "source": "The Robot Report / industry roundups",
-      "url": "https://www.therobotreport.com/category/robots-platforms/humanoids/",
-      "published_at": "2026-12-09"
+      "headline": "Nvidia CEO Jensen Huang tells Senate he believes Nvidia chips were smuggled into China",
+      "summary": "Testifying before the Senate Banking Committee, Huang acknowledged Nvidia has no system to verify end-use of its chips once sold and conceded systems containing its hardware likely reached China despite export controls, intensifying congressional scrutiny of AI chip export enforcement. Senators are now pushing to subpoena Nvidia board members and widen the probe.",
+      "source": "Axios",
+      "url": "https://axios.com/2026/12/03/jensen-huang-hearing",
+      "published_at": "2026-12-03"
     }
   ]
 }
