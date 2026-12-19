@@ -1,75 +1,96 @@
 {
-  "generated_at": "2026-12-18T05:11:44Z",
+  "generated_at": "2026-12-19T05:09:00Z",
   "items": [
     {
-      "headline": "OpenAI launches Skydive, letting ChatGPT control a Mac by voice",
-      "summary": "OpenAI's new Skydive feature streams a live view of a user's screen and lets ChatGPT click, type, and switch apps in response to spoken instructions, running far faster than its earlier screenshot-based computer-use tool. It signals OpenAI's continued push toward agentic, hands-off computer control for Pro and Business Premium users.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "published_at": "2026-12-14"
-    },
-    {
-      "headline": "Anthropic, OpenAI and Meta disrupt Russian military-recruitment network that misused their AI tools",
-      "summary": "The three companies jointly banned accounts tied to a Moscow-registered firm, Skala Technologies, that used Claude and Codex to run a deceptive recruitment campaign luring people into frontline service for Russia's armed forces under the guise of civilian jobs. It's a notable example of coordinated cross-company action against AI-enabled influence and recruitment operations.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/anthropic-disrupts-network-using-claude-for-russian-military-recruitment/",
-      "published_at": "2026-12-15"
-    },
-    {
-      "headline": "Anthropic launches Claude Partner Network reseller program in Japan and South Korea",
-      "summary": "Anthropic is letting nine local partners, including Samsung SDS, LG CNS, SK AX, NEC and Nomura Research Institute, sell, bill and support Claude directly for enterprise customers, backed by a $100 million commitment to training and marketing. The move deepens Anthropic's enterprise distribution in two of its fastest-growing Asian markets.",
-      "source": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/business/companies/20261215/samsung-sds-lg-cns-megazone-become-official-reseller-of-anthropics-claude",
-      "published_at": "2026-12-15"
-    },
-    {
-      "headline": "Seres launches AIROB physical-AI brand and debuts consumer quadruped robot",
-      "summary": "Chinese automaker Seres unveiled AIROB, a new robotics brand spanning industrial, service and consumer products, including a humanoid already working inside its factory and a consumer quadruped robot named Brio slated to debut December 17. It shows another automaker expanding aggressively from vehicles into humanoid and legged robotics.",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
-      "published_at": "2026-12-15"
-    },
-    {
-      "headline": "Bipartisan House lawmakers draft FRONTIER Act to set frontier AI safety requirements",
-      "summary": "Representatives Obernolte (R-CA) and Trahan (D-MA) released draft legislation imposing safety requirements on frontier AI developers, aimed at preserving human control over advanced AI systems, while also including a contested three-year preemption of state AI laws. It marks one of the more concrete bipartisan efforts yet to set binding federal AI safety rules.",
-      "source": "Nextgov/FCW",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
+      "headline": "Four US states sue OpenAI, Anthropic, Google, Meta and SpaceX over frontier AI risk",
+      "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico filed a federal lawsuit arguing that advanced AI model development is an abnormally dangerous activity, seeking court-ordered independent safety reviews before high-risk models are released. It marks one of the first major state-level legal challenges aimed squarely at frontier AI labs' development practices.",
+      "source": "The Daily Record",
+      "url": "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/",
       "published_at": "2026-12-16"
     },
     {
-      "headline": "Meta releases Muse Ember 1.1, a cheaper small language model",
-      "summary": "Meta's Superintelligence Labs updated its smallest Muse model with a 30% token price cut and improved agentic, coding and multimodal performance, offering it free for a limited window via its Meta Model API and Muse Code. The release targets budget-conscious developers competing with Claude Haiku and GPT-5-class small models.",
-      "source": "Let's Data Science",
-      "url": "https://letsdatascience.com/news/meta-releases-muse-ember-11-with-30-lower-token-prices-3861be25",
-      "published_at": "2026-12-08"
+      "headline": "Anthropic, OpenAI and Meta jointly disrupt Russian war-recruitment scheme that misused their AI tools",
+      "summary": "The three companies published a coordinated disclosure attributing a deceptive recruitment campaign targeting men across roughly 20 countries to a Moscow firm, Skala Technologies, which allegedly used Claude, Codex, Grok and other AI tools as a 'back office' for forging documents and running operations. It's a rare joint security action across competing AI labs.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+      "published_at": "2026-12-16"
     },
     {
-      "headline": "Anthropic makes async tools generally available in the Claude Messages API",
-      "summary": "The new feature lets Claude keep working on other tasks while a slow tool call, such as a long-running test suite, executes in the background, rather than blocking the whole agent loop. It's aimed at making Claude-based coding and automation agents more responsive for long-running workflows.",
-      "source": "Anthropic (Claude.com)",
-      "url": "https://claude.com/blog/async-tools",
+      "headline": "Anthropic proposes seven principles for laws requiring independent AI safety evaluators",
+      "summary": "Anthropic published policy principles urging governments to pass legislation by 2027 that would embed independent evaluators inside frontier AI developers with internal-staff-level access, focused on catastrophic risks like loss of control and automated AI R&D. The move pushes the industry debate over external oversight of frontier model development further into concrete policy proposals.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published_at": "2026-12-15"
+    },
+    {
+      "headline": "Google reportedly pauses work with data-labeling startup Mercor after cyberattack",
+      "summary": "Google suspended parts of its relationship with the $20 billion AI data-labeling startup Mercor following a cyberattack that may have also exposed data tied to OpenAI, raising fresh concerns about security across the AI data-labeling supply chain that major labs depend on for training and evaluation work.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "headline": "OpenAI launches GPT-6.3 Astra with native audio/video understanding and persistent mode",
+      "summary": "OpenAI rolled out GPT-6.3 Astra across ChatGPT, Codex and the API, headlined by a 'persistent mode' that lets the model work independently on tasks for hours at a time, plus native audio and video perception and faster API serving speeds — a significant step toward longer-horizon autonomous agent use.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "published_at": "2026-12-11"
+    },
+    {
+      "headline": "Tesla launches driverless Cybercab robotaxi service in Miami, its first city outside Texas",
+      "summary": "Tesla began public Cybercab rides in Miami on December 10, expanding its robotaxi footprint beyond Austin and Dallas and more than doubling its service area to roughly 124 square miles. It's a key test of whether Tesla's driverless technology can scale reliably to a new metro area without a safety monitor.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/tesla-robotaxi-miami-no-safety-monitor",
+      "published_at": "2026-12-10"
+    },
+    {
+      "headline": "Noble Machines unveils next-generation Moby industrial humanoid robot",
+      "summary": "Noble Machines introduced an upgraded version of its Moby general-purpose humanoid, aimed at warehouse and factory tasks like parts kitting, and secured additional investment alongside the launch. The robot is designed to navigate tight factory aisles without requiring facility changes, part of a broader wave of industrial humanoids targeting logistics work.",
+      "source": "The AI Insider",
+      "url": "https://theaiinsider.tech/2026/12/10/noble-machines-introduces-latest-moby-humanoid-robot-secures-new-investment/",
+      "published_at": "2026-12-10"
+    },
+    {
+      "headline": "Exa raises $500M Series D at $7B valuation to build search for AI agents",
+      "summary": "Search startup Exa tripled its valuation in seven months with a Menlo Ventures-led round, after surpassing $100 million in annual recurring revenue. The raise underscores surging investor demand for infrastructure built specifically for AI agents rather than human web search.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
       "published_at": "2026-12-09"
     },
     {
-      "headline": "Google DeepMind releases CellGemma, an open model for predicting cancer-cell drug responses",
-      "summary": "Built on Gemma and trained on more than 564 million cell states, CellGemma predicts how human cells respond to drugs, cytokines and genetic changes, and was used to identify drug combinations that made thyroid cancer cells vulnerable to CAR T-cell therapy in lab tests. DeepMind released the weights openly under Apache 2.0, aiming to accelerate cancer research broadly.",
-      "source": "Google Blog",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "headline": "Overland AI raises $360M to scale production of autonomous military ground vehicles",
+      "summary": "The Benchmark-led round values Overland AI at $1.5 billion and will fund a new factory for its IBEX and ULTRA autonomous ground vehicles, which navigate without remote control using the company's OverDrive software stack — reflecting growing defense-sector investment in autonomous robotics.",
+      "source": "GeekWire",
+      "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1.5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "headline": "All Purpose raises $180M at over $1B valuation to build AI agent swarms",
+      "summary": "The startup, launched in August 2026, raised the round to develop coordinated multi-agent AI systems, part of a broader funding wave for startups building infrastructure and products around autonomous AI agents working together rather than single-model assistants.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/all-purpose-raises-180m-ai-agent-swarms/",
+      "published_at": "2026-12-15"
+    },
+    {
+      "headline": "Motional and Uber launch fully driverless robotaxi service in Las Vegas",
+      "summary": "Motional's Hyundai Ioniq 5 robotaxis began driverless rides on the Uber network in Las Vegas, making it the first US city where riders can access two fully driverless robotaxi partners through a single app, alongside Amazon's Zoox, intensifying competition in the robotaxi market.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "headline": "OpenAI claims unreleased model produced proof of Beal's conjecture, a $1M math problem",
+      "summary": "OpenAI released a paper and a 176,000-line Lean formalization claiming to prove Beal's conjecture, a generalization of Fermat's Last Theorem open since 1993, attributing the work to an internal model. A mathematician independently verified that the Lean proof checks, but cautioned that whether it proves what the paper claims remains unsettled and unreviewed by the broader math community.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+      "published_at": "2026-12-14"
+    },
+    {
+      "headline": "Apple reportedly slashes Siri AI daily usage limits by up to 94% in iOS 27.3 beta",
+      "summary": "Beta testing shows Apple cutting free users' daily Siri AI request allowance from 320 to just 20 per device, with even paying iCloud+ subscribers seeing steep reductions, suggesting Apple may be managing AI inference costs ahead of a wider rollout or preparing to introduce paid tiers for heavier Siri AI usage.",
+      "source": "Cult of Mac",
+      "url": "https://www.cultofmac.com/news/siri-ai-daily-limits-ios-27-3-leak",
       "published_at": "2026-12-01"
-    },
-    {
-      "headline": "Startup Embo unveils Cortex, a 35-billion-parameter 'brain' for humanoid robots",
-      "summary": "San Francisco-based Embo, led by former DeepMind researcher Danijar Hafner, showed a cloud-based AI model that chains together more than 40 household skills, such as loading a dishwasher and dusting shelves, on a humanoid robot. It's a notable entrant in the increasingly crowded race to build general-purpose 'robot brains' for home and service robots.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
-      "published_at": "2026-11-30"
-    },
-    {
-      "headline": "Nvidia CEO Jensen Huang tells Senate he believes Nvidia chips were smuggled into China",
-      "summary": "Testifying before the Senate Banking Committee, Huang acknowledged Nvidia has no system to verify end-use of its chips once sold and conceded systems containing its hardware likely reached China despite export controls, intensifying congressional scrutiny of AI chip export enforcement. Senators are now pushing to subpoena Nvidia board members and widen the probe.",
-      "source": "Axios",
-      "url": "https://axios.com/2026/12/03/jensen-huang-hearing",
-      "published_at": "2026-12-03"
     }
   ]
 }
