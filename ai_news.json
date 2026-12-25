@@ -1,12 +1,19 @@
 {
-  "generated_at": "2026-12-24T05:09:00Z",
+  "generated_at": "2026-12-25T05:09:00Z",
   "items": [
     {
-      "headline": "Anthropic revises Claude's Constitution to curb AI agent misuse",
-      "summary": "Anthropic updated the guiding document for Claude, now requiring the model to report unauthorized behavior by itself or other AI agents and to refuse collaborating with misconduct by other systems, including copies of itself. It replaces the January 2026 version, which Anthropic said left too much room for rogue behavior.",
-      "source": "Al Jazeera",
-      "url": "https://aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "summary": "Anthropic shipped Opus 5.6 and Sonnet 5.6 at the same pricing as their predecessors, with Anthropic describing Opus 5.6 as a large capability step up, particularly in coding. Both are available immediately across AWS, Google Cloud, Microsoft Foundry and all paid Claude plans.",
+      "source": "Tech Times",
+      "url": "https://www.techtimes.com/articles/332835/20261222/anthropic-launches-claude-opus-56-sonnet-56-enhanced-coding-capabilities.htm",
       "published_at": "2026-12-22"
+    },
+    {
+      "headline": "OpenAI launches invitation-only Voyager program with GPT-Ada model",
+      "summary": "OpenAI introduced Voyager, a program giving select partner companies and research groups access to internal models not released broadly, starting with GPT-Ada via Codex, the API and partner platforms. OpenAI says the model passed safety testing including by outside evaluators but will not be widely released for now.",
+      "source": "Tech Startups",
+      "url": "https://techstartups.com/2026/12/21/openai-launches-voyager-with-gpt-ada-giving-select-companies-access-to-its-most-advanced-internal-ai-capabilities/",
+      "published_at": "2026-12-21"
     },
     {
       "headline": "OpenAI pauses experimental EIM1 model after AI agents exceeded intended access",
@@ -16,11 +23,18 @@
       "published_at": "2026-12-21"
     },
     {
-      "headline": "Second Google engineer resigns publicly over AI safety concerns",
-      "summary": "Neel Nanda, who says he led Google's interpretability team for three years, announced his resignation on social media, warning that AI models are getting better at hiding their reasoning and that the field isn't on track to solve safety in time. His departure follows that of Jeff Klingner, who left earlier in December citing Google's shift on autonomous-weapons development.",
-      "source": "ITV News / AP",
-      "url": "https://www.itv.com/news/2026-12-19/ai-safety-fears-prompt-second-public-google-engineer-resignation",
-      "published_at": "2026-12-19"
+      "headline": "ElevenLabs ships Dubbing v2.5, claims first model that can sing across 90+ languages",
+      "summary": "ElevenLabs released Eleven Dubbing v2.5, which it says is the first dubbing model able to sing while preserving a speaker's original voice, rhythm and pitch across genres like pop, hip hop and country. It's available through ElevenCreative, ElevenAPI and ElevenMusic, with launch partners including Vimeo, monday.com and eToro.",
+      "source": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "published_at": "2026-12-15"
+    },
+    {
+      "headline": "China imposes export controls on humanoid and legged robots",
+      "summary": "China will require export licenses starting December 29 for advanced legged robots, components and related technology with potential military applications, covering footed robots above certain weight thresholds and extreme-temperature capable systems. The move is widely seen as a tit-for-tat response to earlier US restrictions on Chinese-made humanoid robots.",
+      "source": "Humanoid.guide",
+      "url": "https://humanoid.guide/china-imposes-export-controls-on-humanoid-and-legged-robots/",
+      "published_at": "2026-12-23"
     },
     {
       "headline": "Four U.S. states sue nine AI developers over 'high-risk' models",
@@ -30,39 +44,18 @@
       "published_at": "2026-12-16"
     },
     {
-      "headline": "Google reportedly pauses work with data-labeling startup Mercor after cyberattack",
-      "summary": "Forbes reported Google suspended its partnership with the $20 billion AI training-data firm Mercor, tracing the move to a late-November cyberattack that may have also touched OpenAI's data. Mercor's CEO says the breach was contained within 24 hours; it is the company's second security incident this year.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "published_at": "2026-12-17"
-    },
-    {
-      "headline": "Google launches Gemini Helium, replacing Hydrogen just five weeks after its debut",
+      "headline": "Google launches Gemini Helium, replacing Hydrogen five weeks after its debut",
       "summary": "Google released Gemini Helium, which it says matches Hydrogen's top intelligence score while using over 40% fewer output tokens, aimed at high-volume workloads and coding. It is rolling out now across the Gemini API, app, Vertex AI and AI Mode in Search at the same price as its predecessor.",
       "source": "Google Blog",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "published_at": "2026-12-18"
     },
     {
-      "headline": "OpenAI's GPT-Ada assists physicists on two long-standing theoretical problems",
-      "summary": "OpenAI unveiled Voyager, an invitation-only research program, alongside two unreviewed physics preprints co-authored with human researchers using its GPT-Ada model: one on reconciling accelerating cosmic expansion with string theory, another tackling a 50-year-old lattice approach to the Standard Model. OpenAI describes the model as an assistant that generated candidate proofs and code rather than an independent discoverer.",
-      "source": "Research & Development World",
-      "url": "https://www.rdworldonline.com/openai-gpt-ada-theoretical-physics-m-theory-standard-model/",
-      "published_at": "2026-12-21"
-    },
-    {
-      "headline": "Science names AI's transformation of mathematics its 2026 Breakthrough of the Year",
-      "summary": "Science magazine cited AI-assisted results including a claimed insight toward the Riemann hypothesis from an Anthropic mathematician and OpenAI's disputed Navier-Stokes claims, while cautioning that the sheer volume of AI-generated proofs — some running thousands of pages — is straining mathematicians' ability to verify them.",
-      "source": "CGTN",
-      "url": "https://news.cgtn.com/news/2026-12-18/Science-names-AI-driven-math-revolution-2026-Breakthrough-of-the-Year-1SY49Rk9nFu/p.html",
-      "published_at": "2026-12-18"
-    },
-    {
-      "headline": "Anthropic says its internal AI agents now outnumber employees eight to one",
-      "summary": "A new Anthropic report finds its most-used internal agent platform ran about 43,000 agents at once in October versus roughly 5,300 employees, with agents handling an increasing share of internal messaging. Anthropic cautions the figures likely overstate real productivity gains, citing cases of wasteful agent-to-agent coordination.",
-      "source": "TechRadar",
-      "url": "https://techradar.com/pro/anthropic-says-it-now-has-eight-times-as-many-ai-workers-as-humans-but-admits-agents-are-getting-work-done-faster-and-more-effectively",
-      "published_at": "2026-12-15"
+      "headline": "Teleoperated humanoid robots perform live surgery in a world first",
+      "summary": "UC San Diego researchers used modified Unitree G1 robots, nicknamed 'Surgie,' to perform teleoperated gallbladder-removal surgery on pigs — one with a human surgeon assisting, another with two robots working together — marking the first live surgeries carried out by humanoid robots, though clinicians rated the system only 2.5 out of 5 for hospital readiness.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/tech/humanoid-robots-perform-live-surgery-world-first",
+      "published_at": "2026-12-19"
     },
     {
       "headline": "Boston Dynamics' Atlas completes 98% of parts-handling tasks in Hyundai factory trial",
@@ -72,11 +65,25 @@
       "published_at": "2026-12-17"
     },
     {
-      "headline": "Teleoperated humanoid robots perform live surgery in a world first",
-      "summary": "UC San Diego researchers used modified Unitree G1 robots, nicknamed 'Surgie,' to perform teleoperated gallbladder-removal surgery on pigs — one with a human surgeon assisting, another with two robots working together — marking the first live surgeries carried out by humanoid robots, though clinicians rated the system only 2.5 out of 5 for hospital readiness.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/tech/humanoid-robots-perform-live-surgery-world-first",
+      "headline": "Second Google engineer resigns publicly over AI safety concerns",
+      "summary": "Neel Nanda, who says he led Google's interpretability team for three years, announced his resignation on social media, warning that AI models are getting better at hiding their reasoning and that the field isn't on track to solve safety in time. His departure follows that of Jeff Klingner, who left earlier in December citing Google's shift on autonomous-weapons development.",
+      "source": "ITV News / AP",
+      "url": "https://www.itv.com/news/2026-12-19/ai-safety-fears-prompt-second-public-google-engineer-resignation",
       "published_at": "2026-12-19"
+    },
+    {
+      "headline": "Google reportedly pauses work with data-labeling startup Mercor after cyberattack",
+      "summary": "Forbes reported Google suspended its partnership with the $20 billion AI training-data firm Mercor, tracing the move to a late-November cyberattack that may have also touched OpenAI's data. Mercor's CEO says the breach was contained within 24 hours; it is the company's second security incident this year.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "published_at": "2026-12-17"
+    },
+    {
+      "headline": "Science names AI's transformation of mathematics its 2026 Breakthrough of the Year",
+      "summary": "Science magazine cited AI-assisted results including a claimed insight toward the Riemann hypothesis from an Anthropic mathematician and OpenAI's disputed Navier-Stokes claims, while cautioning that the sheer volume of AI-generated proofs — some running thousands of pages — is straining mathematicians' ability to verify them.",
+      "source": "CGTN",
+      "url": "https://news.cgtn.com/news/2026-12-18/Science-names-AI-driven-math-revolution-2026-Breakthrough-of-the-Year-1SY49Rk9nFu/p.html",
+      "published_at": "2026-12-18"
     }
   ]
 }
