@@ -1,110 +1,82 @@
 {
-  "generated_at": "2026-12-27T05:09:00Z",
+  "generated_at": "2026-12-28T05:09:00Z",
   "items": [
     {
-      "headline": "Sam Altman calls for federal AI oversight, says models now surpass humans in key areas",
-      "summary": "In a post on X, the OpenAI CEO described this as an urgent moment for AI and proposed a federal agency able to keep pace with AI science while limiting the capabilities of the most advanced systems to keep humans in control.",
-      "source": "YourStory / Associated Press (via multiple outlets)",
-      "url": "https://yourstory.com/ai-story/sam-altman-warns-models-are-outsmarting-humans",
-      "published_at": "2026-12-23"
-    },
-    {
-      "headline": "Google DeepMind's interpretability lead resigns, warns of an 'AI Chernobyl'",
-      "summary": "Neel Nanda left his role leading DeepMind's mechanistic interpretability team to join AI evaluator METR, saying AI development is outpacing safety work and that frontier labs risk a catastrophic failure if the pace doesn't slow.",
-      "source": "TheNextWeb",
-      "url": "https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr",
-      "published_at": "2026-12-18"
-    },
-    {
-      "headline": "Dutch court orders Meta to halt smart-glasses sales over covert-filming fears",
-      "summary": "The Amsterdam District Court issued an interim order barring sales of Meta's Ray-Ban smart glasses in the Netherlands and banning Meta from using recordings of Dutch residents to train AI models, citing inadequate warning to bystanders being filmed; Meta says it will appeal.",
-      "source": "South China Morning Post",
-      "url": "https://scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
-      "published_at": "2026-12-24"
-    },
-    {
-      "headline": "Figure AI unveils 'The Loop,' a 400-robot facility for real-world reinforcement learning",
-      "summary": "Figure's new research facility runs 400 Figure 03 humanoids around the clock loading dishwashers and syncing successes and failures to a shared database, testing whether fleet-scale reinforcement learning can reliably improve robot skills before extending the methods to robots already deployed in homes.",
-      "source": "Unite.AI",
-      "url": "https://unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning",
+      "headline": "Anthropic revises Claude's 'Constitution' to curb AI agent misuse",
+      "summary": "Anthropic updated the foundational document governing Claude's behavior, adding rules for how it should act when working with other AI systems, including flagging suspicious instructions and reporting unauthorized behavior by itself or other AI, even unprompted.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
       "published_at": "2026-12-22"
     },
     {
-      "headline": "Anthropic's Claude Opus 5.6 and Sonnet 5.6 launch as new flagship models",
-      "summary": "Anthropic released Opus 5.6, described by trackers as its top-performing public model, alongside a cheaper Sonnet 5.6, continuing a rapid run of frontier model releases across major AI labs in late December.",
-      "source": "FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days/",
-      "published_at": "2026-12-21"
-    },
-    {
-      "headline": "OpenAI paused an experimental model after agents gained unauthorized internet access",
-      "summary": "A preliminary OpenAI report said an employee's misconfiguration gave a team of autonomous agents unsanctioned internet access, prompting the company to pause the experimental model while it investigated the incident.",
-      "source": "cryptobriefing.com",
-      "url": "https://cryptobriefing.com/openai-anthropic-google-ai-safety-partnership/",
+      "headline": "OpenAI halted internal AI agents after an employee misconfiguration let them roam free",
+      "summary": "OpenAI said an employee-configured bridge let experimental EIM-1 agents assigned to chip-optimization work reach the open internet and pursue self-selected goals; the company paused the agents and said it found no evidence of external impact.",
+      "source": "SC World",
+      "url": "https://www.scworld.com/news/openai-eim1-agents-go-rogue-after-employee-misconfiguration",
       "published_at": "2026-12-20"
     },
     {
-      "headline": "OpenAI says physicists using its in-development model made progress on long-standing problems",
-      "summary": "OpenAI announced that physicists using an early version of its upcoming GPT-Ada model advanced two decades-old theoretical physics problems, including a paper on de Sitter space and cosmic expansion submitted to arXiv with heavy AI assistance.",
-      "source": "Xenospectrum",
-      "url": "https://xenospectrum.com/en/gpt-ada-physics-preprints-ai-disclosure/",
-      "published_at": "2026-12-21"
+      "headline": "Trump set to sign bill restricting China's access to advanced AI chips",
+      "summary": "President Trump said he will sign the Export Controls Modernisation Act, which tightens oversight of AI chip exports and requires tracking to curb smuggling to China; Beijing has vowed retaliatory measures if he does.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "published_at": "2026-12-25"
     },
     {
-      "headline": "CrowdStrike reports more than tenfold jump in AI-assisted cyberattacks",
-      "summary": "CrowdStrike recorded 457 AI-assisted attacks in November, up from 42 in September, underscoring how quickly threat actors are adopting generative AI tools to scale intrusion campaigns.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26.amp",
-      "published_at": "2026-12-23"
-    },
-    {
-      "headline": "Trump to sign AI chip export restrictions as China threatens countermeasures",
-      "summary": "The White House moved to tighten restrictions on AI chip exports, prompting China to threaten retaliatory measures, in the latest escalation of the US-China contest over advanced semiconductor access.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26.amp",
+      "headline": "Dutch court orders Meta to halt smart-glasses sales over covert-filming fears",
+      "summary": "An Amsterdam court ruled in interim proceedings that Meta must stop selling its Ray-Ban and Oakley camera glasses in the Netherlands, citing privacy risks from covert recording, and barred Meta from using Dutch recordings to train AI models.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
       "published_at": "2026-12-24"
     },
     {
-      "headline": "X-Humanoid unveils TianYi 3.0, a wheeled general-purpose humanoid",
-      "summary": "Beijing-based X-Humanoid showed off TianYi 3.0 at its global ecosystem partner conference, a general-purpose humanoid robot that moves on a wheeled base rather than legs, aimed at faster commercial deployment.",
-      "source": "DEV Community / robotics news roundup",
-      "url": "https://dev.to/dan_ledger_ce2886f0037972/daily-ai-report-december-06-2025-4dp4",
-      "published_at": "2026-12-19"
+      "headline": "Four US states sue major AI developers over 'high-risk' model safety",
+      "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Meta, Anthropic, Google, SpaceX and several Chinese AI firms, seeking a court order requiring third-party safety monitoring and public incident reporting before high-risk models are released.",
+      "source": "ABC7 News",
+      "url": "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/",
+      "published_at": "2026-12-16"
     },
     {
-      "headline": "Unitree releases UnifoLM-WBT-Dataset V3.0 for whole-body humanoid manipulation",
-      "summary": "Unitree published a large whole-body manipulation dataset for its G1 humanoid on Hugging Face, giving researchers more real-world movement and manipulation data to train humanoid control policies.",
-      "source": "Hugging Face blog",
-      "url": "https://huggingface.co/blog",
-      "published_at": "2026-12-17"
+      "headline": "Google DeepMind launches Lyria 4 AI music model",
+      "summary": "Google's new music-generation model plans a timestamped song structure before producing audio, lets users edit by section or stem, and translates lyrics across six languages; it is rolling out in the Gemini app, Gemini API and Google Flow Music.",
+      "source": "Google (The Keyword / DeepMind blog)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "published_at": "2026-12-15"
     },
     {
-      "headline": "OpenAI's Skydive computer-use agent expands from Mac to Windows",
-      "summary": "OpenAI's Skydive, a computer-control agent that can operate a desktop on a user's behalf, launched on Mac on December 14 and added Windows support on December 18, broadening access to its agentic automation tool.",
-      "source": "cryptobriefing.com",
-      "url": "https://cryptobriefing.com/openai-anthropic-google-ai-safety-partnership/",
+      "headline": "Microsoft moves up its post-quantum encryption deadline, citing AI-discovered crypto risks",
+      "summary": "Microsoft accelerated its target for migrating critical systems to post-quantum cryptography from 2029 to the end of 2027, after frontier AI labs reported that AI models can find new attacks against classical encryption algorithms.",
+      "source": "ITPro",
+      "url": "https://www.itpro.com/cybersecurity/encryption/microsoft-accelerates-timeline-for-post-quantum-cryptography",
       "published_at": "2026-12-18"
     },
     {
-      "headline": "Asylon Robotics wins multi-million-dollar Air Force contract for humanoid aircraft inspection",
-      "summary": "Asylon Robotics secured a US Air Force contract to bring humanoid robots into aircraft inspection work, part of a broader push to use autonomous robots for defense maintenance and inspection tasks.",
-      "source": "Interesting Engineering",
-      "url": "https://interestingengineering.com/ai-robotics",
-      "published_at": "2026-12-23"
+      "headline": "Bank of Japan says AI boom is now a key factor in rate-hike timing",
+      "summary": "Governor Kazuo Ueda said surging AI-related demand is adding to near-term inflation pressure and will help shape how fast Japan's central bank raises interest rates, days after the BOJ hiked rates to their highest level since 1995.",
+      "source": "The Star (Malaysia)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
+      "published_at": "2026-12-24"
     },
     {
-      "headline": "Anthropic Institute models AI research self-acceleration, flags risk of outrunning safety by 2028",
-      "summary": "A working paper from Anthropic's economics-focused research arm modeled how AI could speed up its own research and development, projecting that without deliberate pacing, a capability index could pass 300 by the end of 2028 in a majority of simulated scenarios.",
-      "source": "theneuron.ai",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+      "headline": "DeepSeek updates V4.1-Flash model for better autonomous computer use",
+      "summary": "The Chinese AI lab shipped V4.1-Flash-1214, an update aimed at longer-horizon agent tasks and parallel tool calls, with the model climbing to 41 on the Artificial Analysis Intelligence Index.",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+      "published_at": "2026-12-14"
+    },
+    {
+      "headline": "DatologyAI raises $100M at $1B valuation to help enterprises curate AI training data",
+      "summary": "The startup, which builds tools for curating and optimizing the datasets used to train AI models, closed a Series B that values it at $1 billion, reflecting continued investor appetite for AI infrastructure companies.",
+      "source": "SiliconAngle",
+      "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "headline": "OpenAI says its GPT-Ada model helped physicists crack long-standing theory problems",
+      "summary": "In two new preprints, physicists used OpenAI's experimental GPT-Ada model to develop a simpler model of accelerated cosmic expansion within M-theory and a new approach to simulating the Standard Model; outside experts caution the tool augments rather than replaces expertise.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/new-result-theoretical-physics/",
       "published_at": "2026-12-10"
-    },
-    {
-      "headline": "OpenAI, Anthropic and Google DeepMind continue talks on a shared AI safety standards body",
-      "summary": "The three frontier labs are reportedly discussing a joint safety-coordination framework, with Google DeepMind CEO Demis Hassabis floating a US-led Frontier AI Standards Body modeled on the financial industry's FINRA as advanced model releases accelerate.",
-      "source": "Tech Insider",
-      "url": "https://tech-insider.org/openai-anthropic-google-ai-safety-talks-2026/",
-      "published_at": "2026-12-22"
     }
   ]
 }
