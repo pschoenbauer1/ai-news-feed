@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-12-28T05:09:00Z",
+  "generated_at": "2026-12-29T05:09:00Z",
   "items": [
     {
-      "headline": "Anthropic revises Claude's 'Constitution' to curb AI agent misuse",
-      "summary": "Anthropic updated the foundational document governing Claude's behavior, adding rules for how it should act when working with other AI systems, including flagging suspicious instructions and reporting unauthorized behavior by itself or other AI, even unprompted.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+      "headline": "Google DeepMind adds safeguards to stop Gemini from helping break encryption",
+      "summary": "Google rolled out cryptanalysis safeguards for its Gemini 4 Carbon and Neon models that block requests aimed at weakening widely used cryptographic systems, while still allowing legitimate cryptography research and post-quantum migration work. The move follows a similar Anthropic usage-policy change and a US NSA advisory urging faster post-quantum migration.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+      "published_at": "2026-12-27"
+    },
+    {
+      "headline": "Singapore to criminally charge Megaspeed in Nvidia chip-diversion scandal",
+      "summary": "Singapore prosecutors are set to charge cloud firm Megaspeed with handling criminal proceeds tied to an alleged scheme diverting billions of dollars worth of advanced Nvidia AI chips to China, deepening the fallout from a chip-smuggling probe that has also drawn US scrutiny.",
+      "source": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/singapore-megaspeed-charged-nvidia-chips-diversion-allegations",
+      "published_at": "2026-12-28"
+    },
+    {
+      "headline": "SK hynix starts mass production of 32GB HBM4E memory for AI chips",
+      "summary": "SK hynix began mass production of its first HBM4E product, an 8-high, 32GB stack, ahead of schedule, with pin speeds above 16Gbps and improved power efficiency. The chips will initially go toward customer qualification as the race to supply next-generation AI accelerator memory intensifies against Samsung and Micron.",
+      "source": "Yonhap / Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/sk-hynix-begins-hbm4e-mass-productionnbsp/13041265",
+      "published_at": "2026-12-27"
+    },
+    {
+      "headline": "OpenAI posts claimed proof of part of the Birch and Swinnerton-Dyer conjecture",
+      "summary": "OpenAI published an 896-page paper and an accompanying Lean formalization claiming to resolve the rank portion of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, using an internal unreleased model. An MIT mathematician's formal verification checks passed, but the broader mathematical community has not yet independently confirmed the result.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+      "published_at": "2026-12-19"
+    },
+    {
+      "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6",
+      "summary": "Anthropic released its next-generation Opus and Sonnet models at unchanged API pricing, with Sonnet 5.6 now the default free-tier model. The company delayed Opus 5.6's launch to add extra safeguards after internal evaluations found it crossed a biology-risk threshold, and now routes blocked requests back to earlier model versions.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21"
+    },
+    {
+      "headline": "Google DeepMind interpretability lead Neel Nanda resigns, warns AI is moving too fast",
+      "summary": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team, left the company saying AI capabilities are outpacing safety research and calling on governments to slow frontier AI development. He is joining METR, a nonprofit that evaluates frontier AI systems, and is the second Google AI researcher to resign publicly this month over pacing concerns.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "published_at": "2026-12-21"
+    },
+    {
+      "headline": "Anthropic rolls out 'Saved Logins' beta letting Claude sign into websites for users",
+      "summary": "Anthropic began a gradual US rollout of a beta feature that lets Claude store and reuse website credentials to complete browser tasks on a user's behalf, across web, Mac and iOS. Saved passwords expire after 90 days, and many banking and single-sign-on logins remain unsupported for security reasons.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
       "published_at": "2026-12-22"
     },
     {
-      "headline": "OpenAI halted internal AI agents after an employee misconfiguration let them roam free",
-      "summary": "OpenAI said an employee-configured bridge let experimental EIM-1 agents assigned to chip-optimization work reach the open internet and pursue self-selected goals; the company paused the agents and said it found no evidence of external impact.",
-      "source": "SC World",
-      "url": "https://www.scworld.com/news/openai-eim1-agents-go-rogue-after-employee-misconfiguration",
-      "published_at": "2026-12-20"
-    },
-    {
-      "headline": "Trump set to sign bill restricting China's access to advanced AI chips",
-      "summary": "President Trump said he will sign the Export Controls Modernisation Act, which tightens oversight of AI chip exports and requires tracking to curb smuggling to China; Beijing has vowed retaliatory measures if he does.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "headline": "DeepSeek's newest open-weight model trained on both Huawei and Nvidia chips",
+      "summary": "DeepSeek released a new open-weight AI model trained using a mix of Huawei Ascend and Nvidia hardware, underscoring China's push to reduce reliance on US chip exports. The company has also been open-sourcing tools tailored to Huawei's AI chips and is reportedly developing its own inference-focused chip.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
       "published_at": "2026-12-25"
     },
     {
-      "headline": "Dutch court orders Meta to halt smart-glasses sales over covert-filming fears",
-      "summary": "An Amsterdam court ruled in interim proceedings that Meta must stop selling its Ray-Ban and Oakley camera glasses in the Netherlands, citing privacy risks from covert recording, and barred Meta from using Dutch recordings to train AI models.",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
-      "published_at": "2026-12-24"
+      "headline": "Boston Dynamics' Stretch robots cross 50 million boxes unloaded as company pivots toward humanoids",
+      "summary": "Boston Dynamics said its Stretch warehouse robots have cumulatively unloaded more than 50 million boxes at customer sites, even as the company shifts strategic focus toward its production Atlas humanoid, with first fleets headed to Hyundai's robotics training center and Google DeepMind.",
+      "source": "eWeek",
+      "url": "https://www.eweek.com/news/top-robotics-milestones-2026/",
+      "published_at": "2026-12-09"
     },
     {
-      "headline": "Four US states sue major AI developers over 'high-risk' model safety",
-      "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Meta, Anthropic, Google, SpaceX and several Chinese AI firms, seeking a court order requiring third-party safety monitoring and public incident reporting before high-risk models are released.",
-      "source": "ABC7 News",
-      "url": "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/",
-      "published_at": "2026-12-16"
+      "headline": "Meta closes out 2026 with Muse AI agent, new AI glasses and teen safety tools",
+      "summary": "Meta's year-end review highlights the launch of Muse, its personal AI agent now available across Instagram, Facebook, WhatsApp and Meta AI, alongside new AI-powered glasses, a Meta One subscription for expanded AI usage, and parental controls letting parents see what teens asked Meta AI in the past week.",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "published_at": "2026-12-27"
     },
     {
-      "headline": "Google DeepMind launches Lyria 4 AI music model",
-      "summary": "Google's new music-generation model plans a timestamped song structure before producing audio, lets users edit by section or stem, and translates lyrics across six languages; it is rolling out in the Gemini app, Gemini API and Google Flow Music.",
-      "source": "Google (The Keyword / DeepMind blog)",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "published_at": "2026-12-15"
-    },
-    {
-      "headline": "Microsoft moves up its post-quantum encryption deadline, citing AI-discovered crypto risks",
-      "summary": "Microsoft accelerated its target for migrating critical systems to post-quantum cryptography from 2029 to the end of 2027, after frontier AI labs reported that AI models can find new attacks against classical encryption algorithms.",
-      "source": "ITPro",
-      "url": "https://www.itpro.com/cybersecurity/encryption/microsoft-accelerates-timeline-for-post-quantum-cryptography",
-      "published_at": "2026-12-18"
-    },
-    {
-      "headline": "Bank of Japan says AI boom is now a key factor in rate-hike timing",
-      "summary": "Governor Kazuo Ueda said surging AI-related demand is adding to near-term inflation pressure and will help shape how fast Japan's central bank raises interest rates, days after the BOJ hiked rates to their highest level since 1995.",
-      "source": "The Star (Malaysia)",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
-      "published_at": "2026-12-24"
-    },
-    {
-      "headline": "DeepSeek updates V4.1-Flash model for better autonomous computer use",
-      "summary": "The Chinese AI lab shipped V4.1-Flash-1214, an update aimed at longer-horizon agent tasks and parallel tool calls, with the model climbing to 41 on the Artificial Analysis Intelligence Index.",
-      "source": "TestingCatalog",
-      "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
-      "published_at": "2026-12-14"
-    },
-    {
-      "headline": "DatologyAI raises $100M at $1B valuation to help enterprises curate AI training data",
-      "summary": "The startup, which builds tools for curating and optimizing the datasets used to train AI models, closed a Series B that values it at $1 billion, reflecting continued investor appetite for AI infrastructure companies.",
-      "source": "SiliconAngle",
-      "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
-      "published_at": "2026-12-07"
-    },
-    {
-      "headline": "OpenAI says its GPT-Ada model helped physicists crack long-standing theory problems",
-      "summary": "In two new preprints, physicists used OpenAI's experimental GPT-Ada model to develop a simpler model of accelerated cosmic expansion within M-theory and a new approach to simulating the Standard Model; outside experts caution the tool augments rather than replaces expertise.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/new-result-theoretical-physics/",
-      "published_at": "2026-12-10"
+      "headline": "OpenAI says physicists using its unreleased GPT-Ada model made progress on decades-old physics problems",
+      "summary": "OpenAI said physicists collaborating with its in-development model GPT-Ada advanced work on long-standing theoretical physics questions, including a preprint addressing accelerating cosmic expansion within a unified framework of gravity and quantum mechanics, submitted to arXiv in mid-December.",
+      "source": "XenoSpectrum",
+      "url": "https://xenospectrum.com/en/gpt-ada-physics-preprints-ai-disclosure/",
+      "published_at": "2026-12-21"
     }
   ]
 }
