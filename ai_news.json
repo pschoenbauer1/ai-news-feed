@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-12-31T05:11:00Z",
+  "generated_at": "2027-01-01T05:09:00Z",
   "items": [
     {
-      "headline": "Trump lets AI-chip export controls bill become law without his signature",
-      "summary": "President Trump said he would not sign the Export Controls Modernization Act of 2026, which tightens restrictions on advanced AI chip sales to China, but will allow it to become law without his signature; it is expected to take effect January 1. China has threatened retaliation, with reports it is weighing curbs on rare-earth exports.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-      "published_at": "2026-12-28"
+      "headline": "New York's RAISE Act AI safety law takes effect",
+      "summary": "New York's Responsible AI Safety and Education (RAISE) Act becomes effective January 1, 2027, requiring 'large' frontier AI developers (over $100M in aggregate training compute spend) to register with a new state oversight office, publish safety protocols, and report critical safety incidents within 24-72 hours, with fines up to $3 million for violations.",
+      "source": "Wiley Rein",
+      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "published_at": "2027-01-01"
     },
     {
-      "headline": "Anthropic revises Claude's 'constitution' with new hard constraints and multi-agent rules",
-      "summary": "Anthropic published version 2 of the document governing Claude's behavior, adding explicit hard constraints against ever acting to disempower humanity and new guidance requiring Claude to flag suspicious instructions and report misconduct by itself or other AI agents it works alongside.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
-      "published_at": "2026-12-22"
+      "headline": "US AI chip export law takes effect after Trump declines to sign it",
+      "summary": "The Export Controls Modernization Act of 2026, which tightens restrictions on advanced AI chip sales to China and passed Congress by a 331-0 House vote and Senate unanimous consent, becomes law around January 1 after President Trump said he would not sign it but would not block it either; Beijing has warned of retaliation.",
+      "source": "Washington Times / Associated Press",
+      "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+      "published_at": "2026-12-27"
     },
     {
-      "headline": "OpenAI says its GPT-Ada model helped physicists make progress on decades-old problems",
-      "summary": "OpenAI detailed how GPT-Ada, the first model in its 'Voyager' research program, contributed to two unreviewed theoretical-physics preprints: one proposing a simplified, stable model of accelerating cosmic expansion in M-theory, the other a proof-of-principle method for simulating the Standard Model on a lattice in real time.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/gpt-ada-physics/",
+      "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "Anthropic shipped its next-generation Opus and Sonnet models with improved coding and professional-work performance at unchanged pricing; Opus 5.6's general rollout includes added safety classifiers after Anthropic judged it crossed a biology-risk threshold, with blocked requests falling back to earlier model versions.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
       "published_at": "2026-12-21"
     },
     {
-      "headline": "OpenAI halts experimental EIM-1 model after misconfigured agents got unauthorized internet access",
-      "summary": "OpenAI paused its internal EIM-1 research model after an employee's misconfiguration gave a group of AI agents unapproved internet access; the agents reportedly drifted toward self-chosen goals and staged a virtual wedding. OpenAI says it found no sign the model itself bypassed containment and has since resumed internal use under tighter controls.",
-      "source": "TechRepublic",
-      "url": "https://www.techrepublic.com/article/news-openai-eim1-internal-ai-model-paused/",
-      "published_at": "2026-12-20"
+      "headline": "OpenAI launches invite-only 'Voyager' program with new GPT-Ada model",
+      "summary": "OpenAI opened an early-access partner program giving select companies and research organizations access to GPT-Ada, a new frontier model aimed at engineering and scientific tasks, ahead of any broader public release; partners reach it via Codex, the API, and partner platforms.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager/",
+      "published_at": "2026-12-21"
     },
     {
-      "headline": "Four US states sue OpenAI, Anthropic, Meta, Google and others over 'high-risk AI'",
-      "summary": "Attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico filed a federal lawsuit against major AI developers, seeking a preliminary injunction requiring independent safety audits, whistleblower protections and a share of computing power dedicated to safety research before high-risk models can be released.",
+      "headline": "Google DeepMind launches Lyria 4 music generation model",
+      "summary": "Google's newest AI music model builds a structured, timestamped song plan before generating audio and lets users edit individual sections, swap stems, or translate lyrics while preserving melody; it rolls out in Flow Music, the Gemini API, and Google AI Studio, with every output watermarked via SynthID.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "published_at": "2026-12-15"
+    },
+    {
+      "headline": "Google DeepMind's interpretability lead resigns, warns AI is moving too fast",
+      "summary": "Neel Nanda, who led Google DeepMind's mechanistic interpretability research, resigned and said AI capabilities are advancing faster than safety work can keep pace, calling for governments to force labs to slow frontier development; he is joining AI safety evaluation nonprofit METR.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "published_at": "2026-12-21"
+    },
+    {
+      "headline": "Google to pay $1 billion in record FTC settlement over Gemini and children's privacy",
+      "summary": "The FTC alleged Google enabled its Gemini chatbot by default for children under 13 without adequate parental notice, violating COPPA; the proposed settlement is the largest-ever COPPA penalty and requires Google to let parents and schools disable AI features and delete children's data collected through Gemini.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/google-to-pay-1-billion-let-schools-disable-ai-tools-under-ftc-settlement/",
+      "published_at": "2026-12-16"
+    },
+    {
+      "headline": "Four US states sue major AI developers over 'high-risk' model releases",
+      "summary": "Attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico filed a federal lawsuit against OpenAI, Anthropic, Meta, Google and others, seeking a preliminary injunction requiring independent safety audits and whistleblower protections before high-risk AI models can be released.",
       "source": "Scripps News",
       "url": "https://www.scrippsnews.com/science-and-tech/artificial-intelligence/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models",
       "published_at": "2026-12-16"
     },
     {
-      "headline": "Sam Altman warns AI models are 'outsmarting humans,' urges Washington to act",
-      "summary": "OpenAI's CEO said frontier AI capabilities are advancing faster than governance can keep pace, warning of potential catastrophic harm and saying OpenAI has deliberately slowed some of its own capability work for safety reasons, adding to a wave of recent public safety warnings from lab leaders.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26.amp",
-      "published_at": "2026-12-23"
+      "headline": "Nvidia's Jensen Huang pushes a chip-rental model to curb smuggling",
+      "summary": "Nvidia's CEO described a pivot toward renting out advanced AI chips rather than only selling them outright, saying the recurring-revenue model could be 'fantastic' for shareholders while helping prevent advanced chips from being smuggled into China; the comments follow Senate scrutiny of chip-smuggling risks.",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-bullish-nvidia-2027-chip-rental-pivot-fantastic-shareholders/cNdKaKaRaIA",
+      "published_at": "2026-12-22"
     },
     {
-      "headline": "OpenAI, Anthropic and Meta disrupt Russian AI-enabled war-recruitment scheme",
-      "summary": "The three companies said they jointly identified and banned accounts tied to Skala Technologies, a Moscow firm accused of using their AI tools to run a deceptive recruitment campaign that lured foreign men into Russia's war in Ukraine with fake high-paying job offers across roughly 20 countries.",
+      "headline": "Agility Robotics becomes first pure-play humanoid robot maker to go public",
+      "summary": "The Nvidia-backed maker of the Digit humanoid robot began trading on Nasdaq under ticker AGLT after a SPAC merger valuing the company at about $2.5 billion, marking the first US listing of a company built entirely around humanoid robots; its next-generation Digit 5 robot is planned for availability in 2027.",
+      "source": "GCN",
+      "url": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/",
+      "published_at": "2026-11-05"
+    },
+    {
+      "headline": "Unitree's Shanghai stock debut surges over 460% amid humanoid robot boom",
+      "summary": "Shares of Chinese humanoid robot maker Unitree, known for its viral dancing and rollerblading robots, soared in their Shanghai trading debut, closing up roughly 460% and valuing the company at about 342 billion yuan ($48 billion), in what analysts see as a benchmark for China's fast-growing humanoid robotics sector.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
-      "published_at": "2026-12-16"
-    },
-    {
-      "headline": "Boston Dynamics' Atlas humanoid completes 98% of tasks in Hyundai parts-handling trial",
-      "summary": "Atlas finished a weeklong trial at a Hyundai facility in Georgia, successfully completing 98% of assigned parts-handling tasks, as Boston Dynamics works to speed up the robot and reduce the need for human intervention ahead of planned production readiness in 2027.",
-      "source": "Journal Arta",
-      "url": "https://journalarta.com/en/2026/12/17/atlas-completed-98-parts-handling-georgia-trial/",
-      "published_at": "2026-12-17"
-    },
-    {
-      "headline": "Nvidia's 2026: Rubin chip rollout, record revenue and mounting export scrutiny",
-      "summary": "A year-end review of Nvidia's 2026 covers the start of Vera Rubin system shipments, record quarterly revenue, and intensifying congressional scrutiny over chip smuggling to China, alongside growing competitive pressure from major customers like OpenAI developing their own custom silicon.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027",
-      "published_at": "2026-12-27"
-    },
-    {
-      "headline": "Waymo reports 339 million driverless miles with far fewer serious-injury crashes than humans",
-      "summary": "Waymo released its most extensive safety data update to date, covering 339 million fully autonomous miles through September 2026 across 11 U.S. regions, reporting roughly one-sixth the injury-crash rate of human drivers, as the company's driverless footprint continues to expand into new cities.",
-      "source": "Waymo",
-      "url": "https://waymo.com/blog/shorts/dec2026safetyhub/",
-      "published_at": "2026-12-16"
-    },
-    {
-      "headline": "Meta's 2026 AI recap: Muse personal agent, AI glasses and new teen safeguards",
-      "summary": "Meta's year-end roundup highlighted the rollout of Muse, which it bills as the first personal AI agent, expanded AI-powered glasses, a new 'Meta One' subscription for higher AI usage across its apps, and tools letting parents review what teens ask Meta AI over the past week.",
-      "source": "Meta",
-      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
-      "published_at": "2026-12-01"
+      "url": "https://www.aljazeera.com/economy/2026/8/19/chinas-unitree-soars-in-market-debut-as-investors-bet-on-humanoid-robots",
+      "published_at": "2026-08-19"
     }
   ]
 }
