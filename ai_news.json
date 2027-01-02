@@ -1,82 +1,74 @@
 {
-  "generated_at": "2027-01-01T05:09:00Z",
+  "generated_at": "2027-01-02T05:09:00Z",
   "items": [
     {
-      "headline": "New York's RAISE Act AI safety law takes effect",
-      "summary": "New York's Responsible AI Safety and Education (RAISE) Act becomes effective January 1, 2027, requiring 'large' frontier AI developers (over $100M in aggregate training compute spend) to register with a new state oversight office, publish safety protocols, and report critical safety incidents within 24-72 hours, with fines up to $3 million for violations.",
-      "source": "Wiley Rein",
-      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
-      "published_at": "2027-01-01"
-    },
-    {
-      "headline": "US AI chip export law takes effect after Trump declines to sign it",
-      "summary": "The Export Controls Modernization Act of 2026, which tightens restrictions on advanced AI chip sales to China and passed Congress by a 331-0 House vote and Senate unanimous consent, becomes law around January 1 after President Trump said he would not sign it but would not block it either; Beijing has warned of retaliation.",
-      "source": "Washington Times / Associated Press",
-      "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
-      "published_at": "2026-12-27"
-    },
-    {
-      "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "Anthropic shipped its next-generation Opus and Sonnet models with improved coding and professional-work performance at unchanged pricing; Opus 5.6's general rollout includes added safety classifiers after Anthropic judged it crossed a biology-risk threshold, with blocked requests falling back to earlier model versions.",
-      "source": "Anthropic",
-      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
-      "published_at": "2026-12-21"
-    },
-    {
-      "headline": "OpenAI launches invite-only 'Voyager' program with new GPT-Ada model",
-      "summary": "OpenAI opened an early-access partner program giving select companies and research organizations access to GPT-Ada, a new frontier model aimed at engineering and scientific tasks, ahead of any broader public release; partners reach it via Codex, the API, and partner platforms.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/voyager/",
-      "published_at": "2026-12-21"
-    },
-    {
-      "headline": "Google DeepMind launches Lyria 4 music generation model",
-      "summary": "Google's newest AI music model builds a structured, timestamped song plan before generating audio and lets users edit individual sections, swap stems, or translate lyrics while preserving melody; it rolls out in Flow Music, the Gemini API, and Google AI Studio, with every output watermarked via SynthID.",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "published_at": "2026-12-15"
-    },
-    {
-      "headline": "Google DeepMind's interpretability lead resigns, warns AI is moving too fast",
-      "summary": "Neel Nanda, who led Google DeepMind's mechanistic interpretability research, resigned and said AI capabilities are advancing faster than safety work can keep pace, calling for governments to force labs to slow frontier development; he is joining AI safety evaluation nonprofit METR.",
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with 3D design tools",
+      "summary": "Anthropic moved its flagship Opus and Sonnet models to version 5.6, adding a '3D Build' artifact type that lets users describe, generate and simulate CAD-style mechanical assemblies directly inside Claude, alongside benchmark gains in coding and legal-work tasks at unchanged pricing.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "published_at": "2026-12-21"
     },
     {
-      "headline": "Google to pay $1 billion in record FTC settlement over Gemini and children's privacy",
-      "summary": "The FTC alleged Google enabled its Gemini chatbot by default for children under 13 without adequate parental notice, violating COPPA; the proposed settlement is the largest-ever COPPA penalty and requires Google to let parents and schools disable AI features and delete children's data collected through Gemini.",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cpi-posts/google-to-pay-1-billion-let-schools-disable-ai-tools-under-ftc-settlement/",
+      "headline": "Google's December recap introduces Gemini Helium and Gemini Titanium",
+      "summary": "Google's monthly AI roundup unveiled Gemini Helium, a model matching top intelligence benchmarks while using over 40% fewer output tokens, and Gemini Titanium, a cybersecurity-focused model built to find far more verified vulnerabilities than comparable models, alongside the Nano Banana 3 image editor.",
+      "source": "Google (The Keyword)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_at": "2026-12-29"
+    },
+    {
+      "headline": "DeepSeek releases AI model upgrade trained on Nvidia and Huawei chips",
+      "summary": "DeepSeek's new V4.1-Flash-1214 model was jointly trained on Nvidia GPUs and Huawei Ascend 950DT chips, the first time the Chinese lab has confirmed using domestic silicon for model training, underscoring Beijing's push toward AI chip self-sufficiency amid US export controls.",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+      "published_at": "2026-12-14"
+    },
+    {
+      "headline": "Dutch court orders Meta to halt smart glasses sales in the Netherlands",
+      "summary": "An Amsterdam court issued an interim ruling that Meta's camera-equipped smart glasses pose an unacceptable covert-filming privacy risk, barring sales in the Netherlands and blocking Meta Ireland from using recordings of people there for AI training absent a valid legal basis; Meta says it will appeal.",
+      "source": "Associated Press (via Cyprus Mail)",
+      "url": "https://cyprus-mail.com/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+      "published_at": "2026-12-24"
+    },
+    {
+      "headline": "Four state attorneys general sue major AI developers over model safety",
+      "summary": "A bipartisan coalition from Rhode Island, New Mexico, Kentucky and New Hampshire sued Alphabet, Anthropic, Google, OpenAI, Meta, xAI, Alibaba, DeepSeek, Moonshot AI and Z.ai, seeking court-ordered safety measures before 'high-risk' AI models are released, arguing companies should not be their own safety inspectors.",
+      "source": "WTOC (Associated Press)",
+      "url": "https://www.wtoc.com/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/",
       "published_at": "2026-12-16"
     },
     {
-      "headline": "Four US states sue major AI developers over 'high-risk' model releases",
-      "summary": "Attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico filed a federal lawsuit against OpenAI, Anthropic, Meta, Google and others, seeking a preliminary injunction requiring independent safety audits and whistleblower protections before high-risk AI models can be released.",
-      "source": "Scripps News",
-      "url": "https://www.scrippsnews.com/science-and-tech/artificial-intelligence/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models",
+      "headline": "Google to pay record $1 billion FTC penalty over Gemini and children's privacy",
+      "summary": "The FTC announced the largest-ever COPPA penalty after alleging Google enabled Gemini by default for under-13 accounts without adequate parental notice or consent; the settlement requires Google to offer a non-AI search mode for children and let parents and schools opt out.",
+      "source": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/420161/ftc-fines-google-1b-over-gemini-chatbot-for-child.html",
       "published_at": "2026-12-16"
     },
     {
-      "headline": "Nvidia's Jensen Huang pushes a chip-rental model to curb smuggling",
-      "summary": "Nvidia's CEO described a pivot toward renting out advanced AI chips rather than only selling them outright, saying the recurring-revenue model could be 'fantastic' for shareholders while helping prevent advanced chips from being smuggled into China; the comments follow Senate scrutiny of chip-smuggling risks.",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-bullish-nvidia-2027-chip-rental-pivot-fantastic-shareholders/cNdKaKaRaIA",
-      "published_at": "2026-12-22"
+      "headline": "China's AGIBOT unveils NORA, a humanoid 'embodied AI idol' robot",
+      "summary": "AGIBOT debuted NORA, a 1.74-meter, 49-kg humanoid built for live entertainment and brand performances, which walked onstage, performed a spinning kick and played piano using the company's new WITA-Omni multimodal AI model; a commercial version is planned for 2027.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+      "published_at": "2026-12-29"
     },
     {
-      "headline": "Agility Robotics becomes first pure-play humanoid robot maker to go public",
-      "summary": "The Nvidia-backed maker of the Digit humanoid robot began trading on Nasdaq under ticker AGLT after a SPAC merger valuing the company at about $2.5 billion, marking the first US listing of a company built entirely around humanoid robots; its next-generation Digit 5 robot is planned for availability in 2027.",
-      "source": "GCN",
-      "url": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/",
-      "published_at": "2026-11-05"
+      "headline": "China imposes export license controls on advanced legged robots",
+      "summary": "China's Commerce Ministry added legged and wheel-legged robots meeting certain weight, speed and durability thresholds, plus their high-torque joints and control software, to its dual-use export control list, requiring licenses (not a ban) for exports starting December 29; two-legged humanoids are largely exempted.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/01/china-introduces-export-controls-on-certain-robots-and-related-technology/",
+      "published_at": "2026-11-30"
     },
     {
-      "headline": "Unitree's Shanghai stock debut surges over 460% amid humanoid robot boom",
-      "summary": "Shares of Chinese humanoid robot maker Unitree, known for its viral dancing and rollerblading robots, soared in their Shanghai trading debut, closing up roughly 460% and valuing the company at about 342 billion yuan ($48 billion), in what analysts see as a benchmark for China's fast-growing humanoid robotics sector.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/8/19/chinas-unitree-soars-in-market-debut-as-investors-bet-on-humanoid-robots",
-      "published_at": "2026-08-19"
+      "headline": "XPeng prices its IRON humanoid robot at over 300,000 yuan",
+      "summary": "XPeng chairman He Xiaopeng said the company's consumer-facing IRON humanoid robot will cost more than 300,000 yuan (about $45,000) in China, with potential profit margins around 50%, ahead of an official launch planned for Q2 2027.",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+      "published_at": "2026-12-05"
+    },
+    {
+      "headline": "Figure's Figure 03 and Helix 02 begin logistics work at BMW's Spartanburg plant",
+      "summary": "Figure AI's newer Figure 03 robot, powered by its Helix 02 pixels-to-actions model, started a logistics role at BMW Group Plant Spartanburg, pulling parts carts and coordinating hands, arms, torso and feet, as the company retires its Figure 02 after an 11-month assembly-line deployment that supported 30,000+ vehicles.",
+      "source": "Figure AI",
+      "url": "https://www.figure.ai/news/f-03-at-bmw"
     }
   ]
 }
